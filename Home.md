@@ -11,7 +11,10 @@ The extension's functionality is divided into two main parts:
 
 ## Guides
 
-This section doesn't have a description, yet.
+This section contains guides to get started with the FMOD extension.
+
+* [Getting Started with FMOD in GameMaker](GettingStarted)
+* [General Information](GeneralInformation)
 
 ## FMOD Core Modules
 

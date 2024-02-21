@@ -115,7 +115,7 @@ The returned connection will remain valid until the units are disconnected.
 
 > **:information_source: NOTE**
 >
->  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time sensitive operations.
+>  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time-sensitive operations.
 
 <br>
 
@@ -307,7 +307,7 @@ This is a convenience function that is faster than disconnecting all inputs and 
 
 This function disconnects the specified input DSP.
 
-If `dsp_other_ref` had only one output, after this operation that entire sub graph will no longer be connected to the DSP network.
+If `dsp_other_ref` had only one output, after this operation that entire subgraph will no longer be connected to the DSP network.
 
 After this operation `dsp_connection_ref` is no longer valid.
 
@@ -349,7 +349,7 @@ This function retrieves the index of the first data parameter of a particular da
 
 The function returns the index of the first data parameter of type `data_type` after the function is called. This will be -1 if no matches were found.
 
-This function returns `FMOD_RESULT.OK` if a parameter of matching type is found and `FMOD_RESULT.ERR_INVALID_PARAM` if no matches were found.
+[fmod_last_result](misc#fmod_last_result) returns `FMOD_RESULT.OK` if a parameter of matching type is found and `FMOD_RESULT.ERR_INVALID_PARAM` if no matches were found.
 
 <br>
 
@@ -386,7 +386,7 @@ This function returns `FMOD_RESULT.OK` if a parameter of matching type is found 
 
 This function retrieves the number of parameters exposed by this unit.
 
-You can use this value to enumerate all parameters of a DSP unit with $(function.fmod_dsp_get_parameter_info).
+You can use this value to enumerate all parameters of a DSP unit with [fmod_dsp_get_parameter_info](DSP#fmod_dsp_get_parameter_info).
 
 <br>
 
@@ -433,7 +433,7 @@ This function sets a boolean parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |value|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter value.|
 
 <br>
@@ -469,7 +469,7 @@ This function retrieves a boolean parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
@@ -510,7 +510,7 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |buffer|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that stores the data.|
 |length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the buffer, in bytes.|
 
@@ -557,7 +557,7 @@ The binary data is copied to the [Buffer](https://manual.yoyogames.com/GameMaker
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |buffer|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data.|
 |length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to copy into the buffer, in bytes.|
 
@@ -594,7 +594,7 @@ This function sets a floating point parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter floating point data.|
 
 <br>
@@ -630,7 +630,7 @@ This function retrieves a floating point parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
@@ -665,7 +665,7 @@ This function sets an integer parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter integer data.|
 
 <br>
@@ -701,7 +701,7 @@ This function retrieves an integer parameter by index.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters)].|
+|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
@@ -741,7 +741,7 @@ This function retrieves information about a specified parameter.
 
 **Returns:**
 
-> [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm)
+> [FmodDspParameterDesc](structs#fmoddspparameterdesc)
 
 <br>
 
@@ -775,7 +775,7 @@ This function sets the PCM input format this DSP will receive when processing.
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |channel_mask|[FMOD_CHANNELMASK](constants#fmod_channelmask)|Deprecated.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
+|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)fmod_dsp_get_output_channel_format].|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode to describe the channel mapping.|
 
 <br>
@@ -828,7 +828,7 @@ This function retrieves the PCM input format this DSP will receive when processi
 
 # fmod_dsp_get_output_channel_format
 
-> ** FMOD Function:** [DSP::getOutputChannelFormat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getoutputchannelformat)
+> **FMOD Function:** [DSP::getOutputChannelFormat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getoutputchannelformat)
 
 <br />
 
@@ -933,13 +933,13 @@ Enabled metering allows [fmod_dsp_get_metering_info](DSP#fmod_dsp_get_metering_i
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |enabled_in|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the input signal.|
-|enabled_out|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mtering enabled state for the output signal.|
+|enabled_out|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the output signal.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -1072,7 +1072,7 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 This function sets the processing bypass state.
 
-If `bypass` is true, processing of this unit is skipped but it continues to process its inputs.
+If `bypass` is `true`, processing of this unit is skipped but it continues to process its inputs.
 
 <br>
 
@@ -1085,7 +1085,7 @@ If `bypass` is true, processing of this unit is skipped but it continues to proc
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|bypass|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The bypass state. Default is false.|
+|bypass|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The bypass state. Default is `false`.|
 
 <br>
 
@@ -1252,7 +1252,7 @@ Each DSP type has the potential to have differing idle behaviour based on the ty
 
 <br />
 
-This function reset a DSPs internal state ready for new input signal.
+This function resets a DSP's internal state ready for new input signal.
 
 This will clear all internal state derived from input signal while retaining any set parameter values. The intended use of the function is to avoid audible artifacts if moving the DSP from one part of the DSP network to another.
 
@@ -1290,7 +1290,7 @@ This will clear all internal state derived from input signal while retaining any
 
 This function frees a DSP object.
 
-If DSP is not removed from the network with [fmod_channel_control_remove_dsp](channel_control#fmod_channel_control_remove_dsp) after being added with [fmod_channel_control_add_dsp](channel_control#fmod_channel_control_add_dsp), it will not release and will instead return `FMOD_RESULT.ERR_DSP_INUSE`.
+If the DSP is not removed from the network with [fmod_channel_control_remove_dsp](channel_control#fmod_channel_control_remove_dsp) after being added with [fmod_channel_control_add_dsp](channel_control#fmod_channel_control_add_dsp), it will not release and [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_DSP_INUSE`.
 
 <br>
 
@@ -1324,7 +1324,7 @@ If DSP is not removed from the network with [fmod_channel_control_remove_dsp](ch
 
 <br />
 
-This function retrieves the pre-defined type of a FMOD registered DSP unit.
+This function retrieves the pre-defined type of an FMOD registered DSP unit.
 
 This is only valid for built-in FMOD effects. Any user plugins will simply return `FMOD_DSP_TYPE.UNKNOWN`.
 
@@ -1432,7 +1432,11 @@ This function retrieves statistics on the mixer thread CPU usage for this unit.
 
 <br />
 
-This function sets a user value associated with this object.
+This function sets a floating-point user value associated with this object.
+
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -1468,6 +1472,10 @@ This function sets a user value associated with this object.
 <br />
 
 This function retrieves a floating point user value associated with this object.
+
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

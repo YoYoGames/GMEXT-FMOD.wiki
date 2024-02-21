@@ -113,7 +113,7 @@ This function retrieves the ChannelGroup this object outputs to.
 
 <br />
 
-This function retrieves the number of Channels that feed into to this group.
+This function retrieves the number of Channels that feed into this group.
 
 <br>
 

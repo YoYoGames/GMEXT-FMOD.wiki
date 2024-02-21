@@ -36,7 +36,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function sets the 3D attributes of a reverb sphere.
 
-When the position of the listener is less than `max_distance` away from the position of one or more reverb objects, the listener's 3D reverb properties are a weighted combination of those reverb objects. Otherwise, the reverb dsp will use the global reverb settings.
+When the position of the listener is less than `max_distance` away from the position of one or more reverb objects, the listener's 3D reverb properties are a weighted combination of those reverb objects. Otherwise, the reverb DSP will use the global reverb settings.
 
 See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
 
@@ -128,18 +128,18 @@ This function sets the environmental properties of a reverb sphere.
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
-|decay_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverberation decay time, expressed in milliseconds. A value in the range [0, 20000]. The default is 1500.|
-|early_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial reflection delay time, expressed in milliseconds. A value in the range [0, 300]. The default is 7.|
-|late_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The late reverberation delay time relative to initial reflection, expressed in milliseconds. A value in the range [0, 100]. The default is 11.|
-|hf_reference|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference high frequency, in Hertz. A value in the range [20, 20000]. Default is 5000.|
-|hf_decay_ratio|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The high-frequency to mid-frequency decay time ratio, as a percentage. A value in the range [10, 100]. The default is 50.|
-|diffusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that controls the echo density in the late reverberation decay, as a percentage. A value in the range [10, 100]. The default is 50.|
-|density|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that controls the modal density in the late reverberation decay, as a percentage. A value in the range [0, 100]. The default is 100.|
-|low_shelf_frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference low frequency, in Hertz. A value in the range [20, 1000]. The default is 250.|
-|low_shelf_gain|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at low frequencies, expressed in decibels (dB). A value in the range [-36, 12]. The default is 0.|
-|high_cut|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at high frequencies, in Hertz. A value in the range [0, 20000]. The default is 20000.|
-|early_late_mix|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The early reflections level relative to room effect, as a percentage. The default is 50.|
-|wet_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The room effect level at mid frequencies, expressed in decibels (dB). A value in the range [-80, 20]. The default is -6.|
+|decay_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverberation decay time, expressed in milliseconds. A value in the range [0, 20000].|
+|early_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial reflection delay time, expressed in milliseconds. A value in the range [0, 300].|
+|late_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The late reverberation delay time relative to initial reflection, expressed in milliseconds. A value in the range [0, 100].|
+|hf_reference|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference high frequency, in Hertz. A value in the range [20, 20000].|
+|hf_decay_ratio|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The high-frequency to mid-frequency decay time ratio, as a percentage. A value in the range [10, 100].|
+|diffusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that controls the echo density in the late reverberation decay, as a percentage. A value in the range [10, 100].|
+|density|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that controls the modal density in the late reverberation decay, as a percentage. A value in the range [0, 100].|
+|low_shelf_frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference low frequency, in Hertz. A value in the range [20, 1000].|
+|low_shelf_gain|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at low frequencies, expressed in decibels (dB). A value in the range [-36, 12].|
+|high_cut|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at high frequencies, in Hertz. A value in the range [0, 20000].|
+|early_late_mix|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The early reflections level relative to room effect, as a percentage.|
+|wet_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The room effect level at mid frequencies, expressed in decibels (dB). A value in the range [-80, 20].|
 
 <br>
 
@@ -310,6 +310,10 @@ This function releases the memory for a reverb object and makes it inactive.
 
 This function sets a single floating-point user value associated with this object.
 
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+
 <br>
 
 **Syntax:**
@@ -343,7 +347,11 @@ This function sets a single floating-point user value associated with this objec
 
 <br />
 
-This function retrieves a floating-point user value associated with this object, as set with an earlier call to [$function.fmod_reverb_3d_set_user_data].
+This function retrieves a floating-point user value associated with this object, as set with an earlier call to [fmod_reverb_3d_set_user_data](reverb_3d#fmod_reverb_3d_set_user_data).
+
+> **:information_source: NOTE**
+>
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

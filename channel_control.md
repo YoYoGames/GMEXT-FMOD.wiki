@@ -2512,7 +2512,7 @@ This function retrieves the System that created this object.
 
 <br />
 
-This function sets a real user value associated with this object.
+This function sets a floating-point user value associated with this object.
 
 > **:information_source: NOTE**
 >
@@ -2555,7 +2555,7 @@ This function retrieves the user value associated with this object, as set with 
 
 > **:information_source: NOTE**
 >
->  While FMOD allows you to set arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -244,7 +244,7 @@ This function allows an event to continue past a sustain point.
 
 Multiple sustain points may be bypassed ahead of time and the key off count will be decremented each time the timeline cursor passes a sustain point.
 
-This results in `FMOD_RESULT.ERR_EVENT_NOTFOUND` if the event has no sustain points (in the next call to [fmod_last_result](misc#fmod_last_result)).
+This results in `FMOD_RESULT.ERR_EVENT_NOTFOUND` (in the next call to [fmod_last_result](misc#fmod_last_result)) if the event has no sustain points.
 
 <br>
 
@@ -1297,6 +1297,8 @@ This allows a real value to be attached to this object. See [User Data](https://
 <br />
 
 This function retrieves the real value attached to this object in [fmod_studio_event_instance_set_user_data](event_instance#fmod_studio_event_instance_set_user_data).
+
+Returns `NaN` if no attached user data is found.
 
 <br>
 

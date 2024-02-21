@@ -1812,7 +1812,7 @@ This function allows you to attach a real value to this object.
 
 <br />
 
-This function retrieves the real value attached to this object.
+This function retrieves the real value attached to this object. Returns `NaN` if no value is attached.
 
 <br>
 

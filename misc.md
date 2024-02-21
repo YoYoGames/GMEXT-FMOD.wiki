@@ -2,7 +2,7 @@
 
 # **Miscellaneous**
 
-> **FMOD Object:** None
+> **FMOD Object:** N/A
 
 <br />
 
@@ -16,6 +16,8 @@ This module offers a collection of functions designed to address specific tasks 
 * [fmod_memory_get_stats](misc#fmod_memory_get_stats)
 * [fmod_debug_initialize](misc#fmod_debug_initialize)
 * [fmod_thread_set_attributes](misc#fmod_thread_set_attributes)
+* [fmod_path_bundle](misc#fmod_path_bundle)
+* [fmod_path_user](misc#fmod_path_user)
 
 <br>
 
@@ -31,7 +33,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function returns information on the memory usage of FMOD.
 
-This information is byte accurate and counts all allocs and frees internally. This is useful for determining a fixed memory size to make FMOD work within for fixed memory machines such as consoles.
+This information is byte accurate and counts all allocs and frees internally. This is useful for determining a fixed memory size to make FMOD work within for fixed-memory machines such as consoles.
 
 <br>
 
@@ -67,9 +69,7 @@ This information is byte accurate and counts all allocs and frees internally. Th
 
 This function specifies the level and delivery method of log messages when using the logging version of FMOD.
 
-This function will return `FMOD_RESULT.ERR_UNSUPPORTED` when using the non-logging (release) versions of FMOD.
-
-The logging version of FMOD can be recognized by the 'L' suffix in the library name, fmodL.dll or libfmodL.so for instance.
+[fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_UNSUPPORTED` when using the non-logging (release) versions of FMOD.
 
 Note that:
 
@@ -90,8 +90,8 @@ See Also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#c
 |Argument|Type|Description|
 |----|----|----|
 |flags|[FMOD_DEBUG_FLAGS](constants#fmod_debug_flags)|The debug level, type and display control flags. More than one mode can be set at once by combining them with the OR operator.|
-|mode|[FMOD_DEBUG_MODE](constants#fmod_debug_mode)|The destination for log messages. Optional. The default value is `FMOD_DEBUG_MODE.TTY`.|
-|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename to use when mode is set to file, only required when using that mode. Optional. The default value is `pointer_null`.|
+|mode|[FMOD_DEBUG_MODE](constants#fmod_debug_mode)|The destination for log messages. The default is `FMOD_DEBUG_MODE.TTY`.|
+|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename to use when mode is set to file, only required when using that mode. The default is `pointer_null`.|
 
 <br>
 
@@ -172,6 +172,58 @@ You should therefore use this function if you want to get the result of the last
 **Returns:**
 
 > [FMOD_RESULT](constants#fmod_result)
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# fmod_path_bundle
+
+Since FMOD uses direct C++ access to the file system, it doesn't know anything about the user path automatically. This function returns the full bundle path to an [Included File](https://manual.gamemaker.io/monthly/en/Settings/Included_Files.htm) in the `datafiles` folder.
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> fmod_path_bundle()
+> ```
+
+<br>
+
+**Returns:**
+
+> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# fmod_path_user
+
+Since FMOD uses direct C++ access to the file system, it doesn't know anything about the bundle path automatically. This function returns the full path to a file stored in the save path.
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> fmod_path_user()
+> ```
+
+<br>
+
+**Returns:**
+
+> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 

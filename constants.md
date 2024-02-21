@@ -4,6 +4,10 @@
 
 These are the constants that you can use in the FMOD extension.
 
+> **:information_source: NOTE**
+>
+>  All items on this page are [Constants](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm). However, some are defined as macros in the extension, others as enums. See a constant's description to know its type.
+
 ## Constants
 
 This module includes a set of predefined constants that can be utilized for various purposes. Browse through the available constants to find values relevant to your needs and enhance the efficiency of your code.
@@ -124,7 +128,7 @@ This module includes a set of predefined constants that can be utilized for vari
 
 This constant holds the current FMOD version number.
 
-The version is a 32 bit hexadecimal value formatted as 16:8:8, with the upper 16 bits being the product version, the middle 8 bits being the major version and the bottom 8 bits being the minor version. For example a value of 0x00010203 is equal to 1.02.03.
+The version is a 32 bit hexadecimal value formatted as `16:8:8`, with the upper 16 bits being the product version, the middle 8 bits being the major version and the bottom 8 bits being the minor version. For example a value of `0x00010203` is equal to` 1.02.03`.
 
 <br>
 
@@ -140,7 +144,7 @@ The version is a 32 bit hexadecimal value formatted as 16:8:8, with the upper 16
 
 <br />
 
-This constant specifies the requested information to be output when using the logging version of FMOD.
+This enum specifies the requested information to be output when using the logging version of FMOD.
 
 These constants are referenced by the following functions:
 
@@ -174,14 +178,14 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the bitfields for the memory allocation type being passed into FMOD memory callbacks.
+This enum specifies the bitfields for the memory allocation type being passed into FMOD memory callbacks.
 
 <br>
 
 |Member|Description|
 |----|----|
 |`NORMAL`|This value specifies standard memory allocation.|
-|`STREAM_FILE`|This value specifies a stream file buffer, size controllable with ${function.fmod_system_set_stream_buffer_size).|
+|`STREAM_FILE`|This value specifies a stream file buffer, size controllable with [fmod_system_set_stream_buffer_size](system#fmod_system_set_stream_buffer_size).|
 |`STREAM_DECODE`|This value specifies a stream decode buffer, size controllable with `FmodSystemCreateSoundExInfo.decodebuffersize`.|
 |`SAMPLEDATA`|This value specifies a sample data buffer. Raw audio data, usually PCM/MPEG/ADPCM/XMA data.|
 |`DSP_BUFFER`|Deprecated.|
@@ -201,7 +205,7 @@ This constant specifies the bitfields for the memory allocation type being passe
 
 <br />
 
-This constant specifies the configuration flags used when initialising the FMOD system.
+This enum specifies the configuration flags used when initialising the FMOD system.
 
 These constants are referenced by the following functions:
 
@@ -212,7 +216,7 @@ These constants are referenced by the following functions:
 
 |Member|Description|
 |----|----|
-|`NORMAL`|Initialize normally|
+|`NORMAL`|Initialize normally.|
 |`STREAM_FROM_UPDATE`|No stream thread is created internally. Streams are driven from [fmod_system_update](system#fmod_system_update). Mainly used with non-realtime outputs.|
 |`MIX_FROM_UPDATE`|No mixer thread is created internally. Mixing is driven from [fmod_system_update](system#fmod_system_update). Only applies to polling based output modes such as `FMOD_OUTPUTTYPE.NOSOUND`, `FMOD_OUTPUTTYPE.WAVWRITER`.|
 |`RIGHTHANDED_3D`|3D calculations will be performed in right-handed coordinates.|
@@ -239,7 +243,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies flags that provide additional information about a particular driver.
+This enum specifies flags that provide additional information about a particular driver.
 
 These constants are referenced by the following structs:
 
@@ -264,7 +268,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the time types used for position or length.
+This enum specifies the time types used for position or length.
 
 These constants are referenced by the following functions:
 
@@ -309,7 +313,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies types of callback called by the FMOD system.
+This enum specifies types of callback called by the FMOD system.
 
 These constants are referenced by the following functions:
 
@@ -350,7 +354,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies sound description bitfields. You can bitwise OR them together for loading and describing sounds.
+This enum specifies sound description bitfields. You can bitwise OR them together for loading and describing sounds.
 
 These constants are referenced by the following functions:
 
@@ -372,14 +376,14 @@ These constants are referenced by the following structs:
 |`LOOP_OFF`|For non looping [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html). (DEFAULT). Overrides `FMOD_MODE.LOOP_NORMAL` / `FMOD_MODE.LOOP_BIDI`.|
 |`LOOP_NORMAL`|For forward looping [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html).|
 |`LOOP_BIDI`|For bidirectional looping [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html). (only works on non-streaming, real voices).|
-|`AS_2D`|Ignores any 3d processing. (DEFAULT).|
+|`AS_2D`|Ignores any 3D processing. (DEFAULT).|
 |`AS_3D`|Makes the [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html) positionable in 3D. Overrides `FMOD_MODE.AS_2D`.|
 |`CREATESTREAM`|Decompress at runtime, streaming from the source provided (i.e. from disk). Overrides `FMOD_MODE.CREATESAMPLE` and `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. Note a stream can only be played once at a time due to a stream only having 1 stream buffer and file handle. Open multiple streams to have them play concurrently.|
 |`CREATESAMPLE`|Decompress at loadtime, decompressing or decoding whole file into memory as the target sample format (i.e. PCM). Fastest for playback and most flexible.|
 |`CREATECOMPRESSEDSAMPLE`|Load MP2/MP3/FADPCM/IMAADPCM/Vorbis/AT9 or XMA into memory and leave it compressed. Vorbis/AT9/FADPCM encoding only supported in the .FSB container format. During playback the FMOD software mixer will decode it in realtime as a 'compressed sample'. Overrides `FMOD_MODE.CREATESAMPLE`. If the sound data is not one of the supported formats, it will behave as if it was created with `FMOD_MODE.CREATESAMPLE` and decode the sound into PCM.|
 |`OPENUSER`|Opens a user-created static sample or stream. When used, the first argument of [fmod_system_create_sound](system#fmod_system_create_sound) and [fmod_system_create_stream](system#fmod_system_create_stream), name_or_data, is ignored, so recommended practice is to pass null or equivalent. The following data must be provided using [FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo): cbsize, length, numchannels, defaultfrequency, format, and optionally read callback. If a user-created 'sample' is created with no read callback, the sample will be empty. If this is the case, use [fmod_sound_lock](sound#fmod_sound_lock) and [fmod_sound_unlock](sound#fmod_sound_unlock) to place sound data into the [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html).|
 |`OPENMEMORY`|When used, the first argument of [fmod_system_create_sound](system#fmod_system_create_sound) and [fmod_system_create_stream](system#fmod_system_create_stream), `name_or_buff`, is interpreted as a pointer to memory instead of filename for creating sounds. The following data must be provided using [FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo): cbsize, and length. If used with `FMOD_MODE.CREATESAMPLE` or `FMOD_MODE.CREATECOMPRESSEDSAMPLE`, FMOD duplicates the memory into its own buffers. Your own buffer can be freed after open, unless you are using `FMOD_MODE.NONBLOCKING` then wait until the Sound is in the `FMOD_OPENSTATE.READY` state. If used with `FMOD_MODE.CREATESTREAM`, FMOD will stream out of the [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you passed in. In this case, your own buffer should not be freed until you have finished with and released the stream.|
-|`OPENMEMORY_POINT`|When used, the first argument of [fmod_system_create_sound](system#fmod_system_create_sound) and [fmod_system_create_stream](system#fmod_system_create_stream), `name_or_buff`, is interpreted as a pointer to memory instead of filename for creating sounds. The following data must be provided using [FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo): cbsize, and length. This differs to `FMOD_MODE.OPENMEMORY` in that it uses the memory as is, without duplicating the memory into its own buffers. Cannot be freed after open, only after [fmod_sound_release](sound#fmod_sound_release). Will not work if the data is compressed and `FMOD_MODE.CREATECOMPRESSEDSAMPLE` is not used. Cannot be used in conjunction with `FmodSystemCreateSoundExInfo.encryptionkey`.|
+|`OPENMEMORY_POINT`|When used, the first argument of [fmod_system_create_sound](system#fmod_system_create_sound) and [fmod_system_create_stream](system#fmod_system_create_stream), `name_or_buff`, is interpreted as a pointer to memory instead of filename for creating sounds. The following data must be provided using [FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo): cbsize, and length. This differs to `FMOD_MODE.OPENMEMORY` in that it uses the [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) memory as is, without duplicating the memory into its own buffers. Cannot be freed after open, only after [fmod_sound_release](sound#fmod_sound_release). Will not work if the data is compressed and `FMOD_MODE.CREATECOMPRESSEDSAMPLE` is not used. Cannot be used in conjunction with `FmodSystemCreateSoundExInfo.encryptionkey`.|
 |`OPENRAW`|Will ignore file format and treat as raw pcm. The following data must be provided using [FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo): cbsize, numchannels, defaultfrequency, and format. Must be little endian data.|
 |`OPENONLY`|Just open the file, don't prebuffer or read. Good for fast opens for info, or when [fmod_sound_read_data](sound#fmod_sound_read_data) is to be used.|
 |`ACCURATETIME`|For [fmod_system_create_sound](system#fmod_system_create_sound) - for accurate [fmod_sound_get_length](sound#fmod_sound_get_length) / [fmod_channel_set_position](channel#fmod_channel_set_position) on VBR MP3, and MOD/S3M/XM/IT/MIDI files. Scans file first, so takes longer to open. `FMOD_MODE.OPENONLY` does not affect this.|
@@ -410,7 +414,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies flags that describe the speakers present in a given signal.
+This enum specifies flags that describe the speakers present in a given signal.
 
 These constants are referenced by the following functions:
 
@@ -456,11 +460,12 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the output type specific index for when there are multiple instances or destinations for a port type.
+This enum specifies the output type specific index for when there are multiple instances or destinations for a port type.
 
 These constants are referenced by the following functions:
 
 * [fmod_studio_bus_set_port_index](bus#fmod_studio_bus_set_port_index)
+* [fmod_studio_bus_get_port_index](bus#fmod_studio_bus_get_port_index)
 * [fmod_system_attach_channel_group_to_port](system#fmod_system_attach_channel_group_to_port)
 
 <br>
@@ -482,7 +487,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the scheduling priority to assign a given thread to.
+This enum specifies the scheduling priority to assign a given thread to.
 
 These constants are referenced by the following functions:
 
@@ -527,7 +532,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the stack space available to the given thread.
+This enum specifies the stack space available to the given thread.
 
 These constants are referenced by the following functions:
 
@@ -564,7 +569,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the bitfields for specifying the CPU core a given thread runs on.
+This enum specifies the bitfields for specifying the CPU core a given thread runs on.
 
 These constants are referenced by the following functions:
 
@@ -621,9 +626,9 @@ These constants are referenced by the following functions:
 
 <br />
 
-This group of constants holds predefined reverb configurations. To simplify usage, and avoid manually selecting reverb parameters, a table of common presets is supplied for ease of use.
+This group of macros holds predefined reverb configurations. To simplify usage, and avoid manually selecting reverb parameters, a table of common presets is supplied for ease of use.
 
-These constants define default values for the [FmodReverbProperties](structs#fmodreverbproperties) [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm?rhsearch=structs&rhhlterm=structs).
+The macros define default values for the [FmodReverbProperties](structs#fmodreverbproperties) [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm?rhsearch=structs&rhhlterm=structs).
 
 <br>
 
@@ -666,7 +671,7 @@ These constants define default values for the [FmodReverbProperties](structs#fmo
 
 <br />
 
-This constant holds the maximum number of channels per frame of audio supported by audio files, buffers, connections and DSPs.
+This macro holds the maximum number of channels per frame of audio supported by audio files, buffers, connections and DSPs.
 
 <br>
 
@@ -682,7 +687,7 @@ This constant holds the maximum number of channels per frame of audio supported 
 
 <br />
 
-This constant holds the maximum number of System objects allowed.
+This macro holds the maximum number of System objects allowed.
 
 <br>
 
@@ -698,7 +703,7 @@ This constant holds the maximum number of System objects allowed.
 
 <br />
 
-This constant holds the maximum number of listeners supported.
+This macro holds the maximum number of listeners supported.
 
 <br>
 
@@ -714,9 +719,9 @@ This constant holds the maximum number of listeners supported.
 
 <br />
 
-This constant holds the maximum number of global reverb instances.
+This macro holds the maximum number of global reverb instances.
 
-Each instance of a reverb is an instance of a [FMOD_DSP_SFXREVERB](constants#fmod_dsp_sfxreverb) dsp in the mix graph. This is unrelated to the number of possible Reverb3D objects, which is unlimited.
+Each instance of a reverb is an instance of a [FMOD_DSP_SFXREVERB](constants#fmod_dsp_sfxreverb) DSP in the mix graph. This is unrelated to the number of possible Reverb3D objects, which is unlimited.
 
 <br>
 
@@ -732,7 +737,7 @@ Each instance of a reverb is an instance of a [FMOD_DSP_SFXREVERB](constants#fmo
 
 <br />
 
-This constant specifies named constants for threads created at runtime.
+This enum specifies named constants for threads created at runtime.
 
 These constants are referenced by the following functions:
 
@@ -746,13 +751,13 @@ These constants are referenced by the following functions:
 |`FEEDER`|Thread used by some output plugins for transferring buffered audio from `FMOD_THREAD_TYPE.MIXER` to the sound output device.|
 |`STREAM`|Thread that decodes compressed audio to PCM for Sounds created as `FMOD_MODE.CREATESTREAM`.|
 |`FILE`|Thread that reads compressed audio from disk to be consumed by `FMOD_THREAD_TYPE.STREAM`.|
-|`NONBLOCKING`|Thread that processes the creation of Sounds asynchronously when opened with FMOD_NONBLOCKING.|
+|`NONBLOCKING`|Thread that processes the creation of Sounds asynchronously when opened with `FMOD_MODE.NONBLOCKING`.|
 |`RECORD`|Thread used by some output plugins for transferring audio from a microphone to `FMOD_THREAD_TYPE.MIXER`.|
 |`GEOMETRY`|Thread used by the Geometry system for performing background calculations.|
 |`PROFILER`|Thread for network communication when using `FMOD_INIT.PROFILE_ENABLE`.|
 |`STUDIO_UPDATE`|Thread for processing Studio API commands and scheduling sound playback.|
-|`STUDIO_LOAD_BANK`|Thread for asynchronously loading Studio::Bank metadata.|
-|`STUDIO_LOAD_SAMPLE`|Thread for asynchronously loading Studio::Bank sample data.|
+|`STUDIO_LOAD_BANK`|Thread for asynchronously loading [Studio::Bank](https://www.fmod.com/docs/2.02/api/studio-api-bank.html) metadata.|
+|`STUDIO_LOAD_SAMPLE`|Thread for asynchronously loading [Studio::Bank](https://www.fmod.com/docs/2.02/api/studio-api-bank.html) sample data.|
 |`CONVOLUTION1`|Thread for processing medium size delay lines for `FMOD_DSP_TYPE.CONVOLUTIONREVERB`.|
 |`CONVOLUTION2`|Thread for processing larger size delay lines for `FMOD_DSP_TYPE.CONVOLUTIONREVERB`.|
 
@@ -768,7 +773,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the error codes returned from every function.
+This enum specifies the error codes returned from every function.
 
 These constants are referenced by the following functions:
 
@@ -844,7 +849,7 @@ These constants are referenced by the following functions:
 |`ERR_TAGNOTFOUND`|The specified tag could not be found or there are no tags.|
 |`ERR_TOOMANYCHANNELS`|The Sound created exceeds the allowable input channel count. This can be increased using the 'maxinputchannels' parameter in [fmod_system_set_software_format](system#fmod_system_set_software_format).|
 |`ERR_TRUNCATED`|The retrieved string is too long to fit in the supplied buffer and has been truncated.|
-|`ERR_UNIMPLEMENTED`|Something in FMOD hasn't been implemented when it should be. Contact support.|
+|`ERR_UNIMPLEMENTED`|Something in FMOD hasn't been implemented when it should be. Contact FMOD support.|
 |`ERR_UNINITIALIZED`|This command failed because [fmod_system_init](system#fmod_system_init) or [fmod_system_set_driver](system#fmod_system_set_driver) was not called.|
 |`ERR_UNSUPPORTED`|A command issued was not supported by this object. Possibly a plugin without certain callbacks specified.|
 |`ERR_VERSION`|The version number of this file format is not supported.|
@@ -873,7 +878,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies built-in output types that can be used to run the mixer.
+This enum specifies built-in output types that can be used to run the mixer.
 
 <br>
 
@@ -894,7 +899,7 @@ This constant specifies built-in output types that can be used to run the mixer.
 
 <br />
 
-This constant specifies built-in output types that can be used to run the mixer.
+This enum specifies built-in output types that can be used to run the mixer.
 
 These constants are referenced by the following functions:
 
@@ -926,6 +931,7 @@ These constants are referenced by the following functions:
 |`AAUDIO`|Android - AAudio. (Default on Android 8.1 and above)|
 |`AUDIOWORKLET`|HTML5 - Web Audio AudioWorkletNode output. (Default on HTML5 if available)|
 |`PHASE`|iOS - PHASE framework. (Disabled)|
+|`OHAUDIO`|OpenHarmony - OHAudio.|
 
 <br>
 
@@ -939,7 +945,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the destination of log output when using the logging version of FMOD.
+This enum specifies the destination of log output when using the logging version of FMOD.
 
 These constants are referenced by the following functions:
 
@@ -965,7 +971,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies speaker mode types.
+This enum specifies speaker mode types.
 
 These constants are referenced by the following functions:
 
@@ -1008,7 +1014,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant assigns an enumeration for a speaker index.
+This enum assigns an enumeration for a speaker index.
 
 These constants are referenced by the following functions:
 
@@ -1045,7 +1051,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies speaker ordering for multi-channel signals.
+This enum specifies speaker ordering for multi-channel signals.
 
 These constants are referenced by the following structs:
 
@@ -1074,7 +1080,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the types of plugin used to extend functionality.
+This enum specifies the types of plugin used to extend functionality.
 
 <br>
 
@@ -1096,7 +1102,7 @@ This constant specifies the types of plugin used to extend functionality.
 
 <br />
 
-This constant specifies the recognized audio formats that can be loaded into a Sound.
+This enum specifies the recognized audio formats that can be loaded into a Sound.
 
 These constants are referenced by the following structs:
 
@@ -1145,7 +1151,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies values describes the native format of the hardware or software buffer that will be used.
+This enum specifies values describes the native format of the hardware or software buffer that will be used.
 
 These constants are referenced by the following structs:
 
@@ -1176,7 +1182,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies values describing what state a sound is in after `FMOD_MODE.NONBLOCKING` has been used to open it.
+This enum specifies values describing what state a sound is in after `FMOD_MODE.NONBLOCKING` has been used to open it.
 
 These constants are referenced by the following structs:
 
@@ -1207,7 +1213,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies values specifying behavior when a sound group's max audible value is exceeded.
+This enum specifies values specifying behavior when a sound group's max audible value is exceeded.
 
 These constants are referenced by the following functions:
 
@@ -1234,7 +1240,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the types of callbacks called by Channels and ChannelGroups.
+This enum specifies the types of callbacks called by Channels and ChannelGroups.
 
 These constants are referenced by the following functions:
 
@@ -1261,7 +1267,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies references to built-in DSP positions that reside in a Channel or ChannelGroup DSP chain.
+This enum specifies references to built-in DSP positions that reside in a Channel or ChannelGroup DSP chain.
 
 <br>
 
@@ -1283,7 +1289,7 @@ This constant specifies references to built-in DSP positions that reside in a Ch
 
 <br />
 
-This constant specifies identifiers used to represent the different types of instance in the error callback.
+This enum specifies identifiers used to represent the different types of instance in the error callback.
 
 <br>
 
@@ -1321,7 +1327,7 @@ This constant specifies identifiers used to represent the different types of ins
 
 <br />
 
-This constant specifies the list of interpolation types used for resampling.
+This enum specifies the list of interpolation types used for resampling.
 
 These constants are referenced by the following structs:
 
@@ -1349,7 +1355,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the types of callbacks called by DSPs.
+This enum specifies the types of callbacks called by DSPs.
 
 Callbacks are called from the game thread when set from the Core API or Studio API in synchronous mode, and from the Studio Update Thread when in default / async mode.
 
@@ -1375,7 +1381,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the list of connection types between 2 DSP nodes.
+This enum specifies the list of connection types between 2 DSP nodes.
 
 These constants are referenced by the following functions:
 
@@ -1403,7 +1409,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the list of tag data / metadata types that could be stored within a sound. These include id3 tags, metadata from netstreams and vorbis/asf data.
+This enum specifies the list of tag data / metadata types that could be stored within a sound. These include id3 tags, metadata from netstreams and vorbis/asf data.
 
 These constants are referenced by the following structs:
 
@@ -1437,7 +1443,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the list of tag data / metadata types.
+This enum specifies the list of tag data / metadata types.
 
 These constants are referenced by the following structs:
 
@@ -1467,7 +1473,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the port types available for routing audio.
+This enum specifies the port types available for routing audio.
 
 These constants are referenced by the following functions:
 
@@ -1497,7 +1503,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies file seek methods.
+This enum specifies file seek methods.
 
 <br>
 
@@ -1519,7 +1525,7 @@ This constant specifies file seek methods.
 
 <br />
 
-This constant specifies DSP types.
+This enum specifies DSP types.
 
 These constants are referenced by the following functions:
 
@@ -1545,8 +1551,8 @@ These constants are referenced by the following functions:
 |`PARAMEQ`|Attenuates or amplifies a selected frequency range. Deprecated and will be removed in a future release. See [FMOD_DSP_PARAMEQ](constants#fmod_dsp_parameq) for parameter information, [Effect reference - Parametric EQ](https://www.fmod.com/docs/2.02/api/effects-reference.html#parametric-eq) for overview.|
 |`PITCHSHIFT`|Bends the pitch of a sound without changing the speed of playback. See [FMOD_DSP_PITCHSHIFT](constants#fmod_dsp_pitchshift) for parameter information, [Effect reference - Pitch Shifter](https://www.fmod.com/docs/2.02/api/effects-reference.html#pitch-shifter) for overview.|
 |`CHORUS`|Produces a chorus effect on the sound. See [FMOD_DSP_CHORUS](constants#fmod_dsp_chorus) for parameter information, [Effect reference - Chorus](https://www.fmod.com/docs/2.02/api/effects-reference.html#chorus) for overview.|
-|`VSTPLUGIN`|Allows the use of Steinberg VST plugins.|
-|`WINAMPPLUGIN`|Allows the use of Nullsoft Winamp plugins.|
+|`VSTPLUGIN`|Allows the use of Steinberg VST plugins. Note that plugins are currently not implemented in the extension.|
+|`WINAMPPLUGIN`|Allows the use of Nullsoft Winamp plugins. Note that plugins are currently not implemented in the extension.|
 |`ITECHO`|Produces an echo on the sound and fades out at the desired rate as is used in Impulse Tracker. See [FMOD_DSP_ITECHO](constants#fmod_dsp_itecho) for parameter information, [Effect reference - IT Echo](https://www.fmod.com/docs/2.02/api/effects-reference.html#it-echo) for overview.|
 |`COMPRESSOR`|Dynamic compression (linked/unlinked multi-channel, wideband). See [FMOD_DSP_COMPRESSOR](constants#fmod_dsp_compressor) for parameter information, [Effect reference - Compressor](https://www.fmod.com/docs/2.02/api/effects-reference.html#compressor) for overview.|
 |`SFXREVERB`|I3DL2 reverb effect. See [FMOD_DSP_SFXREVERB](constants#fmod_dsp_sfxreverb) for parameter information, [Effect reference - SFX Reverb](https://www.fmod.com/docs/2.02/api/effects-reference.html#sfx-reverb) for overview.|
@@ -1580,7 +1586,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies oscillator DSP parameter types.
+This enum specifies oscillator DSP parameter types.
 
 <br>
 
@@ -1601,7 +1607,7 @@ This constant specifies oscillator DSP parameter types.
 
 <br />
 
-This constant specifies lowpass DSP parameter types.
+This enum specifies lowpass DSP parameter types.
 
 Deprecated and will be removed in a future release, emulate with `FMOD_DSP_TYPE.MULTIBAND_EQ`.
 
@@ -1624,7 +1630,7 @@ Deprecated and will be removed in a future release, emulate with `FMOD_DSP_TYPE.
 
 <br />
 
-This constant specifies lowpass DSP parameter types.
+This enum specifies lowpass DSP parameter types.
 
 <br>
 
@@ -1645,7 +1651,7 @@ This constant specifies lowpass DSP parameter types.
 
 <br />
 
-This constant specifies highpass DSP parameter types.
+This enum specifies highpass DSP parameter types.
 
 <br>
 
@@ -1666,7 +1672,7 @@ This constant specifies highpass DSP parameter types.
 
 <br />
 
-This constant specifies echo DSP parameter types.
+This enum specifies echo DSP parameter types.
 
 <br>
 
@@ -1689,7 +1695,7 @@ This constant specifies echo DSP parameter types.
 
 <br />
 
-This constant specifies fader DSP parameter types.
+This enum specifies fader DSP parameter types.
 
 <br>
 
@@ -1710,7 +1716,7 @@ This constant specifies fader DSP parameter types.
 
 <br />
 
-This constant specifies flange DSP parameter types.
+This enum specifies flange DSP parameter types.
 
 <br>
 
@@ -1732,7 +1738,7 @@ This constant specifies flange DSP parameter types.
 
 <br />
 
-This constant specifies distortion DSP parameter types.
+This enum specifies distortion DSP parameter types.
 
 <br>
 
@@ -1752,7 +1758,7 @@ This constant specifies distortion DSP parameter types.
 
 <br />
 
-This constant specifies normalize DSP parameter types.
+This enum specifies normalize DSP parameter types.
 
 Normalize amplifies the sound based on the maximum peaks within the signal. For example if the maximum peaks in the signal were 50% of the bandwidth, it would scale the whole sound by 2.
 
@@ -1782,7 +1788,7 @@ To avoid very sudden changes in volume level based on small samples of new data,
 
 <br />
 
-This constant specifies limited DSP parameter types.
+This enum specifies limited DSP parameter types.
 
 <br>
 
@@ -1805,7 +1811,7 @@ This constant specifies limited DSP parameter types.
 
 <br />
 
-This constant specifies parametric EQ DSP parameter types.
+This enum specifies parametric EQ DSP parameter types.
 
 Deprecated and will be removed in a future release, to emulate with `FMOD_DSP_TYPE.MULTIBAND_EQ`:
 
@@ -1833,7 +1839,7 @@ When the gain is set to zero decibels the sound will be unaffected and represent
 
 <br />
 
-This constant specifies multiband EQ DSP parameter types.
+This enum specifies multiband EQ DSP parameter types.
 
 Flexible five band parametric equalizer.
 
@@ -1874,7 +1880,7 @@ Flexible five band parametric equalizer.
 
 <br />
 
-This constant specifies multiband EQ Filter types.
+This enum specifies multiband EQ Filter types.
 
 <br>
 
@@ -1906,7 +1912,7 @@ This constant specifies multiband EQ Filter types.
 
 <br />
 
-This constant specifies pitch shift DSP parameter types.
+This enum specifies pitch shift DSP parameter types.
 
 `FMOD_DSP_PITCHSHIFT.MAXCHANNELS` dictates the amount of memory allocated. By default, the maxchannels value is 0. If FMOD is set to stereo, the pitch shift unit will allocate enough memory for 2 channels. If it is 5.1, it will allocate enough memory for a 6 channel pitch shift, etc.
 
@@ -1937,7 +1943,7 @@ If a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) pitch s
 
 <br />
 
-This constant specifies chorus DSP parameter types.
+This enum specifies chorus DSP parameter types.
 
 Chorus is an effect where the sound is more 'spacious' due a copy of the signal being played along side the original, but with the delay of each copy modulating on a sine wave. As there are 2 versions of the same signal (dry vs wet), by default each signal is given 50% mix, so that the total is not louder than the original unaffected signal.
 
@@ -1961,7 +1967,7 @@ Chorus is an effect where the sound is more 'spacious' due a copy of the signal 
 
 <br />
 
-This constant specifies IT Echo DSP parameter types.
+This enum specifies IT Echo DSP parameter types.
 
 This is effectively a software based echo filter that emulates the DirectX DMO echo effect. Impulse tracker files can support this, and FMOD will produce the effect on ANY platform, not just those that support DirectX effects!
 
@@ -1993,7 +1999,7 @@ As this is a stereo filter made mainly for IT playback, it is targeted for stere
 
 <br />
 
-This constant specifies compressor DSP parameter types.
+This enum specifies compressor DSP parameter types.
 
 This is a multi-channel software limiter that is uniform across the whole spectrum.
 The limiter is not guaranteed to catch every peak above the threshold level, because it cannot apply gain reduction instantaneously - the time delay is determined by the attack time. However setting the attack time too short will distort the sound, so it is a compromise. High level peaks can be avoided by using a short attack time - but not too short, and setting the threshold a few decibels below the critical level.
@@ -2022,7 +2028,7 @@ The limiter is not guaranteed to catch every peak above the threshold level, bec
 
 <br />
 
-This constant specifies SFX Reverb DSP parameter types.
+This enum specifies SFX Reverb DSP parameter types.
 
 This is a high quality I3DL2 based reverb. On top of the I3DL2 property set, "Dry Level" is also included to allow the dry mix to be changed. These properties can be set with presets in [FMOD_REVERB_PRESETS](constants#fmod_reverb_presets).
 
@@ -2056,9 +2062,9 @@ This is a high quality I3DL2 based reverb. On top of the I3DL2 property set, "Dr
 
 <br />
 
-This constant specifies simple Lowpass DSP Parameter types.
+This enum specifies simple Lowpass DSP Parameter types.
 
-Deprecated and will be removed in a future release, to emulate with `FMOD_DSP_TYPE.MULTIBAND_EQ`:
+Deprecated and will be removed in a future release, emulate with `FMOD_DSP_TYPE.MULTIBAND_EQ`.
 
 This is a very simple low pass filter, based on two single-pole RC time-constant modules.
 
@@ -2082,13 +2088,7 @@ The emphasis is on speed rather than accuracy, so this should not be used for ta
 
 <br />
 
-This constant specifies delay DSP parameter types.
-
-> **:information_source: NOTE**
->
->  Every time MaxDelay is changed, the plugin re-allocates the delay buffer. This means the delay will disappear at that time while it refills its new buffer. A larger MaxDelay results in larger amounts of memory allocated.
-
-Channel delays above MaxDelay will be clipped to MaxDelay and the delay buffer will not be resized.
+This enum specifies delay DSP parameter types.
 
 <br>
 
@@ -2110,7 +2110,6 @@ Channel delays above MaxDelay will be clipped to MaxDelay and the delay buffer w
 |`CH13`|Channel #13 Delay.|
 |`CH14`|Channel #14 Delay.|
 |`CH15`|Channel #15 Delay.|
-|`MAXDELAY`|Maximum delay, for memory allocation purposes.|
 
 <br>
 
@@ -2124,7 +2123,7 @@ Channel delays above MaxDelay will be clipped to MaxDelay and the delay buffer w
 
 <br />
 
-This constant specifies tremolo DSP parameter types.
+This enum specifies tremolo DSP parameter types.
 
 The tremolo effect varies the amplitude of a sound. Depending on the settings, this unit can produce a tremolo, chopper or auto-pan effect.
 
@@ -2161,7 +2160,7 @@ The LFO can be synchronized using the `FMOD_DSP_TREMOLO.PHASE` parameter which s
 
 <br />
 
-This constant specifies send DSP parameter types.
+This enum specifies send DSP parameter types.
 
 <br>
 
@@ -2182,7 +2181,7 @@ This constant specifies send DSP parameter types.
 
 <br />
 
-This constant specifies return DSP parameter types.
+This enum specifies return DSP parameter types.
 
 <br>
 
@@ -2203,7 +2202,7 @@ This constant specifies return DSP parameter types.
 
 <br />
 
-This constant specifies simple Highpass DSP parameter types.
+This enum specifies simple Highpass DSP parameter types.
 
 <br>
 
@@ -2223,13 +2222,13 @@ This constant specifies simple Highpass DSP parameter types.
 
 <br />
 
-This constant specifies 2D Stereo Mode values for Pan DSP.
+This enum specifies 2D Stereo Mode values for Pan DSP.
 
 <br>
 
 |Member|Description|
 |----|----|
-|`DISTRIBUTED`|The parts of a stereo sound are spread around destination speakers based on `FMOD_DSP_PAN._2D_EXTENT` / `FMOD_DSP_PAN._2D_DIRECTION`|
+|`DISTRIBUTED`|The parts of a stereo sound are spread around destination speakers based on `FMOD_DSP_PAN._2D_EXTENT` / `FMOD_DSP_PAN._2D_DIRECTION`.|
 |`DISCRETE`|The L/R parts of a stereo sound are rotated around a circle based on `FMOD_DSP_PAN._2D_STEREO_AXIS` / `FMOD_DSP_PAN._2D_STEREO_SEPARATION`.|
 
 <br>
@@ -2244,7 +2243,7 @@ This constant specifies 2D Stereo Mode values for Pan DSP.
 
 <br />
 
-This constant specifies pan Mode values for Pan DSP.
+This enum specifies pan Mode values for Pan DSP.
 
 <br>
 
@@ -2266,7 +2265,7 @@ This constant specifies pan Mode values for Pan DSP.
 
 <br />
 
-This constant specifies 3D roll-off values for Pan DSP.
+This enum specifies 3D roll-off values for Pan DSP.
 
 Minimum and Maximum distance settings are controlled with `FMOD_DSP_PAN._3D_MIN_DISTANCE` and `FMOD_DSP_PAN._3D_MAX_DISTANCE`.
 
@@ -2294,7 +2293,7 @@ Custom roll-off can be defined by the programmer setting volume manually. Attenu
 
 <br />
 
-This constant specifies 3D Extent Mode values for Pan DSP.
+This enum specifies 3D Extent Mode values for Pan DSP.
 
 <br>
 
@@ -2316,7 +2315,7 @@ This constant specifies 3D Extent Mode values for Pan DSP.
 
 <br />
 
-This constant specifies pan DSP parameter types.
+This enum specifies pan DSP parameter types.
 
 `FMOD_DSP_PAN._3D_PAN_BLEND` controls the percentage of the effect supplied by `FMOD_DSP_PAN._2D_DIRECTION` and `FMOD_DSP_PAN._2D_EXTENT`.
 
@@ -2371,7 +2370,7 @@ When it is set to `FMOD_DSP_PAN_2D_STEREO_MODE_TYPE.DISTRIBUTED`, then standard 
 
 <br />
 
-This constant specifies crossover values for Three EQ DSP.
+This enum specifies crossover values for Three EQ DSP.
 
 <br>
 
@@ -2393,7 +2392,7 @@ This constant specifies crossover values for Three EQ DSP.
 
 <br />
 
-This constant specifies three EQ DSP parameter types.
+This enum specifies three EQ DSP parameter types.
 
 <br>
 
@@ -2418,7 +2417,7 @@ This constant specifies three EQ DSP parameter types.
 
 <br />
 
-This constant specifies the list of windowing methods for the FFT DSP.
+This enum specifies the list of windowing methods for the FFT DSP.
 
 Used in spectrum analysis to reduce leakage / transient signals interfering with the analysis. This is a problem with analysis of continuous signals that only have a small portion of the signal sample (the FFT window size). Windowing the signal with a curve or triangle tapers the sides of the FFT window to help alleviate this problem.
 
@@ -2449,10 +2448,10 @@ Not windowing is the same as `FMOD_DSP_FFT_WINDOW.RECT`, which is the default. I
 
 <br />
 
-This constant specifies FFT DSP parameter types.
+This enum specifies FFT DSP parameter types.
 
-Set the attributes for the spectrum analysis with `FMOD_DSP_FFT.WINDOWSIZE` and `FMOD_DSP_FFT.WINDOWTYPE`, and retrieve the results with FMOD_DSP_FFT_SPECTRUM and `FMOD_DSP_FFT.DOMINANT_FREQ`.
-`FMOD_DSP_FFT_SPECTRUM` stores its data in the `FMOD_DSP_PARAMETER_DATA_TYPE_FFT`. You will need to cast to this structure to get the right data.
+Set the attributes for the spectrum analysis with `FMOD_DSP_FFT.WINDOWSIZE` and `FMOD_DSP_FFT.WINDOWTYPE`, and retrieve the results with `FMOD_DSP_FFT.SPECTRUMDATA` and `FMOD_DSP_FFT.DOMINANT_FREQ`.
+`FMOD_DSP_FFT.SPECTRUMDATA` stores its data in the `FMOD_DSP_PARAMETER_DATA_TYPE_FFT`. You will need to cast to this structure to get the right data.
 
 <br>
 
@@ -2475,7 +2474,7 @@ Set the attributes for the spectrum analysis with `FMOD_DSP_FFT.WINDOWSIZE` and 
 
 <br />
 
-This constant specifies loudness meter DSP parameter types.
+This enum specifies loudness meter DSP parameter types.
 
 <br>
 
@@ -2497,7 +2496,7 @@ This constant specifies loudness meter DSP parameter types.
 
 <br />
 
-This constant specifies loudness meter state indicating update behavior.
+This enum specifies loudness meter state indicating update behavior.
 
 <br>
 
@@ -2521,7 +2520,7 @@ This constant specifies loudness meter state indicating update behavior.
 
 <br />
 
-This constant specifies parameter types for the `FMOD_DSP_TYPE.ENVELOPEFOLLOWER` unit. This is a simple envelope follower for tracking the signal level. This unit does not affect the incoming signal.
+This enum specifies parameter types for the `FMOD_DSP_TYPE.ENVELOPEFOLLOWER` unit. This is a simple envelope follower for tracking the signal level. This unit does not affect the incoming signal.
 
 <br>
 
@@ -2544,7 +2543,7 @@ This constant specifies parameter types for the `FMOD_DSP_TYPE.ENVELOPEFOLLOWER`
 
 <br />
 
-This constant specifies Convolution reverb DSP parameter types.
+This enum specifies Convolution reverb DSP parameter types.
 
 Convolution reverb is a reverberation effect that uses a recording of a physical space known as an Impulse Response file (or IR file) to generate frequency specific reverberation.
 
@@ -2569,7 +2568,7 @@ Convolution reverb is a reverberation effect that uses a recording of a physical
 
 <br />
 
-This constant specifies channel Mix DSP outgrouping parameter types.
+This enum specifies channel Mix DSP outgrouping parameter types.
 
 <br>
 
@@ -2596,7 +2595,7 @@ This constant specifies channel Mix DSP outgrouping parameter types.
 
 <br />
 
-This constant specifies channel Mix DSP parameter types.
+This enum specifies channel Mix DSP parameter types.
 
 For `FMOD_DSP_CHANNELMIX.OUTPUTGROUPING`, this value will set the output speaker format for the DSP which determines the number of output channels.
 
@@ -2684,7 +2683,7 @@ For input channels mapped to an output channel in excess of the number of output
 
 <br />
 
-This constant specifies speaker mode values for Transceiver DSP.
+This enum specifies speaker mode values for Transceiver DSP.
 
 The speaker mode of a transceiver buffer (of which there are up to 32 of) is determined automatically depending on the signal flowing through the transceiver effect, or it can be forced. Use a smaller fixed speaker mode buffer to save memory. Only relevant for transmitter dsps, as they control the format of the transceiver channel's buffer.
 
@@ -2713,7 +2712,7 @@ If the system's speaker mode is stereo or mono, it will not create a 3rd buffer,
 
 <br />
 
-This constant specifies transceiver DSP parameter types.
+This enum specifies transceiver DSP parameter types.
 
 <br>
 
@@ -2736,7 +2735,7 @@ This constant specifies transceiver DSP parameter types.
 
 <br />
 
-This constant specifies object based spatializer parameters.
+This enum specifies object based spatializer parameters.
 
 Signal processed by this DSP will be sent to the global object mixer (effectively a send), any DSP connected after this will receive silence.
 
@@ -2772,7 +2771,7 @@ For best results this DSP should be used with `FMOD_OUTPUTTYPE.WINSONIC` or `FMO
 
 <br />
 
-This constant specifies the output method used to interact with the mixer.
+This enum specifies the output method used to interact with the mixer.
 
 For hardware that presents a callback that must be filled immediately `FMOD_OUTPUT_METHOD.MIX_BUFFERED` is recommended as buffering occurs in a separate thread, reading from the mixer is simply a memcpy. Using `FMOD_OUTPUT_METHOD_MIX.DIRECT` is recommended if you want to take direct control of how and when the mixer runs.
 
@@ -2795,7 +2794,7 @@ For hardware that presents a callback that must be filled immediately `FMOD_OUTP
 
 <br />
 
-This constant holds the required memory alignment of banks in user memory.
+This macro holds the required memory alignment of banks in user memory.
 
 <br>
 
@@ -2811,7 +2810,7 @@ This constant holds the required memory alignment of banks in user memory.
 
 <br />
 
-This constant specifies FMOD Studio System initialization flags.
+This enum specifies FMOD Studio System initialization flags.
 
 These constants are referenced by the following functions:
 
@@ -2841,7 +2840,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies flags describing the behavior of a parameter.
+This enum specifies flags describing the behavior of a parameter.
 
 These constants are referenced by the following structs:
 
@@ -2869,7 +2868,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies the callback types for the Studio System callback.
+This enum specifies the callback types for the Studio System callback.
 
 Callbacks are called from the Studio Update Thread in default / async mode and the main (calling) thread in synchronous mode.
 
@@ -2900,7 +2899,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the FMOD Studio event callback types.
+This enum specifies the FMOD Studio event callback types.
 
 Callbacks are called from the Studio Update Thread in default / async mode and the main (calling) thread in synchronous mode.
 If using `FMOD_STUDIO_INIT.DEFERRED_CALLBACKS`, `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_MARKER` and `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_BEAT` are instead called from the main thread.
@@ -2947,7 +2946,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies flags to control bank loading.
+This enum specifies flags to control bank loading.
 
 These constants are referenced by the following functions:
 
@@ -2976,7 +2975,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies flags controling command capture.
+This enum specifies flags controling command capture.
 
 These constants are referenced by the following functions:
 
@@ -3003,7 +3002,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies flags controlling command replay.
+This enum specifies flags controlling command replay.
 
 <br>
 
@@ -3026,7 +3025,7 @@ This constant specifies flags controlling command replay.
 
 <br />
 
-This constant specifies the loading state of various objects.
+This enum specifies the loading state of various objects.
 
 These constants are referenced by the following functions:
 
@@ -3056,7 +3055,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies how to use the memory buffer passed to [fmod_studio_system_load_bank_memory](studio_system#fmod_studio_system_load_bank_memory).
+This enum specifies how to use the memory buffer passed to [fmod_studio_system_load_bank_memory](studio_system#fmod_studio_system_load_bank_memory).
 
 These constants are referenced by the following functions:
 
@@ -3081,7 +3080,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies event parameter types.
+This enum specifies event parameter types.
 
 `FMOD_STUDIO_PARAMETER_TYPE.GAME_CONTROLLED` type parameters may have their values set using the API. All other parameter types have their values automatically set by FMOD Studio when the system is updated.
 
@@ -3118,7 +3117,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant specifies user property types.
+This enum specifies user property types.
 
 These constants are referenced by the following structs:
 
@@ -3145,7 +3144,7 @@ These constants are referenced by the following structs:
 
 <br />
 
-This constant holds the definitions that describe built-in event properties.
+This enum holds the definitions that describe built-in event properties.
 
 A property that returns a value of -1 from [fmod_studio_event_instance_get_property](event_instance#fmod_studio_event_instance_get_property) means it will use the values set in Studio, use [fmod_studio_event_instance_set_property](event_instance#fmod_studio_event_instance_set_property) to override these values. You can revert the properties value to default by setting it to -1.
 
@@ -3177,7 +3176,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies the playback state of various objects.
+This enum specifies the playback state of various objects.
 
 These constants are referenced by the following functions:
 
@@ -3206,7 +3205,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies stop modes.
+This enum specifies stop modes.
 
 These constants are referenced by the following functions:
 
@@ -3232,7 +3231,7 @@ These constants are referenced by the following functions:
 
 <br />
 
-This constant specifies command replay command instance handle types.
+This enum specifies command replay command instance handle types.
 
 These constants are referenced by the following structs:
 

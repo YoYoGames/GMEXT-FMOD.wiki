@@ -3028,6 +3028,10 @@ This function sets a user value associated with the currently selected System ob
 
 > **:information_source: NOTE**
 >
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+
+> **:information_source: NOTE**
+>
 >  If you've created multiple systems, use [fmod_system_select](system#fmod_system_select) to select the FMOD system for which you want to set the user data and then call this function. After that, you can switch back using another call to [fmod_system_select](system#fmod_system_select).
 
 <br>
@@ -3063,6 +3067,10 @@ This function sets a user value associated with the currently selected System ob
 <br />
 
 This function retrieves the user value associated with the currently selected System object.
+
+> **:information_source: NOTE**
+>
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 > **:information_source: NOTE**
 >

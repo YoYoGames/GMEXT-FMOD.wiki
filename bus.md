@@ -351,7 +351,7 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [FMOD_PORT_INDEX](constants#fmod_port_index)
 
 <br>
 
@@ -369,7 +369,7 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 
 This function retrieves the core ChannelGroup.
 
-By default the ChannelGroup will only exist when it is needed; see [Signal Paths](https://www.fmod.com/docs/2.02/api/studio-guide.html#signal-paths) for details. If the ChannelGroup does not exist, this function will return `FMOD_RESULT.ERR_STUDIO_NOT_LOADED`.
+By default the ChannelGroup will only exist when it is needed; see [Signal Paths](https://www.fmod.com/docs/2.02/api/studio-guide.html#signal-paths) for details. If the ChannelGroup does not exist, the next call to [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_STUDIO_NOT_LOADED`.
 
 <br>
 

@@ -111,7 +111,7 @@ This function sets a 2 dimensional pan matrix that maps the signal from input ch
 
 A matrix element is referenced from the incoming matrix data as `out_channel * in_channel_hop + in_channel`.
 
-If null or equivalent is passed in via `matrix` a default upmix, downmix, or unit matrix will take its place. A unit matrix allows a signal to pass through unchanged.
+If 0 or equivalent is passed in via `matrix` a default upmix, downmix, or unit matrix will take its place. A unit matrix allows a signal to pass through unchanged.
 
 Example 5.1 unit matrix:
 
@@ -139,10 +139,10 @@ Example 5.1 unit matrix:
 |Argument|Type|Description|
 |----|----|----|
 |dsp_connection_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSPConnection.|
-|matrix|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel. Null or equivalent sets a 'default' matrix.|
+|matrix|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel. 0 or equivalent sets a 'default' matrix.|
 |out_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of output channels (rows) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)];|
 |in_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of input channels (columns) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)];|
-|in_channel_hop|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The width (total number of columns) of source `matrix`. Can be larger than `in_channels` to represent a smaller valid region inside a larger matrix. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)]; Defaults to `in_channels`.|
+|in_channel_hop|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The width (total number of columns) of source `matrix`. Can be larger than `in_channels` to represent a smaller valid region inside a larger matrix. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)]. Defaults to `in_channels`.|
 
 <br>
 
@@ -203,7 +203,7 @@ A matrix element is referenced from the incoming matrix data as `out_channel * i
 
 This function retrieves the connection's input DSP unit.
 
-If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection might not be ready because the DSP system is still queued to be connected, and may need to wait several milliseconds for the next mix to occur. If so the function will return `FMOD_RESULT.ERR_NOTREADY` and the value 0 will be returned.
+If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection might not be ready because the DSP system is still queued to be connected, and may need to wait several milliseconds for the next mix to occur. If so [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_NOTREADY` and the value 0 will be returned.
 
 <br>
 
@@ -273,7 +273,7 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 <br />
 
-This function retrieves the type of the connection between 2 DSP units.
+This function retrieves the type of DSP connection between 2 DSP units.
 
 <br>
 
@@ -307,7 +307,11 @@ This function retrieves the type of the connection between 2 DSP units.
 
 <br />
 
-This function sets a user value associated with this object.
+This function sets a floating-point user value associated with this object.
+
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -343,6 +347,10 @@ This function sets a user value associated with this object.
 <br />
 
 This function retrieves the floating-point user value associated with this object, as set by an earlier call to [fmod_dsp_connection_set_user_data](dsp_connection#fmod_dsp_connection_set_user_data).
+
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -645,6 +645,10 @@ This function retrieves the number of polygons in this object.
 
 This function sets a floating-point user value associated with this object.
 
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+
 <br>
 
 **Syntax:**
@@ -679,6 +683,10 @@ This function sets a floating-point user value associated with this object.
 <br />
 
 This function retrieves a user value associated with this object, as set with an earlier call to [fmod_geometry_set_user_data](geometry#fmod_geometry_set_user_data).
+
+> **:information_source: NOTE**
+>
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

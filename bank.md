@@ -45,7 +45,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function is used to check the loading state of a bank which has been loaded asynchronously using the `FMOD_STUDIO_LOAD_BANK.NONBLOCKING` flag, or is pending unload following a call to [fmod_studio_bank_unload](bank#fmod_studio_bank_unload).
 
-If an asynchronous load failed due to a file error, state will contain `FMOD_STUDIO_LOADING_STATE.ERROR` and the return code from this function will be the error code of the bank load function.
+If an asynchronous load failed due to a file error, state will contain `FMOD_STUDIO_LOADING_STATE.ERROR` and the return code from the next [fmod_last_result](misc#fmod_last_result) call will be the error code of the bank load function.
 
 <br>
 
@@ -195,7 +195,7 @@ This function unloads the bank.
 
 This will destroy all objects created from the bank, unload all sample data inside the bank, and invalidate all API handles referring to the bank.
 
-If the bank was loaded from user-managed memory, e.g. by [fmod_studio_system_load_bank_memory](studio_system#fmod_studio_system_load_bank_memory) with the `FMOD_STUDIO_LOAD_MEMORY_MODE.MEMORY_POINT` mode, then the memory must not be freed until the unload has completed. Poll the loading state using [fmod_studio_bank_get_loading_state](bank#fmod_studio_bank_get_loading_state) or use the `FMOD_STUDIO_SYSTEM_CALLBACK.BANK_UNLOAD` system callback to determine when it is safe to free the memory.
+If the bank was loaded from user-managed memory, e.g. by [fmod_studio_system_load_bank_memory](studio_system#fmod_studio_system_load_bank_memory) with the `FMOD_STUDIO_LOAD_MEMORY_MODE.MEMORY_POINT` mode, then the memory must not be freed until the unload has completed. Poll the loading state using [fmod_studio_bank_get_loading_state](bank#fmod_studio_bank_get_loading_state) or use the `FMOD_STUDIO_SYSTEM_CALLBACK.BANK_UNLOAD` system callback (see [fmod_studio_system_set_callback](studio_system#fmod_studio_system_set_callback)) to determine when it is safe to free the memory.
 
 <br>
 
@@ -269,8 +269,6 @@ This function retrieves an array containing the buses in the bank.
 
 May be used in conjunction with [fmod_studio_bank_get_bus_count](bank#fmod_studio_bank_get_bus_count) to enumerate the buses in the bank.
 
-This function returns a maximum of capacity buses from the bank. If the bank contains more than capacity buses, additional buses will be silently ignored.
-
 <br>
 
 **Syntax:**
@@ -342,8 +340,6 @@ This function counts the events which were added to the bank by the sound design
 <br />
 
 This function retrieves an array containing the event descriptions in the bank.
-
-This will return a maximum of capacity events from the bank. If the bank contains more than capacity events, then additional events will be silently ignored.
 
 May be used in conjunction with [fmod_studio_bank_get_event_count](bank#fmod_studio_bank_get_event_count) to enumerate the events in the bank.
 
@@ -421,10 +417,6 @@ This function retrieves a string table entry.
 
 May be used in conjunction with [fmod_studio_bank_get_string_count](bank#fmod_studio_bank_get_string_count) to enumerate the string table in a bank.
 
-If the path is longer than size then it is truncated and this function returns FMOD_RESULT.ERR_TRUNCATED.
-
-The retrieved parameter can be used to get the buffer size required to hold the full path.
-
 <br>
 
 **Syntax:**
@@ -498,8 +490,6 @@ This function retrieves an array containing the VCAs in the bank.
 
 May be used in conjunction with [fmod_studio_bank_get_vca_count](bank#fmod_studio_bank_get_vca_count) to enumerate the VCAs in a bank.
 
-This returns a maximum of capacity VCAs from the bank. If the bank contains more than capacity VCAs, additional VCAs will be silently ignored.
-
 <br>
 
 **Syntax:**
@@ -568,9 +558,7 @@ This function retrieves the GUID of the given bank.
 
 This function retrieves the path of the given bank.
 
-The strings bank must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned.
-
-If the path is longer than size then it is truncated and this function returns `FMOD_RESULT.ERR_TRUNCATED`.
+The strings bank must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned in the next [fmod_last_result](misc#fmod_last_result) call.
 
 <br>
 

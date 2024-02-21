@@ -2,6 +2,20 @@
 
 # **Structs**
 
+This module contains the structs used by the FMOD extension.
+
+When a function of the FMOD extension returns multiple values, it returns them as a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) or as an [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of structs.
+This happens in two situations:
+
+* The original FMOD function returns multiple values through [Out](https://www.fmod.com/docs/2.02/api/glossary.html#documentation-conventions) parameters. The extension groups these values into a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) of which you can access variables by name. For example: [fmod_system_get_record_driver_info](system#fmod_system_get_record_driver_info) returns a [FmodSystemRecordDriverInfo](structs#fmodsystemrecorddriverinfo).
+* The original FMOD function returns multiple values in an FMOD "struct". The extension also groups these values into a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm), which has the same variables as the corresponding FMOD "struct". For example: [fmod_studio_system_get_sound_info](studio_system#fmod_studio_system_get_sound_info) returns a [FmodStudioSoundInfo](structs#fmodstudiosoundinfo), which maps to FMOD's [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_sound_info) struct.
+
+The returned [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm)s are not actually created using the constructor function of their type. They do, however, have identical variable names.
+
+> **:information_source: NOTE**
+>
+>  The FMOD extension is able to return these more complex data types (i.e. other than [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) and [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)) by packing the values received from FMOD into a [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) and unpacking them on the other side.
+
 ## Structs
 
 This module offers a collection of structs, which serve as custom data models for organizing and structuring data. Explore the provided structs to better understand the relationships between data elements and simplify your data manipulation tasks.
@@ -44,6 +58,8 @@ This module offers a collection of structs, which serve as custom data models fo
 * [FmodDSPWetDryMixInfo](structs#fmoddspwetdrymixinfo)
 * [FmodDSPInfo](structs#fmoddspinfo)
 * [FmodDSPConnectionMixMatrix](structs#fmoddspconnectionmixmatrix)
+* [FmodDspParameterDesc](structs#fmoddspparameterdesc)
+* [FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)
 * [FmodGeometryPolygonAttributes](structs#fmodgeometrypolygonattributes)
 * [FmodGeometryRotation](structs#fmodgeometryrotation)
 * [FmodReverb3DAttributes](structs#fmodreverb3dattributes)
@@ -198,8 +214,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|loop_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, {function.fmod_sound_get_length} - 1].|
-|loop_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [0, {function.fmod_sound_get_length} - 1].|
+|loop_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
+|loop_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
 
 <br>
 
@@ -345,7 +361,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |current_alloced|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The currently allocated memory at the time of the call.|
-|max_alloced|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum allocated memory since [fmod_system_init](system#fmod_system_init) or Memory_Initialize.|
+|max_alloced|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum allocated memory since [fmod_system_init](system#fmod_system_init).|
 
 <br>
 
@@ -372,12 +388,12 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read starting at `fileoffset`, or the length of the Sound to create for `FMOD_MODE.OPENUSER`, or the length of `name_or_data` for `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT`.|
+|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read starting at `file_offset`, or the length of the Sound to create for `FMOD_MODE.OPENUSER`, or the length of `name_or_buff` for `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT`.|
 |file_offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The file offset (in bytes) to start reading from.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`. A value in the range [0, `FMOD_MAX_CHANNEL_WIDTH`].|
+|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
 |default_frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default frequency (in Hertz) of sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`.|
 |format|[FMOD_SOUND_FORMAT](constants#fmod_sound_format)|The format of sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`.|
-|decode_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size (in samples) of the decoded buffer for `FMOD_MODE.CREATESTREAM`, or the block size used with `pcmreadcallback` for `FMOD_MODE.OPENUSER`.|
+|decode_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size (in samples) of the decoded buffer for `FMOD_MODE.CREATESTREAM`, or the block size used for `FMOD_MODE.OPENUSER`.|
 |initial_subsound|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial subsound to seek to for `FMOD_MODE.CREATESTREAM`.|
 |num_subsounds|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of subsounds available for `FMOD_MODE.OPENUSER`, or the maximum subsounds to load from file.|
 |inclusion_list_num|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The list of subsound indices to load from file.|
@@ -389,7 +405,7 @@ This struct is referenced by the following structs:
 |channel_order|[FMOD_CHANNELORDER](constants#fmod_channelorder)|Custom ordering of speakers for this sound data.|
 |initial_seek_position|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial position to seek to for `FMOD_MODE.CREATESTREAM`.|
 |initial_seek_pos_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time units for `initial_seek_position`.|
-|ignore_set_filesystem|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore System::setFileSystem and `FMOD_CREATESOUNDEXINFO` file callbacks.|
+|ignore_set_filesystem|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore [System::setFileSystem](https://www.fmod.com/docs/2.02/api/core-api-system.html#system_setfilesystem) and `FMOD_CREATESOUNDEXINFO` file callbacks. Not implemented.|
 |audio_queue_policy|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The hardware / software decoding policy for `FMOD_SOUND_TYPE.AUDIOQUEUE`, see `FMOD_AUDIOQUEUE_CODECPOLICY`.|
 |min_midi_granularity|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer granularity for `FMOD_SOUND_TYPE.MIDI` sounds, smaller numbers give a more accurate reproduction at the cost of higher CPU usage.|
 |non_block_thread_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The thread index to execute `FMOD_MODE.NONBLOCKING` loads on for parallel Sound loading.|
@@ -408,7 +424,7 @@ This struct stores advanced configuration settings.
 
 This is a structure to allow configuration of lesser used system level settings. These tweaks generally allow the user to set resource limits and customize settings to better fit their application.
 
-Specifying one of the codec maximums will help determine the maximum CPU usage of playing `FMOD_MODE.CREATECOMPRESSEDSAMPLE` Sounds of that type as well as the memory requirements. Memory will be allocated for 'up front' (during [fmod_system_init](system#fmod_system_init)) if these values are specified as non zero. If any are zero, it allocates memory for the codec whenever a file of the type in question is loaded. So if `maxMPEGCodecs` is 0 for example, it will allocate memory for the MPEG codecs the first time an MP3 is loaded or an MP3 based .FSB file is loaded.
+Specifying one of the codec maximums will help determine the maximum CPU usage of playing `FMOD_MODE.CREATECOMPRESSEDSAMPLE` Sounds of that type as well as the memory requirements. Memory will be allocated for 'up front' (during [fmod_system_init](system#fmod_system_init)) if these values are specified as non zero. If any are zero, it allocates memory for the codec whenever a file of the type in question is loaded. So if `max_mpeg_codecs` is 0 for example, it will allocate memory for the MPEG codecs the first time an MP3 is loaded or an MP3 based .FSB file is loaded.
 
 Setting `dsp_buffer_pool_size` will pre-allocate memory for the FMOD DSP network. See [DSP architecture guide](https://www.fmod.com/docs/2.02/api/white-papers-dsp-architecture.html). By default 8 buffers are created up front. A large network might require more if the aim is to avoid real-time allocations from the FMOD mixer thread.
 
@@ -435,7 +451,7 @@ This struct is referenced by the following functions:
 |geometry_max_fade_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Geometry](https://www.fmod.com/docs/2.02/api/core-api-geometry.html), the maximum time it takes for a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) to fade to the new volume level when its occlusion changes.|
 |distance_filter_center_freq|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.CHANNEL_DISTANCEFILTER`, the default center frequency for the distance filtering effect. A value in the range [10, 22050].|
 |reverb_3d_instance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Reverb3D](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html), selects which global reverb instance to use. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
-|dsp_buffer_pool_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `bufferlength` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_speakermode)). ie 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32KB.|
+|dsp_buffer_pool_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `buffer_length` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_speakermode)). i.e. 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32kB.|
 |resampler_method|[FMOD_DSP_RESAMPLER](constants#fmod_dsp_resampler)|The resampling method used by [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html).|
 |random_seed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The seed value to initialize the internal random number generator.|
 |max_convolution_threads|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of CPU threads to use for `FMOD_DSP_TYPE.CONVOLUTIONREVERB` effect. 1 = effect is entirely processed inside the `FMOD_THREAD_TYPE.MIXER` thread. 2 and 3 offloads different parts of the convolution processing into different threads (`FMOD_THREAD_TYPE.CONVOLUTION1` and `FMOD_THREAD_TYPE.CONVOLUTION2` to increase throughput. A value in the range [0, 3].|
@@ -550,7 +566,7 @@ This struct is referenced by the following functions:
 |----|----|----|
 |x|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D X position relative to the listener. -1 = left, 0 = middle, +1 = right.|
 |y|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D Y position relative to the listener. -1 = back, 0 = middle, +1 = front.|
-|active|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of the speaker. True = included in 3D calculations, False = ignored.|
+|active|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of the speaker. `true` = included in 3D calculations, `false` = ignored.|
 
 <br>
 
@@ -727,7 +743,7 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|custom|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `customLevel` instead.|
+|custom|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `custom_level` instead.|
 |custom_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The attenuation factor where 1 represents no attenuation and 0 represents complete attenuation.|
 |center_freq|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The center frequency of the band-pass filter used to simulate distance attenuation. A value in the range [10, 22050]. 0 for default of `FmodSystemAdvancedSettings.distance_filter_center_freq`.|
 
@@ -750,7 +766,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |min_dist|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [0, `infinity`]. Default is 1.|
-|max_dist|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [`min`, `infinity`]. Default is 1.|
+|max_dist|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [`min_dist`, `infinity`]. Default is 1.|
 
 <br>
 
@@ -817,8 +833,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_TAIL`) node. Expressed in samples.|
-|parent_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_TAIL`) node of the parent ChannelGroup. Expressed in samples.|
+|dsp_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node. Expressed in samples.|
+|parent_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node of the parent ChannelGroup. Expressed in samples.|
 
 <br>
 
@@ -1052,6 +1068,58 @@ This struct is referenced by the following functions:
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
+# FmodDspParameterDesc
+
+> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_desc)
+
+This struct is a base structure for DSP parameter descriptions.
+
+This struct is referenced by the following functions:
+
+* [fmod_dsp_get_parameter_info](DSP#fmod_dsp_get_parameter_info)
+
+<br>
+
+|Member|Type|Description|
+|----|----|----|
+|type|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter type ([FMOD_DSP_PARAMETER_TYPE](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_type)).|
+|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
+|label|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unit type label.|
+|description|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the parameter.|
+|int_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The integer value in case of an integer.|
+|float_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The floating-point value in case of a float.|
+|bool_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The boolean value in case of a boolean.|
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FmodDspParameterDescValue
+
+> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC_*](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_desc_bool)
+
+This struct stores a parameter description.
+
+This struct is referenced by the following structs:
+
+* [FmodDspParameterDesc](structs#fmoddspparameterdesc)
+
+<br>
+
+|Member|Type|Description|
+|----|----|----|
+|default_val|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default value.|
+|minimum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum value.|
+|maximum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum value.|
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
 # FmodGeometryPolygonAttributes
 
 This struct stores the attributes for a polygon.
@@ -1184,7 +1252,7 @@ This struct is referenced by the following functions:
 |name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The tag name.|
 |type|[FMOD_TAGTYPE](constants#fmod_tagtype)|The tag type.|
 |update|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|True if this tag has been updated since last being accessed with [fmod_sound_get_tag](sound#fmod_sound_get_tag).|
-|data_len|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the binary tag data, in bytes. For example, an [ID3v1](https://en.wikipedia.org/wiki/ID3) tag is always 128. Other tag types store more data and can have a variable size.|
+|data_len|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the binary tag data, in bytes. For example, an [ID3v1](https://en.wikipedia.org/wiki/ID3) tag always consists of 128 bytes. Other tag types store more data and can have a variable size.|
 |data_type|[FMOD_TAGDATATYPE](constants#fmod_tagdatatype)|Tge tag data type.|
 
 <br>
@@ -1229,7 +1297,7 @@ This struct is referenced by the following functions:
 |open_state|[FMOD_OPENSTATE](constants#fmod_openstate)|The open state of a sound.|
 |percent_buffered|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The filled percentage of a stream's file buffer.|
 |starving|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The starving state. `true` if a stream has decoded more than the stream file buffer has ready.|
-|disk_busy|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The disk is currently being accessed for this sound.|
+|disk_busy|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the disk is currently being accessed for this sound.|
 
 <br>
 
@@ -1250,7 +1318,7 @@ This struct is referenced by the following structs:
 |Member|Type|Description|
 |----|----|----|
 |length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data chunk, in bytes.|
-|patch_address|[Pointer](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The address of the data chunk in FMOD's memory (required in the later call [fmod_sound_unlock](sound#fmod_sound_unlock)).|
+|patch_address|[Pointer](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The address of the data chunk in FMOD's memory (required in the later call to [fmod_sound_unlock](sound#fmod_sound_unlock)).|
 
 <br>
 

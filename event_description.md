@@ -137,8 +137,6 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_list
 
 This function retrieves an array containing the instances in the given EventDescription.
 
-This returns a maximum of capacity instances. If more than capacity instances have been created then additional instances will be silently ignored.
-
 May be used in conjunction with [fmod_studio_event_description_get_instance_count](event_description#fmod_studio_event_description_get_instance_count) to enumerate the instances of this event.
 
 <br>
@@ -1171,6 +1169,8 @@ This allows a real value to be attached to this object. See [User Data](https://
 <br />
 
 This function retrieves the real value attached to the object in [fmod_studio_event_description_set_user_data](event_description#fmod_studio_event_description_set_user_data).
+
+Returns `NaN` when no attached value is found.
 
 <br>
 

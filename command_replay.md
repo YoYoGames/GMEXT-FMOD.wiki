@@ -84,7 +84,7 @@ This function sets a path substition that will be used when loading banks with t
 
 <br />
 
-This function enables the create event instance callback.
+This function enables the create event instance callback, received in the Async Social event.
 
 The create instance callback is invoked each time a [fmod_studio_event_description_create_instance](event_description#fmod_studio_event_description_create_instance) command is processed.
 
@@ -141,7 +141,7 @@ The Social Async event executed for the create event instance callback
 
 <br />
 
-This function enables a callback that is issued each time the replay reaches a new frame.
+This function enables a callback that is issued each time the replay reaches a new frame. This is received in the Async Social event.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -192,7 +192,7 @@ The Social Async event executed for the create event instance callback
 
 <br />
 
-This function enables the bank loading callback.
+This function enables the bank loading callback, received in the Async Social event.
 
 The load bank callback is invoked whenever any of the Studio load bank functions are reached.
 
@@ -327,7 +327,7 @@ If the `FMOD_STUDIO_COMMANDREPLAY.SKIP_CLEANUP` flag has been used then the syst
 
 This function retrieves the progress through the command replay.
 
-If this function is called before [fmod_studio_command_replay_start](command_replay#fmod_studio_command_replay_start) then both commandindex and currenttime (in the returned struct) will be returned as 0. If this function is called after [fmod_studio_command_replay_stop](command_replay#fmod_studio_command_replay_stop) then the index and time of the last command which was replayed will be returned.
+If this function is called before [fmod_studio_command_replay_start](command_replay#fmod_studio_command_replay_start) then both `commandindex` and `currenttime` (in the returned struct) will be returned as 0. If this function is called after [fmod_studio_command_replay_stop](command_replay#fmod_studio_command_replay_stop) then the index and time of the last command which was replayed will be returned.
 
 <br>
 

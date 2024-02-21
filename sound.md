@@ -145,7 +145,7 @@ A length of 0xFFFFFFFF means the sound is of unlimited length, such as an intern
 
 > **:information_source: NOTE**
 >
->  Using a VBR (Variable Bit Rate) source that does not have metadata containing its accurate length (such as un-tagged MP3 or MOD/S3M/XM/IT) may return inaccurate length values. For these formats, use `FMOD_MODE.ACCURATETIME` when creating the sound. This will cause a slight delay and memory increase, as FMOD will scan the whole during creation to find the correct length. This flag also creates a seek table to enable sample accurate seeking.
+>  Using a VBR (Variable Bit Rate) source that does not have metadata containing its accurate length (such as untagged MP3 or MOD/S3M/XM/IT) may return inaccurate length values. For these formats, use `FMOD_MODE.ACCURATETIME` when creating the sound. This will cause a slight delay and memory increase, as FMOD will scan the whole during creation to find the correct length. This flag also creates a seek table to enable sample accurate seeking.
 
 <br>
 
@@ -229,7 +229,7 @@ The number of tags available can be found with [fmod_sound_get_num_tags](sound#f
 Displaying or retrieving tags can be done in 3 different ways:
 
 * All tags can be continuously retrieved by looping from 0 to the `num_tags` value in [fmod_sound_get_num_tags](sound#fmod_sound_get_num_tags) - 1. Updated tags will refresh automatically, and the `update` member of the [FmodSoundTag](structs#fmodsoundtag) structure will be set to `true` if a tag has been updated, due to something like a netstream changing the song name for example.
-* Tags can be retrieved by specifying -1 as the index and only updating tags that are returned. If all tags are retrieved and this function is called the function will return an error of `FMOD_RESULT.ERR_TAGNOTFOUND`.
+* Tags can be retrieved by specifying -1 as the index and only updating tags that are returned. If all tags are retrieved and this function is called [fmod_last_result](misc#fmod_last_result) will return an error of `FMOD_RESULT.ERR_TAGNOTFOUND`.
 * Specific tags can be retrieved by specifying a name parameter. The index can be 0 based or -1 in the same fashion as described previously.
 
 > **:information_source: NOTE**
@@ -329,8 +329,8 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 |Argument|Type|Description|
 |----|----|----|
 |sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|inside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, expressed in degrees. This is the angle spread within which the sound is unattenuated. A value in the range [0, ]. The default is 360.|
-|outside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, expressed in degrees. This is the angle spread outside of which the sound is attenuated to its outsidevolume. A value in the range [, 360]. The default is 360.|
+|inside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, expressed in degrees. This is the angle spread within which the sound is unattenuated. A value in the range [0, 360]. The default is 360.|
+|outside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, expressed in degrees. This is the angle spread outside of which the sound is attenuated to its `outside_volume`. A value in the range [0, 360]. The default is 360.|
 |outside_volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A value in the range [0, 1]. The default is 1.|
 
 <br>
@@ -485,9 +485,9 @@ This function sets the minimum and maximum audible distance for a 3D sound.
 The distances are meant to simulate the 'size' of a sound. Reducing the `min` distance will mean the sound appears smaller in the world, and in some modes makes the volume attenuate faster as the listener moves away from the sound.
 Increasing the `min` distance simulates a larger sound in the world, and in some modes makes the volume attenuate slower as the listener moves away from the sound.
 
-`max` will affect attenuation differently based on roll-off mode set in the mode parameter of $(function.fmod_system_create_sound), [fmod_system_create_stream](system#fmod_system_create_stream), [fmod_sound_set_mode](sound#fmod_sound_set_mode) or [fmod_channel_control_set_mode](channel_control#fmod_channel_control_set_mode).
+`max` will affect attenuation differently based on roll-off mode set in the mode parameter of [fmod_system_create_sound](system#fmod_system_create_sound), [fmod_system_create_stream](system#fmod_system_create_stream), [fmod_sound_set_mode](sound#fmod_sound_set_mode) or [fmod_channel_control_set_mode](channel_control#fmod_channel_control_set_mode).
 
-For these modes the volume will attenuate to 0 volume (silence), when the distance from the sound is equal to or further than the max distance:
+For these modes the volume will attenuate to 0 volume (silence), when the distance from the sound is equal to or further than the `max` distance:
 
 * `FMOD_MODE.AS_3D_LINEARROLLOFF`
 * `FMOD_MODE.AS_3D_LINEARSQUAREROLLOFF`
@@ -1139,7 +1139,7 @@ See also: [FMOD_MODE](constants#fmod_mode)
 
 This function reads data from an opened sound to a specified [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm), using FMOD's internal codecs.
 
-It function returns the actual number of bytes written to the buffer or -1 in case of an error.
+It returns the actual number of bytes written to the buffer or -1 in case of an error.
 
 This can be used for decoding data offline in small pieces (or big pieces), rather than playing and capturing it, or loading the whole file at once and having to [fmod_sound_lock](sound#fmod_sound_lock) / [fmod_sound_unlock](sound#fmod_sound_unlock) the data.
 
@@ -1265,7 +1265,7 @@ It is not possible to lock the following:
 |----|----|----|
 |sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 |offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the sound's buffer to be retrieved, in bytes.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Length of the data required to be retrieved.|
+|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data required to be retrieved.|
 |buff1|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the first part of the locked data to.|
 |buff2|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the second part of the locked data to. This will only be written to if the `offset` + `length` has exceeded the length of the sample buffer.|
 
@@ -1524,7 +1524,7 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 |Argument|Type|Description|
 |----|----|----|
 |sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|point_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sync point. A value in the range [0, [fmod_sound_get_num_sync_points](sound#fmod_sound_get_num_sync_points)].|
+|point_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sync point. A value in the range [0, [fmod_sound_get_num_sync_points](sound#fmod_sound_get_num_sync_points) - 1].|
 |offset_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The format in which to return the sync point offset.|
 
 <br>
@@ -1733,6 +1733,10 @@ This function retrieves the parent System object.
 
 This function sets a floating-point user value associated with this object.
 
+> **:information_source: NOTE**
+>
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+
 <br>
 
 **Syntax:**
@@ -1767,6 +1771,10 @@ This function sets a floating-point user value associated with this object.
 <br />
 
 This function retrieves a user value associated with this object, set with [fmod_sound_set_user_data](sound#fmod_sound_set_user_data).
+
+> **:information_source: NOTE**
+>
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 
