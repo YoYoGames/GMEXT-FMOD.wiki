@@ -26,4 +26,3 @@
  * [Event Instance](event_instance)
  * [FMOD Studio System](studio_system)
  * [VCA](studio_vca)
- * [Channel](channel)
