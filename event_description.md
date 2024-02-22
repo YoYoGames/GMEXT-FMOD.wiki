@@ -77,13 +77,13 @@ Sample data can be loaded ahead of time with [fmod_studio_event_description_load
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -113,13 +113,13 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_list
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -149,13 +149,13 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_coun
 
 |Argument|Type|Description|
 |----|----|----|
-|event_descriptor_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -183,7 +183,7 @@ This function immediately stops and releases all instances of the event.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
@@ -219,7 +219,7 @@ Sample data is loaded asynchronously, [fmod_studio_event_description_get_sample_
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
@@ -255,7 +255,7 @@ Sample data will not be unloaded until all instances of the event are released.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
@@ -291,7 +291,7 @@ If the event is invalid, then the state is set to `FMOD_STUDIO_LOADING_STATE.UNL
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
@@ -327,13 +327,13 @@ This will return `true` if the event is 3D and `false` if not.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -365,13 +365,13 @@ Note: If the event was built to a bank using versions of FMOD Studio prior to 2.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -405,13 +405,13 @@ Note: If the event contains nested events built to separate banks and those bank
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -441,13 +441,13 @@ This will return `true` if the event is a snapshot and `false` if not.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -477,13 +477,13 @@ Note: If the event contains nested events built to separate banks and those bank
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -511,13 +511,13 @@ This function retrieves whether the event has any sustain points (`true` or `fal
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -545,7 +545,7 @@ This function retrieves the minimum and maximum distances for 3D attenuation, as
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
@@ -581,13 +581,13 @@ Retrieves the largest Sound Size value of all Spatializers and 3D Object Spatial
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -615,8 +615,8 @@ This function retrieves an event parameter description by name.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_descriptor_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive, UTF-8 string).|
+|event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive, UTF-8 string).|
 
 <br>
 
@@ -650,7 +650,7 @@ This function retrieves an event parameter description by ID.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_descriptor_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter ID struct.|
 
 <br>
@@ -687,8 +687,8 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 |Argument|Type|Description|
 |----|----|----|
-|event_descriptor_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index.|
+|event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index.|
 
 <br>
 
@@ -724,13 +724,13 @@ May be used in conjunction with [fmod_studio_event_description_get_parameter_des
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -760,15 +760,15 @@ This function retrieves an event parameter label by name or path.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (UTF-8 string).|
-|label_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (UTF-8 string).|
+|label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -796,15 +796,15 @@ This function retrieves an event parameter label by ID.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_descriptor_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter ID struct.|
-|label_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The label index to retrieve.|
+|label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The label index to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -834,15 +834,15 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index.|
-|label_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The label index to retrieve.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index.|
+|label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The label index to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -870,8 +870,8 @@ This function retrieves a user property by name.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user property name (UTF-8 string).|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user property name (UTF-8 string).|
 
 <br>
 
@@ -907,8 +907,8 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The user property index.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The user property index.|
 
 <br>
 
@@ -944,13 +944,13 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -978,13 +978,13 @@ This function retrieves the GUID of the EventDescription.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1014,13 +1014,13 @@ A timeline's length is the largest of any logic markers, transition leadouts and
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1050,13 +1050,13 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1076,7 +1076,7 @@ This function enables a user callback which will be assigned to all event instan
 
 This callback is triggered as an Async Social event.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -1088,7 +1088,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |type|[FMOD_STUDIO_EVENT_CALLBACK](constants#fmod_studio_event_callback)|The bitfield specifying which callback types are required.|
 
 <br>
@@ -1101,23 +1101,23 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"fmod_studio_event_description_set_callback"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"fmod_studio_event_description_set_callback"`|
 |kind|[FMOD_STUDIO_EVENT_CALLBACK](constants#fmod_studio_event_callback)|The callback type passed into the original function.|
-|event_instance_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Handle of the EventInstance that has changed state.|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_MARKER`|
-|sub_sound_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND`|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND`|
-|position|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_MARKER` or `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|bar|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|beat|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|tempo|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|time_signature_lower|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|time_signature_upper|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
-|event_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Handle of the EventInstance that has changed state.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_MARKER`|
+|sub_sound_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND`|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.CREATE_PROGRAMMER_SOUND` or `FMOD_STUDIO_EVENT_CALLBACK.DESTROY_PROGRAMMER_SOUND`|
+|position|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_MARKER` or `FMOD_STUDIO_EVENT_CALLBACK.TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|bar|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|beat|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|tempo|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|time_signature_lower|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|time_signature_upper|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT.CALLBACK_TIMELINE_BEAT` or `FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
+|event_id|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Valid when kind=`FMOD_STUDIO_EVENT_CALLBACK.NESTED_TIMELINE_BEAT`|
 
 <br>
 
@@ -1145,8 +1145,8 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The real value to attach.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The real value to attach.|
 
 <br>
 
@@ -1182,13 +1182,13 @@ Returns `NaN` when no attached value is found.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1216,13 +1216,13 @@ This function checks that the EventDescription reference is valid.
 
 |Argument|Type|Description|
 |----|----|----|
-|event_description_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+|event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

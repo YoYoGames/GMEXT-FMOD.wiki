@@ -59,8 +59,8 @@ Use [fmod_sound_group_set_max_audible_behavior](sound_group#fmod_sound_group_set
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
-|max_audible|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of playbacks to be audible at once. -1 denotes unlimited (default).|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|max_audible|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of playbacks to be audible at once. -1 denotes unlimited (default).|
 
 <br>
 
@@ -94,13 +94,13 @@ This function retrieves the maximum number of playbacks to be audible at once in
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -128,7 +128,7 @@ This function changes the way the sound playback behaves when too many sounds ar
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 |behavior|[FMOD_SOUNDGROUP_BEHAVIOR](constants#fmod_soundgroup_behavior)|The [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html)'s max playbacks behavior. The default is `FMOD_SOUNDGROUP_BEHAVIOR.FAIL`.|
 
 <br>
@@ -163,7 +163,7 @@ This function retrieves the current max audible behavior.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
@@ -201,8 +201,8 @@ When more sounds are playing in a SoundGroup than are specified with [fmod_sound
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
-|speed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The fade time, in seconds. 0 means no fading (default).|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|speed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The fade time, in seconds. 0 means no fading (default).|
 
 <br>
 
@@ -236,13 +236,13 @@ This function retrieves the current mute fade time, in seconds.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -260,7 +260,7 @@ This function retrieves the current mute fade time, in seconds.
 
 This function sets the volume of the sound group.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This scales the volume of all [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) playing [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) in this [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
 
@@ -274,7 +274,7 @@ This function sets the volume of the sound group.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
@@ -308,13 +308,13 @@ This function retrieves the volume level of the sound group.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -342,13 +342,13 @@ This function retrieves the current number of [Sounds](https://www.fmod.com/docs
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -366,7 +366,7 @@ This function retrieves the current number of [Sounds](https://www.fmod.com/docs
 
 This function retrieves a sound.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Use [fmod_sound_group_get_num_sounds](sound_group#fmod_sound_group_get_num_sounds) in conjunction with this function to enumerate all sounds in a [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
 
@@ -380,14 +380,14 @@ This function retrieves a sound.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
-|sound_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound in the given SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound in the given SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -417,13 +417,13 @@ The function returns the number of [Channels](https://www.fmod.com/docs/2.02/api
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -451,7 +451,7 @@ This function stops all sounds within this sound group.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
@@ -485,13 +485,13 @@ This function retrieves the name of the sound group.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -523,7 +523,7 @@ This function releases a soundgroup object and returns all sounds back to the ma
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
@@ -557,13 +557,13 @@ This function retrieves the parent System object.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -581,7 +581,7 @@ This function retrieves the parent System object.
 
 This function sets a floating-point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
@@ -595,8 +595,8 @@ This function sets a floating-point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to set on the object.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to set on the object.|
 
 <br>
 
@@ -620,7 +620,7 @@ This function sets a floating-point user value associated with this object.
 
 This function retrieves a user value associated with this object, as set with an earlier call to [fmod_sound_group_set_user_data](sound_group#fmod_sound_group_set_user_data).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
@@ -634,13 +634,13 @@ This function retrieves a user value associated with this object, as set with an
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

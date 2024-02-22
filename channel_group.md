@@ -38,11 +38,11 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function sets the channelgroup this object outputs to.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  A channelgroup may contain many channels.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Channels may only output to a single channelgroup. This operation will remove it from the previous group first.
 
@@ -56,8 +56,8 @@ This function sets the channelgroup this object outputs to.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channelgroup to use as the output group.|
+|channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channelgroup to use as the output group.|
 
 <br>
 
@@ -91,13 +91,13 @@ This function retrieves the ChannelGroup this object outputs to.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+|channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -125,13 +125,13 @@ This function retrieves the number of Channels that feed into this group.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -161,14 +161,14 @@ The function returns a reference to the Channel.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the list of [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) inputs.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the list of [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) inputs.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -198,15 +198,15 @@ The function returns a reference to the [DSPConnection](https://www.fmod.com/doc
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
-|child_channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to add.|
-|propagate_dsp_clock|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to recursively propagate this object's clock values to `child_channel_group_ref`.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|child_channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to add.|
+|propagate_dsp_clock|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to recursively propagate this object's clock values to `child_channel_group_ref`.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -234,13 +234,13 @@ This function retrieves the number of ChannelGroups that feed into to this group
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -268,14 +268,14 @@ This function retrieves the ChannelGroup at the specified index in the list of g
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
-|group_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the list of group inputs. A value in the range [0, [fmod_channel_group_get_num_groups](channel_group#fmod_channel_group_get_num_groups)].|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|group_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the list of group inputs. A value in the range [0, [fmod_channel_group_get_num_groups](channel_group#fmod_channel_group_get_num_groups)].|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -303,13 +303,13 @@ This function retrieves the ChannelGroup this object outputs to.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -337,13 +337,13 @@ This function retrieves the name set when the group was created.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -361,7 +361,7 @@ This function retrieves the name set when the group was created.
 
 This function frees the memory for the group.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Any [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) or [ChannelGroups](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) feeding into this group are moved to the master ChannelGroup.
 
@@ -375,13 +375,13 @@ This function frees the memory for the group.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -409,13 +409,13 @@ This function retrieves the [System](https://www.fmod.com/docs/2.02/api/core-api
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

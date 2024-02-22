@@ -2,7 +2,7 @@
 
 Go to [FMOD Downloads](https://www.fmod.com/download).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  To access the downloads you need to register first.
 

@@ -88,11 +88,11 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function retrieves the playing state.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  A channel is considered playing after [fmod_system_play_sound](system#fmod_system_play_sound) or [fmod_system_play_dsp](system#fmod_system_play_dsp), even if it is paused.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  A channelgroup is considered playing if it has any playing channels.
 
@@ -106,13 +106,13 @@ This function retrieves the playing state.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -132,7 +132,7 @@ This function stops the channel (or all channels in nested channelgroups) from p
 
 This will free up internal resources for reuse by the virtual voice system.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Channels are stopped automatically when their playback position reaches the length of the sound being played. This is not the case however if the channel is playing a DSP or the sound is looping, in which case the channel will continue playing until stop is called. Once stopped, the channel handle will become invalid and can be discarded and any API calls made with it will return `FMOD_RESULT.ERR_INVALID_HANDLE`.
 
@@ -146,7 +146,7 @@ This will free up internal resources for reuse by the virtual voice system.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
 
 <br>
 
@@ -172,7 +172,7 @@ This function sets the paused state.
 
 Pause halts playback which effectively freezes [fmod_channel_get_position](channel#fmod_channel_get_position) and [fmod_channel_control_get_dsp_clock](channel_control#fmod_channel_control_get_dsp_clock) values.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual pause state is kept for each object, pausing a parent channelgroup will effectively pause this object however when queried the individual pause state is returned.
 
@@ -186,8 +186,8 @@ Pause halts playback which effectively freezes [fmod_channel_get_position](chann
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
-|paused|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Paused state. A value of `true` indicates playback halted. A value of `false` indicates playback active.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channelcontrol.|
+|paused|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Paused state. A value of `true` indicates playback halted. A value of `false` indicates playback active.|
 
 <br>
 
@@ -211,7 +211,7 @@ Pause halts playback which effectively freezes [fmod_channel_get_position](chann
 
 This function retrieves the paused state.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual pause state is kept for each object, pausing a parent channelgroup will effectively pause this object however when queried the individual pause state is returned.
 
@@ -225,13 +225,13 @@ This function retrieves the paused state.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -282,7 +282,7 @@ If `FMOD_MODE.3D_IGNOREGEOMETRY` or `FMOD_MODE.VIRTUAL_PLAYFROMSTART` is not spe
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 |mode|[FMOD_MODE](constants#fmod_mode)|The playback mode. More than one mode can be set at once by combining them with the OR operator. The default is `FMOD_MODE.DEFAULT`.|
 
 <br>
@@ -319,13 +319,13 @@ You can test the playback mode bitfield against a specific [FMOD_MODE](constants
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -345,7 +345,7 @@ This function sets the relative pitch / playback rate.
 
 It scales the playback frequency of a Channel or if issued on a ChannelGroup it scales the frequencies of all Channels contained in the ChannelGroup.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual pitch value is kept for each object, changing the pitch of a parent ChannelGroup will effectively alter the pitch of this object however when queried the individual pitch value is returned.
 
@@ -359,8 +359,8 @@ It scales the playback frequency of a Channel or if issued on a ChannelGroup it 
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|pitch|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The pitch value where 0.5 represents half pitch (one octave down), 1.0 represents unmodified pitch and 2.0 represents double pitch (one octave up).|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|pitch|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The pitch value where 0.5 represents half pitch (one octave down), 1.0 represents unmodified pitch and 2.0 represents double pitch (one octave up).|
 
 <br>
 
@@ -386,7 +386,7 @@ This function retrieves the relative pitch / playback rate.
 
 The pitch is a value where 0.5 represents half pitch (one octave down), 1 represents unmodified pitch and 2 represents double pitch (one octave up).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual pitch value is kept for each object, a parent ChannelGroup pitch will effectively scale the pitch of this object however when queried the individual pitch value is returned.
 
@@ -400,13 +400,13 @@ The pitch is a value where 0.5 represents half pitch (one octave down), 1 repres
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -442,13 +442,13 @@ See the FMOD [Virtual Voice System](https://www.fmod.com/docs/2.02/api/white-pap
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -466,11 +466,11 @@ See the FMOD [Virtual Voice System](https://www.fmod.com/docs/2.02/api/white-pap
 
 This function sets the volume level.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  To define the volume per Sound use [fmod_sound_set_defaults](sound#fmod_sound_set_defaults).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Setting `volume` at a level higher than 1 can lead to distortion/clipping.
 
@@ -484,8 +484,8 @@ This function sets the volume level.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The (linear) volume level. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The (linear) volume level. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
 
 <br>
 
@@ -519,13 +519,13 @@ This function retrieves the (linear) volume level.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -555,8 +555,8 @@ Volume changes when not paused will be ramped to the target value to avoid a pop
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|ramp|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The ramp state. A value of `true` means volume change is ramped. A value of `false` means volume change is instantaneous. Default is `true`.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|ramp|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The ramp state. A value of `true` means volume change is ramped. A value of `false` means volume change is instantaneous. Default is `true`.|
 
 <br>
 
@@ -592,13 +592,13 @@ It returns the ramp state. A value of `true` means volume change is ramped. A va
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -618,7 +618,7 @@ This function sets the mute state.
 
 Mute is an additional control for volume, the effect of which is equivalent to setting the volume to zero.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual mute state is kept for each object, muting a parent ChannelGroup will effectively mute this object however when queried the individual mute state is returned. [fmod_channel_control_get_audibility](channel_control#fmod_channel_control_get_audibility) can be used to calculate overall audibility for a Channel or ChannelGroup.
 
@@ -632,8 +632,8 @@ Mute is an additional control for volume, the effect of which is equivalent to s
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|mute|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mute state to set. A value of `true` means silent. A value of `false` means audible.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|mute|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mute state to set. A value of `true` means silent. A value of `false` means audible.|
 
 <br>
 
@@ -659,7 +659,7 @@ This function retrieves the mute state.
 
 The mute state is a value where `true` indicates silent and `false` indicates audible.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  An individual mute state is kept for each object, muting a parent ChannelGroup will effectively mute this object however when queried the individual mute state is returned. [fmod_channel_control_get_audibility](channel_control#fmod_channel_control_get_audibility) can be used to calculate overall audibility for a Channel or ChannelGroup.
 
@@ -673,13 +673,13 @@ The mute state is a value where `true` indicates silent and `false` indicates au
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -697,15 +697,15 @@ The mute state is a value where `true` indicates silent and `false` indicates au
 
 This function sets the 3D position and velocity used to apply panning, attenuation and doppler.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The `FMOD_MODE.AS_3D` flag must be set on this object otherwise `FMOD_RESULT.ERR_NEEDS3D` is returned.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  For a stereo 3D sound, you can set the spread of the left/right parts in speaker space by using [fmod_channel_control_set_3d_spread](channel_control#fmod_channel_control_set_3d_spread).
 
@@ -719,7 +719,7 @@ This function sets the 3D position and velocity used to apply panning, attenuati
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 |pos|[FmodVector](structs#fmodvector)|The position in 3D space used for panning and attenuation. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
 |vel|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units) per second.|
 
@@ -755,7 +755,7 @@ This function retrieves the 3D position and velocity used to apply panning, atte
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -779,15 +779,15 @@ This function retrieves the 3D position and velocity used to apply panning, atte
 
 This function sets the orientation of a 3D cone shape, used for simulated occlusion.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The `FMOD_MODE.AS_3D` flag must be set on this object otherwise `FMOD_RESULT.ERR_NEEDS3D` is returned.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function has no effect unless [fmod_channel_control_set_3d_cone_settings](channel_control#fmod_channel_control_set_3d_cone_settings) has been used to change the cone inside/outside angles from the default.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
 
@@ -801,7 +801,7 @@ This function sets the orientation of a 3D cone shape, used for simulated occlus
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 |orientation|[FmodVector](structs#fmodvector)|The normalized orientation vector, which represents the direction of the sound cone. Default is [0, 0, 1].|
 
 <br>
@@ -838,7 +838,7 @@ The orientation is returned as a normalized orientation vector, which represents
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -868,7 +868,7 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 * If the relative angle is between the `inside_cone_angle` and `outside_cone_angle`, linear volume attenuation (between 1 and `outsidevolume`) is applied between the two angles until it reaches the `outside_cone_angle`.
 * If the relative angle is outside of the `outside_cone_angle` the volume does not attenuate any further.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The `FMOD_MODE.AS_3D` flag must be set on this object otherwise [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_NEEDS3D`.
 
@@ -882,10 +882,10 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|inside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle. This is the angle spread within which the sound is unattenuated, expressed in degrees. The default value is 360.|
-|outside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle. This is the angle spread outside of which the sound is attenuated to its `outside_volume`, expressed in degrees. The default value is 360.|
-|outside_volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A (linear) value in the range [0, 1]. Default is 1.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|inside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle. This is the angle spread within which the sound is unattenuated, expressed in degrees. The default value is 360.|
+|outside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle. This is the angle spread outside of which the sound is attenuated to its `outside_volume`, expressed in degrees. The default value is 360.|
+|outside_volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A (linear) value in the range [0, 1]. Default is 1.|
 
 <br>
 
@@ -925,7 +925,7 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -949,7 +949,7 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 This function sets a custom roll-off shape for 3D distance attenuation.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function must be used in conjunction with `FMOD_MODE._AS_3D_CUSTOMROLLOFF` flag to be activated.
 
@@ -981,8 +981,8 @@ curve =
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|points|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of vectors sorted by distance, where `x` = distance and `y` = volume from 0 to 1. `z` should be set to 0. Pass an empty array to disable custom rolloff.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|points|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of vectors sorted by distance, where `x` = distance and `y` = volume from 0 to 1. `z` should be set to 0. Pass an empty array to disable custom rolloff.|
 
 <br>
 
@@ -1016,13 +1016,13 @@ This function retrieves the current custom roll-off shape for 3D distance attenu
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)
 
 <br>
 
@@ -1053,10 +1053,10 @@ This function allows the distance filter effect to be set manually, or to be set
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|custom|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `custom_level` instead. Default is `false`.|
-|custom_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The attenuation factor where 1 represents no attenuation and 0 represents complete attenuation. The default value is 1.|
-|center_freq|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The center frequency, in Hertz, of the band-pass filter used to simulate distance attenuation, 0 for default. This must be a value in the range [10, 22050].|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|custom|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `custom_level` instead. Default is `false`.|
+|custom_level|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The attenuation factor where 1 represents no attenuation and 0 represents complete attenuation. The default value is 1.|
+|center_freq|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The center frequency, in Hertz, of the band-pass filter used to simulate distance attenuation, 0 for default. This must be a value in the range [10, 22050].|
 
 <br>
 
@@ -1090,7 +1090,7 @@ This function retrieves the override values for the 3D distance filter.
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -1116,7 +1116,7 @@ This function sets the amount by which doppler is scaled.
 
 The doppler effect will be disabled if [fmod_system_set_3d_num_listeners](system#fmod_system_set_3d_num_listeners) is given a value greater than 1.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The `FMOD_MODE.AS_3D` flag must be set on this object otherwise `FMOD_RESULT.ERR_NEEDS3D` is returned.
 
@@ -1130,8 +1130,8 @@ The doppler effect will be disabled if [fmod_system_set_3d_num_listeners](system
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Doppler scale where 0 represents no doppler, 1 represents natural doppler and 5 represents exaggerated doppler. The default value is 1.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|level|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Doppler scale where 0 represents no doppler, 1 represents natural doppler and 5 represents exaggerated doppler. The default value is 1.|
 
 <br>
 
@@ -1167,13 +1167,13 @@ The value returned is the doppler level, on a scale where 0 represents no dopple
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1201,8 +1201,8 @@ This function sets the blend between 3D panning and 2D panning.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The 3D pan level where 0 represents panning/attenuating solely with 2D panning functions and 1 represents solely 3D.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|level|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The 3D pan level where 0 represents panning/attenuating solely with 2D panning functions and 1 represents solely 3D.|
 
 <br>
 
@@ -1228,7 +1228,7 @@ This function retrieves the blend between 3D panning and 2D panning.
 
 The value returned is the (linear) 3D pan level where 0 represents panning/attenuating solely with 2D panning functions and 1 represents solely 3D.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The `FMOD_MODE.AS_3D` flag must be set on this object otherwise `FMOD_RESULT.ERR_NEEDS3D` is returned.
 
@@ -1255,13 +1255,13 @@ The 3D functions include:
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1303,9 +1303,9 @@ If `FMOD_MODE.AS_3D_CUSTOMROLLOFF` has been set on this object these values are 
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|min|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins. A value in the range [0, `max`]. Default is 1.|
-|max|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends. A value in the range [`min`, `infinity`]. Default is 10000.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|min|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins. A value in the range [0, `max`]. Default is 1.|
+|max|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends. A value in the range [`min`, `infinity`]. Default is 10000.|
 
 <br>
 
@@ -1339,7 +1339,7 @@ This function retrieves the minimum and maximum distances used to calculate the 
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -1377,9 +1377,9 @@ If the System has been initialized with `FMOD_INIT.CHANNEL_DISTANCEFILTER` or `F
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|direct_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
-|reverb_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|direct_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|reverb_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
 
 <br>
 
@@ -1413,7 +1413,7 @@ This function retrieves the 3D attenuation factors for the direct and reverb pat
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -1456,8 +1456,8 @@ For a stereo signal given different spread angles:
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The angle (in degrees) over which the sound is spread. The default value is 0.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The angle (in degrees) over which the sound is spread. The default value is 0.|
 
 <br>
 
@@ -1493,13 +1493,13 @@ It returns the angle (in degrees) over which the sound is spread.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1521,7 +1521,7 @@ This is a convenience function to avoid passing a matrix, it will overwrite valu
 
 Mono inputs are panned from left to right using constant power panning (non linear fade). Stereo and greater inputs will isolate the front left and right input channels and fade them up and down based on the pan value (silencing other channels). The output channel count will always match the System speaker mode set via [fmod_system_set_software_format](system#fmod_system_set_software_format).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  If the System is initialized with `FMOD_SPEAKERMODE.RAW` calling this function will produce silence.
 
@@ -1535,8 +1535,8 @@ Mono inputs are panned from left to right using constant power panning (non line
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|pan|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The pan level where -1 represents full left, 0 represents center and 1 represents full right. Default is 0.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|pan|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The pan level where -1 represents full left, 0 represents center and 1 represents full right. Default is 0.|
 
 <br>
 
@@ -1562,7 +1562,7 @@ This function sets the incoming volume level for each channel of a multi-channel
 
 This is a convenience function to avoid passing a matrix, it will overwrite values set via [fmod_channel_control_set_pan](channel_control#fmod_channel_control_set_pan), [fmod_channel_control_set_mix_levels_output](channel_control#fmod_channel_control_set_mix_levels_output) and [fmod_channel_control_set_mix_matrix](channel_control#fmod_channel_control_set_mix_matrix).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This is currently only supported for Channel, not ChannelGroup.
 
@@ -1576,8 +1576,8 @@ This is a convenience function to avoid passing a matrix, it will overwrite valu
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|levels|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|An array of volume levels for each incoming channel. Volume level. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|levels|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|An array of volume levels for each incoming channel. Volume level. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal.|
 
 <br>
 
@@ -1607,7 +1607,7 @@ This is a convenience function to avoid passing a matrix, it will overwrite valu
 
 The output channel count will always match the System speaker mode set via [fmod_system_set_software_format](system#fmod_system_set_software_format).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  If the System is initialized with `FMOD_SPEAKERMODE.RAW` calling this function will produce silence.
 
@@ -1621,15 +1621,15 @@ The output channel count will always match the System speaker mode set via [fmod
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|front_left|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|front_right|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|center|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_CENTER`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|lfe|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.LOW_FREQUENCY`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|surround_left|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.SURROUND_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|surround_right|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.SURROUND_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|back_left|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.BACK_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
-|back_right|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.BACK_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|front_left|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|front_right|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|center|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.FRONT_CENTER`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|lfe|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.LOW_FREQUENCY`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|surround_left|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.SURROUND_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|surround_right|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.SURROUND_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|back_left|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.BACK_LEFT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
+|back_right|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level for `FMOD_SPEAKER.BACK_RIGHT`. Volume level. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal.|
 
 <br>
 
@@ -1668,7 +1668,7 @@ Example 5.1 unit matrix:
 0 0 0 0 0 1
 ```
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Matrix element values can be below 0 to invert a signal and above 1 to amplify the signal. Note that increasing the signal level too far may cause audible distortion.
 
@@ -1682,11 +1682,11 @@ Example 5.1 unit matrix:
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|matrix|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
-|out_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of output channels (rows) in `matrix`.|
-|in_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of input channels (columns) in `matrix`.|
-|in_channel_hop|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The width (total number of columns) in the source `matrix`. A matrix element is referenced as 'outchannel * inchannel_hop + inchannel'. The default value is `in_channels`.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|matrix|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
+|out_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of output channels (rows) in `matrix`.|
+|in_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of input channels (columns) in `matrix`.|
+|in_channel_hop|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The width (total number of columns) in the source `matrix`. A matrix element is referenced as 'outchannel * inchannel_hop + inchannel'. The default value is `in_channels`.|
 
 <br>
 
@@ -1710,7 +1710,7 @@ Example 5.1 unit matrix:
 
 This function retrieves a 2 dimensional pan matrix that maps the signal from input channels (columns) to output speakers (rows).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Matrix element values can be below 0 to invert a signal and above 1 to amplify the signal. Note that increasing the signal level too far may cause audible distortion.
 
@@ -1724,7 +1724,7 @@ This function retrieves a 2 dimensional pan matrix that maps the signal from inp
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -1764,9 +1764,9 @@ When setting a wet level for a ChannelGroup, any Channels under that ChannelGrou
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|reverb_instance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reverb instance index.|
-|wet|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The send level for the signal to the reverb. 0 = none, 1 = full. A negative level inverts the signal. Default is 1 for Channel, 0 for ChannelGroup.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|reverb_instance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reverb instance index.|
+|wet|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The send level for the signal to the reverb. 0 = none, 1 = full. A negative level inverts the signal. Default is 1 for Channel, 0 for ChannelGroup.|
 
 <br>
 
@@ -1802,14 +1802,14 @@ It returns the send level for the signal to the reverb. 0 = none, 1 = full.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|reverb_instance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reverb instance index.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|reverb_instance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reverb instance index.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1827,11 +1827,11 @@ It returns the send level for the signal to the reverb. 0 = none, 1 = full.
 
 This function sets the gain of the dry signal when built-in lowpass / distance filtering is applied.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This requires the built-in lowpass to be created with `FMOD_INIT.CHANNEL_LOWPASS` or `FMOD_INIT.CHANNEL_DISTANCEFILTER`.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This is currently only supported for Channel, not ChannelGroup.
 
@@ -1845,8 +1845,8 @@ This function sets the gain of the dry signal when built-in lowpass / distance f
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|gain|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The gain level where 0 represents silent (full filtering) and 1 represents full volume (no filtering). Default is 1.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|gain|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The gain level where 0 represents silent (full filtering) and 1 represents full volume (no filtering). Default is 1.|
 
 <br>
 
@@ -1872,11 +1872,11 @@ This function retrieves the gain of the dry signal when built-in lowpass / dista
 
 The function returns the gain level where 0 represents silent (full filtering) and 1 represents full volume (no filtering).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This requires the built-in lowpass to be created with `FMOD_INIT.CHANNEL_LOWPASS` or `FMOD_INIT.CHANNEL_DISTANCEFILTER`.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Currently only supported for Channel, not ChannelGroup.
 
@@ -1890,13 +1890,13 @@ The function returns the gain level where 0 represents silent (full filtering) a
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1928,9 +1928,9 @@ For detailed information on FMOD's [DSP](https://www.fmod.com/docs/2.02/api/core
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_chain_offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the DSP chain, see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit to be added.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|dsp_chain_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the DSP chain, see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit to be added.|
 
 <br>
 
@@ -1964,8 +1964,8 @@ This function removes the specified DSP unit from the DSP chain.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit to be removed.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit to be removed.|
 
 <br>
 
@@ -2001,13 +2001,13 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2039,14 +2039,14 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain), see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain), see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2076,15 +2076,15 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
-|chain_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the DSP chain to move the DSP to, see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
+|chain_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the DSP chain to move the DSP to, see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2114,14 +2114,14 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2151,7 +2151,7 @@ To perform sample accurate scheduling in conjunction with [fmod_channel_control_
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -2185,10 +2185,10 @@ This function sets a sample accurate start (and/or stop) time relative to the pa
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock of the parent ChannelGroup to audibly start playing sound at. Default is 0.|
-|dsp_clock_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock of the parent ChannelGroup to audibly stop playing sound at. Default is 0.|
-|stop_channels|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|True: When `dspclock_end` is reached, behaves like [fmod_channel_control_stop](channel_control#fmod_channel_control_stop) has been called.<br>False: When `dspclock_end` is reached, behaves like [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) has been called, a subsequent `dspclock_start` allows it to resume.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock of the parent ChannelGroup to audibly start playing sound at. Default is 0.|
+|dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock of the parent ChannelGroup to audibly stop playing sound at. Default is 0.|
+|stop_channels|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|True: When `dspclock_end` is reached, behaves like [fmod_channel_control_stop](channel_control#fmod_channel_control_stop) has been called.<br>False: When `dspclock_end` is reached, behaves like [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) has been called, a subsequent `dspclock_start` allows it to resume.|
 
 <br>
 
@@ -2222,7 +2222,7 @@ This function retrieves a sample accurate start (and/or stop) time relative to t
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -2260,9 +2260,9 @@ To perform sample accurate fading use [fmod_channel_control_get_dsp_clock](chann
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock of the parent ChannelGroup to set the fade point volume. Expressed in samples.|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The (linear) volume level at the given `dsp_clock`. Values above 1.0 amplify the signal.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|dsp_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock of the parent ChannelGroup to set the fade point volume. Expressed in samples.|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The (linear) volume level at the given `dsp_clock`. Values above 1.0 amplify the signal.|
 
 <br>
 
@@ -2315,9 +2315,9 @@ All fade points after `dsp_clock` will be removed.
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The time (in samples) at which the ramp will end, as measured by the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html).|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level at the given `dsp_clock`. 0 = silent, 1 = full.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|dsp_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time (in samples) at which the ramp will end, as measured by the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html).|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level at the given `dsp_clock`. 0 = silent, 1 = full.|
 
 <br>
 
@@ -2351,9 +2351,9 @@ This function removes all fade points between the two specified clock values (in
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to begin removing fade points. Expressed in samples.|
-|dsp_clock_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to stop removing fade points. Expressed in samples.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to begin removing fade points. Expressed in samples.|
+|dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to stop removing fade points. Expressed in samples.|
 
 <br>
 
@@ -2387,7 +2387,7 @@ This function retrieves information about all stored fade points.
 
 |Argument|Type|Description|
 |----|----|----|
-|control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
+|control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
 
 <br>
 
@@ -2411,11 +2411,11 @@ This function retrieves information about all stored fade points.
 
 This function enables the callback for ChannelControl level notifications.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
->  the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)'s [async_load](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) will either hold a `channel_ref` or a `channel_group_ref`.
+>  the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)'s [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) will either hold a `channel_ref` or a `channel_group_ref`.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -2427,7 +2427,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
@@ -2439,17 +2439,17 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 When kind is one of `FMOD_CHANNELCONTROL_CALLBACK_TYPE.END`, `FMOD_CHANNELCONTROL_CALLBACK_TYPE.VIRTUALVOICE` or `FMOD_CHANNELCONTROL_CALLBACK_TYPE.SYNCPOINT`:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_channel_control_set_callback"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_channel_control_set_callback"`|
 |kind|[FMOD_CHANNELCONTROL_CALLBACK_TYPE](constants#fmod_channelcontrol_callback_type)|The kind of callback.|
-|channel_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channel.|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel group.|
-|point_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|If kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.VIRTUALVOICE`, this is a value where 0 represents 'virtual to real' and 1 represents 'real to virtual'. If kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.SYNCPOINT`, this is a value representing the index of the sync point for use with [fmod_sound_get_sync_point](sound#fmod_sound_get_sync_point).|
+|channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channel.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel group.|
+|point_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|If kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.VIRTUALVOICE`, this is a value where 0 represents 'virtual to real' and 1 represents 'real to virtual'. If kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.SYNCPOINT`, this is a value representing the index of the sync point for use with [fmod_sound_get_sync_point](sound#fmod_sound_get_sync_point).|
 
 <br>
 
@@ -2457,12 +2457,12 @@ When kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.OCCLUSION`:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_channel_control_set_callback"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_channel_control_set_callback"`|
 |kind|[FMOD_CHANNELCONTROL_CALLBACK_TYPE](constants#fmod_channelcontrol_callback_type)|The kind of callback.|
-|channel_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channel.|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel group.|
-|direct_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that represents the calculated direct occlusion value.|
-|reverb_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that represents the calculated reverb occlusion value.|
+|channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the channel.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel group.|
+|direct_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that represents the calculated direct occlusion value.|
+|reverb_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A value that represents the calculated reverb occlusion value.|
 
 <br>
 
@@ -2490,13 +2490,13 @@ This function retrieves the System that created this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2514,7 +2514,7 @@ This function retrieves the System that created this object.
 
 This function sets a floating-point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
@@ -2528,8 +2528,8 @@ This function sets a floating-point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to store on this object.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to store on this object.|
 
 <br>
 
@@ -2553,7 +2553,7 @@ This function sets a floating-point user value associated with this object.
 
 This function retrieves the user value associated with this object, as set with [fmod_channel_control_set_user_data](channel_control#fmod_channel_control_set_user_data).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
@@ -2567,13 +2567,13 @@ This function retrieves the user value associated with this object, as set with 
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_control_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
+|channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

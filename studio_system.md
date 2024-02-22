@@ -10,7 +10,7 @@ This module holds functionality related to the FMOD Studio system object.
 
 Create an FMOD Studio system object with [fmod_studio_system_create](studio_system#fmod_studio_system_create).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Initializing the FMOD Studio System object will also initialize the core System object.
 
@@ -134,7 +134,7 @@ The `flags` parameter is passed to [fmod_system_init](system#fmod_system_init) t
 
 |Argument|Type|Description|
 |----|----|----|
-|max_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html), including both virtual and real, to be used in FMOD.|
+|max_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html), including both virtual and real, to be used in FMOD.|
 |studio_flags|[FMOD_STUDIO_INIT](constants#fmod_studio_init)|Studio system initialization flags.|
 |core_flags|[FMOD_INIT](constants#fmod_init)|Core system initialization flags.|
 
@@ -304,7 +304,7 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -338,14 +338,14 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 |Argument|Type|Description|
 |----|----|----|
-|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Name of the file on the disk.|
+|filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Name of the file on the disk.|
 |flags|[FMOD_STUDIO_LOAD_BANK](constants#fmod_studio_load_bank)|Flags to control bank loading.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -383,8 +383,8 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 |Argument|Type|Description|
 |----|----|----|
-|buff_data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Memory buffer.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Length of the memory buffer.|
+|buff_data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Memory buffer.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Length of the memory buffer.|
 |mode|[FMOD_STUDIO_LOAD_MEMORY_MODE](constants#fmod_studio_load_memory_mode)|Loading mode to use.|
 |flags|[FMOD_STUDIO_LOAD_BANK](constants#fmod_studio_load_bank)|Flags to control bank loading.|
 
@@ -392,7 +392,7 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -454,13 +454,13 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bank. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bank. (UTF-8 string)|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -488,13 +488,13 @@ This function retrieves a loaded bank by its GUID.
 
 |Argument|Type|Description|
 |----|----|----|
-|guid_str|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bank [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths).|
+|guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bank [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths).|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -526,7 +526,7 @@ May be used in conjunction with [fmod_studio_system_get_bank_list](studio_system
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -558,7 +558,7 @@ May be used in conjunction with [fmod_studio_system_get_bank_count](studio_syste
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -588,7 +588,7 @@ If you don't pass a value for `attenuation`, the listener only uses the position
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Index of listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Index of listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
 |attributes|[Fmod3DAttributes](structs#fmod3dattributes)|3D attributes.|
 |attenuation|[FmodVector](structs#fmodvector)|Position used for calculating attenuation.|
 
@@ -624,7 +624,7 @@ This function retrieves listener 3D attributes, containing a struct for the attr
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Index of listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Index of listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
 
 <br>
 
@@ -664,8 +664,8 @@ The sum of all the listener weights should add up to at least 1. It is a user er
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Listener index.|
-|weight|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Weighting value, Range: [0, 1], Default: 1|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Listener index.|
+|weight|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Weighting value, Range: [0, 1], Default: 1|
 
 <br>
 
@@ -699,13 +699,13 @@ This function retrieves the weighting value of the listener.
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Listener index.|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Listener index.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -737,7 +737,7 @@ See the [Studio 3D Events](https://www.fmod.com/docs/2.02/api/white-papers-studi
 
 |Argument|Type|Description|
 |----|----|----|
-|num|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of listeners, Range: [1, [FMOD_MAX_LISTENERS](constants#fmod_max_listeners)], Default: 1|
+|num|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of listeners, Range: [1, [FMOD_MAX_LISTENERS](constants#fmod_max_listeners)], Default: 1|
 
 <br>
 
@@ -773,7 +773,7 @@ This function retrieves the number of listeners.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -805,13 +805,13 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bus. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bus. (UTF-8 string)|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -839,13 +839,13 @@ This function allows you to retrieve a handle for any bus in the global mixer us
 
 |Argument|Type|Description|
 |----|----|----|
-|guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bus GUID.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bus GUID.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -877,13 +877,13 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [path or the ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the event or snapshot. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [path or the ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the event or snapshot. (UTF-8 string)|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -911,13 +911,13 @@ This function allows you to retrieve a handle to any loaded event description by
 
 |Argument|Type|Description|
 |----|----|----|
-|guid_str|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Event or snapshot GUID.|
+|guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Event or snapshot GUID.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -980,8 +980,8 @@ This function sets a global parameter value by unique identifier.
 |Argument|Type|Description|
 |----|----|----|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter identifier.|
-|value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given identifier.|
-|ignore_seek_speed|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given identifier.|
+|ignore_seek_speed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
 
 <br>
 
@@ -1018,8 +1018,8 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 |Argument|Type|Description|
 |----|----|----|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter identifier.|
-|label|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Labeled value for given identifier.|
-|ignore_seek_speed|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+|label|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Labeled value for given identifier.|
+|ignore_seek_speed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
 
 <br>
 
@@ -1053,7 +1053,7 @@ This function retrieves a global parameter value struct by name.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
 
 <br>
 
@@ -1087,9 +1087,9 @@ This function sets a global parameter value by name.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
-|value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given name.|
-|ignore_seek_speed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given name.|
+|ignore_seek_speed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
 
 <br>
 
@@ -1123,9 +1123,9 @@ This function sets a global parameter value by name, looking up the value label.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
-|label|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Labeled value for given name.|
-|ignore_seek_speed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
+|label|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Labeled value for given name.|
+|ignore_seek_speed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
 
 <br>
 
@@ -1161,7 +1161,7 @@ This function retrieves a global parameter by name or path.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name. (UTF-8 string)|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name. (UTF-8 string)|
 
 <br>
 
@@ -1231,7 +1231,7 @@ This function retrieves the number of global parameters.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1261,7 +1261,7 @@ This function retrieves an array of global parameters.
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
 
 <br>
 
@@ -1291,14 +1291,14 @@ This function retrieves a global parameter label by name or path.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name. (UTF-8 string)|
-|labelindex|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name. (UTF-8 string)|
+|labelindex|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1327,13 +1327,13 @@ This function retrieves a global parameter label by ID.
 |Argument|Type|Description|
 |----|----|----|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter ID.|
-|label_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
+|label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1365,13 +1365,13 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The path or the ID string that identifies the VCA. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The path or the ID string that identifies the VCA. (UTF-8 string)|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1399,13 +1399,13 @@ This function allows you to retrieve a handle for any VCA in the global mixer by
 
 |Argument|Type|Description|
 |----|----|----|
-|guid_str|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|VCA GUID.|
+|guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|VCA GUID.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1512,7 +1512,7 @@ Unless the `FMOD_STUDIO_COMMANDCAPTURE.SKIP_INITIAL_STATE` flag is specified, th
 
 |Argument|Type|Description|
 |----|----|----|
-|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the file to which the recorded commands are written. (UTF-8 string)|
+|filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the file to which the recorded commands are written. (UTF-8 string)|
 |flags|[FMOD_STUDIO_COMMANDCAPTURE](constants#fmod_studio_commandcapture)|Flags that control command capturing.|
 
 <br>
@@ -1577,14 +1577,14 @@ This function loads a command replay and returns its handle.
 
 |Argument|Type|Description|
 |----|----|----|
-|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the file from which to load the command replay. (UTF-8 string)|
+|filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the file from which to load the command replay. (UTF-8 string)|
 |flags|[FMOD_STUDIO_COMMANDCAPTURE](constants#fmod_studio_commandcapture)|Flags that control command capturing.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1732,7 +1732,7 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 This function enables a callback for the FMOD Studio System. The callbacks will be received in the Async Social event.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -1756,13 +1756,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"fmod_studio_system_set_callback"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"fmod_studio_system_set_callback"`|
 |kind|[FMOD_STUDIO_SYSTEM_CALLBACK](constants#fmod_studio_system_callback)|The callback type|
-|bank_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Handle of the bank. Only valid when kind=`FMOD_STUDIO_SYSTEM_CALLBACK.BANK_UNLOAD`|
+|bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Handle of the bank. Only valid when kind=`FMOD_STUDIO_SYSTEM_CALLBACK.BANK_UNLOAD`|
 
 <br>
 
@@ -1790,13 +1790,13 @@ This function allows you to attach a real value to this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The real value to attach.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The real value to attach.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1826,7 +1826,7 @@ This function retrieves the real value attached to this object. Returns `NaN` if
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1860,7 +1860,7 @@ When the banks have been loaded via [fmod_studio_system_load_bank_memory](studio
 
 |Argument|Type|Description|
 |----|----|----|
-|key|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The key that identifies the sound. (UTF-8 string)|
+|key|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The key that identifies the sound. (UTF-8 string)|
 
 <br>
 
@@ -1898,7 +1898,7 @@ The Core System object can be retrieved before initializing the Studio System ob
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1930,13 +1930,13 @@ The path can be copied to the system clipboard from FMOD Studio using the "Copy 
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Path. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Path. (UTF-8 string)|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1966,13 +1966,13 @@ The [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strin
 
 |Argument|Type|Description|
 |----|----|----|
-|str_guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|GUID.|
+|str_guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|GUID.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -2002,7 +2002,7 @@ This function checks that the System reference is valid and has been initialized
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

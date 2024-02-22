@@ -45,7 +45,7 @@ This information is byte accurate and counts all allocs and frees internally. Th
 
 |Argument|Type|Description|
 |----|----|----|
-|blocking|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a flag to indicate whether to favour speed or accuracy. Specifying `true` for this parameter will flush the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) network to make sure all queued allocations happen immediately, which can be costly.|
+|blocking|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a flag to indicate whether to favour speed or accuracy. Specifying `true` for this parameter will flush the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) network to make sure all queued allocations happen immediately, which can be costly.|
 
 <br>
 
@@ -91,7 +91,7 @@ See Also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#c
 |----|----|----|
 |flags|[FMOD_DEBUG_FLAGS](constants#fmod_debug_flags)|The debug level, type and display control flags. More than one mode can be set at once by combining them with the OR operator.|
 |mode|[FMOD_DEBUG_MODE](constants#fmod_debug_mode)|The destination for log messages. The default is `FMOD_DEBUG_MODE.TTY`.|
-|filename|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename to use when mode is set to file, only required when using that mode. The default is `pointer_null`.|
+|filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename to use when mode is set to file, only required when using that mode. The default is `pointer_null`.|
 
 <br>
 
@@ -197,7 +197,7 @@ Since FMOD uses direct C++ access to the file system, it doesn't know anything a
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -223,7 +223,7 @@ Since FMOD uses direct C++ access to the file system, it doesn't know anything a
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 

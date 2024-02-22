@@ -81,13 +81,13 @@ This function retrieves the name of a sound.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -115,7 +115,7 @@ This function returns format information about the sound.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -143,7 +143,7 @@ This function retrieves the length using the specified time unit.
 
 A length of 0xFFFFFFFF means the sound is of unlimited length, such as an internet radio stream or MOD/S3M/XM/IT file which may loop forever.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Using a VBR (Variable Bit Rate) source that does not have metadata containing its accurate length (such as untagged MP3 or MOD/S3M/XM/IT) may return inaccurate length values. For these formats, use `FMOD_MODE.ACCURATETIME` when creating the sound. This will cause a slight delay and memory increase, as FMOD will scan the whole during creation to find the correct length. This flag also creates a seek table to enable sample accurate seeking.
 
@@ -157,14 +157,14 @@ A length of 0xFFFFFFFF means the sound is of unlimited length, such as an intern
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 |length_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time unit type to retrieve.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -184,7 +184,7 @@ This function retrieves the number of metadata tags.
 
 'Tags' are metadata stored within a sound file. These can be things like a song's name, composer, etc.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This value could be periodically checked to see if new tags are available in certain circumstances. This might be the case with internet based streams (i.e. shoutcast or icecast) where the name of the song or other attributes might change.
 
@@ -198,7 +198,7 @@ This function retrieves the number of metadata tags.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -232,7 +232,7 @@ Displaying or retrieving tags can be done in 3 different ways:
 * Tags can be retrieved by specifying -1 as the index and only updating tags that are returned. If all tags are retrieved and this function is called [fmod_last_result](misc#fmod_last_result) will return an error of `FMOD_RESULT.ERR_TAGNOTFOUND`.
 * Specific tags can be retrieved by specifying a name parameter. The index can be 0 based or -1 in the same fashion as described previously.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  With netstreams an important consideration must be made between songs, a tag may occur that changes the playback rate of the song. It is up to the user to catch this and reset the playback rate with [fmod_channel_set_frequency](channel#fmod_channel_set_frequency). A sample rate change will be signalled with a tag of type `FMOD_TAGTYPE.FMOD`.
 
@@ -246,9 +246,9 @@ Displaying or retrieving tags can be done in 3 different ways:
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|tag_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index into the tag list.|
-|data_buffer|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) in which to store the raw, binary tag data.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|tag_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index into the tag list.|
+|data_buffer|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) in which to store the raw, binary tag data.|
 
 <br>
 
@@ -328,10 +328,10 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|inside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, expressed in degrees. This is the angle spread within which the sound is unattenuated. A value in the range [0, 360]. The default is 360.|
-|outside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, expressed in degrees. This is the angle spread outside of which the sound is attenuated to its `outside_volume`. A value in the range [0, 360]. The default is 360.|
-|outside_volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A value in the range [0, 1]. The default is 1.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|inside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, expressed in degrees. This is the angle spread within which the sound is unattenuated. A value in the range [0, 360]. The default is 360.|
+|outside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, expressed in degrees. This is the angle spread outside of which the sound is attenuated to its `outside_volume`. A value in the range [0, 360]. The default is 360.|
+|outside_volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A value in the range [0, 1]. The default is 1.|
 
 <br>
 
@@ -365,7 +365,7 @@ This function retrieves the inside and outside angles of the 3D projection cone 
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -389,7 +389,7 @@ This function retrieves the inside and outside angles of the 3D projection cone 
 
 This function sets a custom roll-off shape for 3D distance attenuation.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function must be used in conjunction with the `FMOD_MODE.AS_3D_CUSTOMROLLOFF` flag to be activated.
 
@@ -423,8 +423,8 @@ curve =
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|points|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of points sorted by distance, where `x` = distance and `y` = volume from 0 to 1. `z` should be set to 0.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|points|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of points sorted by distance, where `x` = distance and `y` = volume from 0 to 1. `z` should be set to 0.|
 
 <br>
 
@@ -458,13 +458,13 @@ This function retrieves the current custom roll-off shape for 3D distance attenu
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)
 
 <br>
 
@@ -511,9 +511,9 @@ For this mode the `max` distance is ignored:
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|min|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sound's minimum volume distance, or the distance that the sound has no attenuation due to 3D positioning. The default value is 1.|
-|max|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sound's maximum volume distance, or the distance that no additional attenuation will occur. See the description for notes on different max distance behaviors. The default value is 10000.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|min|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sound's minimum volume distance, or the distance that the sound has no attenuation due to 3D positioning. The default value is 1.|
+|max|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sound's maximum volume distance, or the distance that no additional attenuation will occur. See the description for notes on different max distance behaviors. The default value is 10000.|
 
 <br>
 
@@ -547,7 +547,7 @@ This function retrieves the minimum and maximum audible distance for a 3D sound.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -583,15 +583,15 @@ When the Sound is played it will use these values without having to specify them
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default playback frequency, in Hertz. The default is 48000.|
-|priority|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default priority where 0 is the highest priority. A value in the range [0, 256]. The default is 128.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|frequency|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default playback frequency, in Hertz. The default is 48000.|
+|priority|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default priority where 0 is the highest priority. A value in the range [0, 256]. The default is 128.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -619,7 +619,7 @@ This function retrieves a sound's default playback attributes.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -643,11 +643,11 @@ This function retrieves a sound's default playback attributes.
 
 This function sets or alters the mode of a sound.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  When calling this function, note that it will only take effect when the sound is played again with [fmod_system_play_sound](system#fmod_system_play_sound). This is the default for when the sound next plays, not a mode that will suddenly change all currently playing instances of this sound.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Changing the mode on an already buffered stream may not produced desired output. See [Streaming Issues](https://www.fmod.com/docs/2.02/api/glossary.html#streaming-issues).
 
@@ -679,7 +679,7 @@ If `FMOD_MODE.AS_3D_IGNOREGEOMETRY` is not specified, the flag will be cleared i
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 |mode|[FMOD_MODE](constants#fmod_mode)|The mode bits to set. The default is `FMOD_MODE.DEFAULT`.|
 
 <br>
@@ -704,7 +704,7 @@ If `FMOD_MODE.AS_3D_IGNOREGEOMETRY` is not specified, the flag will be cleared i
 
 This function retrieves the mode of a sound.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The mode will be dependent on the mode set by a call to [fmod_system_create_sound](system#fmod_system_create_sound), [fmod_system_create_stream](system#fmod_system_create_stream) or [fmod_sound_set_mode](sound#fmod_sound_set_mode).
 
@@ -718,7 +718,7 @@ This function retrieves the mode of a sound.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -742,7 +742,7 @@ This function retrieves the mode of a sound.
 
 This function sets the sound to loop a specified number of times before stopping if the playback mode is set to looping.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Changing the loop count on an already buffered stream may not produced desired output. See [Streaming Issues](https://www.fmod.com/docs/2.02/api/glossary.html#streaming-issues).
 
@@ -756,8 +756,8 @@ This function sets the sound to loop a specified number of times before stopping
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|count|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of times to loop before final playback where -1 is always loop. 0 means no loop. Default is -1.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of times to loop before final playback where -1 is always loop. 0 means no loop. Default is -1.|
 
 <br>
 
@@ -783,7 +783,7 @@ This function retrieves the sound's loop count.
 
 The value -1 is returned when the sound loops infinitely. The value 0 means don't loop.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Unlike the [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) loop count function, this function simply returns the value set with [fmod_sound_set_loop_count](sound#fmod_sound_set_loop_count). It does not decrement as it plays (especially seeing as one sound can be played multiple times).
 
@@ -797,13 +797,13 @@ The value -1 is returned when the sound loops infinitely. The value 0 means don'
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -825,11 +825,11 @@ The values used for `loop_start` and `loop_end` are inclusive, which means these
 
 If a `loop_end` is smaller or equal to `loop_start` an error will be returned. The same will happen for any values that are equal or greater than the length of the sound.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Changing loop points on an already buffered stream may not produced desired output. See [Streaming Issues](https://www.fmod.com/docs/2.02/api/glossary.html#streaming-issues).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html)'s mode must be set to `FMOD_MODE.LOOP_NORMAL` or `FMOD_MODE.LOOP_BIDI` for loop points to affect playback.
 
@@ -843,10 +843,10 @@ If a `loop_end` is smaller or equal to `loop_start` an error will be returned. T
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|loop_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, `loop_end`].|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|loop_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, `loop_end`].|
 |loop_start_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time format of `loop_start`.|
-|loop_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [`loop_start`, [fmod_sound_get_length](sound#fmod_sound_get_length)].|
+|loop_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [`loop_start`, [fmod_sound_get_length](sound#fmod_sound_get_length)].|
 |loop_end_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time format of `loop_end`.|
 
 <br>
@@ -883,7 +883,7 @@ The values from `loop_start` and `loop_end` are inclusive, which means these pos
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 |loop_start_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time format in which to return `loop_start`.|
 |loop_end_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time format in which to return `loop_end`.|
 
@@ -921,8 +921,8 @@ By default, a sound is located in the 'master sound group'. This can be retrieve
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|sound_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The [sound group](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html) to move the sound to.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [sound group](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html) to move the sound to.|
 
 <br>
 
@@ -956,13 +956,13 @@ This function retrieves the sound's current [sound group](https://www.fmod.com/d
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -992,13 +992,13 @@ A format that has subsounds is a container format, such as FSB, DLS, MOD, S3M, X
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1032,14 +1032,14 @@ The sound won't be ready to be used when `FMOD_MODE.NONBLOCKING` is used, until 
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|sub_sound_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the subsound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sub_sound_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the subsound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1069,13 +1069,13 @@ If the sound is not a subsound, the value returned will be 0.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1099,7 +1099,7 @@ This function will describe the state of the asynchronous load routine i.e. whet
 If `starving` is true, then you will most likely hear a stuttering/repeating sound as the decode buffer loops on itself and replays old data.
 With the ability to detect stream starvation, muting the sound with [fmod_channel_control_set_mute](channel_control#fmod_channel_control_set_mute) will keep the stream quiet until it is not starving anymore.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Always check `open_state` to determine the state of the sound. Do not assume that if this function returns `FMOD_RESULT.OK` then the sound has finished loading.
 
@@ -1115,7 +1115,7 @@ See also: [FMOD_MODE](constants#fmod_mode)
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -1137,7 +1137,7 @@ See also: [FMOD_MODE](constants#fmod_mode)
 
 <br />
 
-This function reads data from an opened sound to a specified [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm), using FMOD's internal codecs.
+This function reads data from an opened sound to a specified [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm), using FMOD's internal codecs.
 
 It returns the actual number of bytes written to the buffer or -1 in case of an error.
 
@@ -1163,16 +1163,16 @@ If you are calling [fmod_sound_read_data](sound#fmod_sound_read_data) and [fmod_
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|buff|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) to read the decoded data into.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to read into the buffer, in bytes.|
-|offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the buffer, in bytes, to write the data.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|buff|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) to read the decoded data into.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to read into the buffer, in bytes.|
+|offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset in the buffer, in bytes, to write the data.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1190,7 +1190,7 @@ If you are calling [fmod_sound_read_data](sound#fmod_sound_read_data) and [fmod_
 
 This function seeks a sound for use with data reading, using FMOD's internal codecs.
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  This function is for use in conjunction with [fmod_sound_read_data](sound#fmod_sound_read_data) and `FMOD_MODE.OPENONLY`.
 
@@ -1208,8 +1208,8 @@ A stream can reset its stream buffer and position synchronization by calling [fm
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|pcm|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The seek offset, in samples.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|pcm|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The seek offset, in samples.|
 
 <br>
 
@@ -1263,11 +1263,11 @@ It is not possible to lock the following:
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the sound's buffer to be retrieved, in bytes.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data required to be retrieved.|
-|buff1|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the first part of the locked data to.|
-|buff2|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the second part of the locked data to. This will only be written to if the `offset` + `length` has exceeded the length of the sample buffer.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the sound's buffer to be retrieved, in bytes.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data required to be retrieved.|
+|buff1|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the first part of the locked data to.|
+|buff2|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The buffer to write the second part of the locked data to. This will only be written to if the `offset` + `length` has exceeded the length of the sample buffer.|
 
 <br>
 
@@ -1293,7 +1293,7 @@ This function finalizes a previous sample data lock and submits it back to the S
 
 The data being 'unlocked' must first have been locked with [fmod_sound_lock](sound#fmod_sound_lock).
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  If an unlock is not performed on PCM data, then sample loops may produce audible clicks.
 
@@ -1307,13 +1307,13 @@ The data being 'unlocked' must first have been locked with [fmod_sound_lock](sou
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|buff1|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The first buffer passed to an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
-|len1|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the first buffer, in bytes.|
-|address1|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The `patch_address` of `buffer1`'s corresponding chunck in FMOD memory, as returned by an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
-|buff2|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The second buffer passed to an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
-|len2|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The length of the data in the second buffer, in bytes.|
-|address2|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The `patch_address` of `buffer2`'s corresponding chunck in FMOD memory, as returned by an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|buff1|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The first buffer passed to an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
+|len1|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the first buffer, in bytes.|
+|address1|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The `patch_address` of `buffer1`'s corresponding chunck in FMOD memory, as returned by an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
+|buff2|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The second buffer passed to an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
+|len2|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The length of the data in the second buffer, in bytes.|
+|address2|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The `patch_address` of `buffer2`'s corresponding chunck in FMOD memory, as returned by an earlier call to [fmod_sound_lock](sound#fmod_sound_lock).|
 
 <br>
 
@@ -1347,13 +1347,13 @@ This function gets the number of music channels inside a MOD/S3M/XM/IT/MIDI file
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1381,9 +1381,9 @@ This function sets the volume of a MOD/S3M/XM/IT/MIDI music channel volume.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|channel_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The MOD/S3M/XM/IT/MIDI music subchannel to set a linear volume for.|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume of the channel. A value in the range [0, 1]. Default is 1.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|channel_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The MOD/S3M/XM/IT/MIDI music subchannel to set a linear volume for.|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume of the channel. A value in the range [0, 1]. Default is 1.|
 
 <br>
 
@@ -1417,14 +1417,14 @@ This function retrieves the volume of a MOD/S3M/XM/IT/MIDI music channel volume.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|channel_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The MOD/S3M/XM/IT/MIDI music subchannel to retrieve the volume for.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|channel_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The MOD/S3M/XM/IT/MIDI music subchannel to retrieve the volume for.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1452,8 +1452,8 @@ This function sets the relative speed of MOD/S3M/XM/IT/MIDI music.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|speed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The speed of the song. A value in the range [0.01, 100]. The default is 1.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|speed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The speed of the song. A value in the range [0.01, 100]. The default is 1.|
 
 <br>
 
@@ -1487,13 +1487,13 @@ This function gets the relative speed of MOD/S3M/XM/IT/MIDI music.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1523,8 +1523,8 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|point_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sync point. A value in the range [0, [fmod_sound_get_num_sync_points](sound#fmod_sound_get_num_sync_points) - 1].|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|point_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sync point. A value in the range [0, [fmod_sound_get_num_sync_points](sound#fmod_sound_get_num_sync_points) - 1].|
 |offset_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The format in which to return the sync point offset.|
 
 <br>
@@ -1561,13 +1561,13 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1597,10 +1597,10 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset value.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset value.|
 |offset_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The `offset` unit type.|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The sync point name.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The sync point name.|
 
 <br>
 
@@ -1636,7 +1636,7 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 |point_index|[FmodSyncPoint](structs#fmodsyncpoint)|The sync point.|
 
 <br>
@@ -1675,7 +1675,7 @@ If the sound was opened with `FMOD_MODE.NONBLOCKING` and hasn't finished opening
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
@@ -1709,13 +1709,13 @@ This function retrieves the parent System object.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1733,7 +1733,7 @@ This function retrieves the parent System object.
 
 This function sets a floating-point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
@@ -1747,8 +1747,8 @@ This function sets a floating-point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be stored on this object.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be stored on this object.|
 
 <br>
 
@@ -1772,7 +1772,7 @@ This function sets a floating-point user value associated with this object.
 
 This function retrieves a user value associated with this object, set with [fmod_sound_set_user_data](sound#fmod_sound_set_user_data).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
@@ -1786,13 +1786,13 @@ This function retrieves a user value associated with this object, set with [fmod
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a sound.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

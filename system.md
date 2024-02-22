@@ -109,7 +109,7 @@ It must be called first to create an FMOD [System](https://www.fmod.com/docs/2.0
 
 If the new FMOD system is created successfully, the function returns a reference to the system and makes it the *selected* system.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  All function calls that you make to the `fmod_system_*` functions work on the selected system. You can call [fmod_system_select](system#fmod_system_select) to change this.
 
@@ -127,7 +127,7 @@ Use [fmod_system_release](system#fmod_system_release) to free the system object.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -151,7 +151,7 @@ This function selects the FMOD system the `fmod_system_*` functions work on.
 
 |Argument|Type|Description|
 |----|----|----|
-|system_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference to the system to be selected.|
+|system_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference to the system to be selected.|
 
 <br>
 
@@ -171,7 +171,7 @@ This function selects the FMOD system the `fmod_system_*` functions work on.
 
 This function returns the number of FMOD [Systems](https://www.fmod.com/docs/2.02/api/core-api-system.html).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Every successful call to [fmod_system_create](system#fmod_system_create) creates an instance of an FMOD system object that's included in the count.
 
@@ -187,7 +187,7 @@ This function returns the number of FMOD [Systems](https://www.fmod.com/docs/2.0
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -215,7 +215,7 @@ Most API functions require an initialized System object before they will succeed
 * [fmod_system_set_software_channels](system#fmod_system_set_software_channels)
 * [fmod_system_set_dsp_buffer_size](system#fmod_system_set_dsp_buffer_size)
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  [fmod_system_set_output](system#fmod_system_set_output) can be called before or after [fmod_system_init](system#fmod_system_init) on Android, GameCore, UWP, Windows and Mac. Other platforms can only call this before [fmod_system_init](system#fmod_system_init).
 
@@ -229,14 +229,14 @@ Most API functions require an initialized System object before they will succeed
 
 |Argument|Type|Description|
 |----|----|----|
-|max_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) available for playback, also known as virtual voices. A value in the range [0, 4095]. Virtual voices will play with minimal overhead, with a subset of 'real' voices that are mixed, and selected based on priority and audibility. See the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.|
+|max_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) available for playback, also known as virtual voices. A value in the range [0, 4095]. Virtual voices will play with minimal overhead, with a subset of 'real' voices that are mixed, and selected based on priority and audibility. See the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.|
 |flags|[FMOD_INIT](constants#fmod_init)|The initialization flags. More than one mode can be set at once by combining them with the OR operator.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -254,7 +254,7 @@ Most API functions require an initialized System object before they will succeed
 
 This function closes and frees the given FMOD [System](https://www.fmod.com/docs/2.02/api/core-api-system.html) object and its resources.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This will internally call [fmod_system_close](system#fmod_system_close), so calling [fmod_system_close](system#fmod_system_close) before this function is not necessary.
 
@@ -302,7 +302,7 @@ All pre-initialize configuration settings will remain and the System can be rein
 
 |Argument|Type|Description|
 |----|----|----|
-|system_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a system.|
+|system_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a system.|
 
 <br>
 
@@ -413,7 +413,7 @@ It is used on mobile platforms when entering the foreground after being suspende
 
 All internal state will resume, i.e. created [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) and [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) are still valid and playback will continue.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  On HTML5, this function is used to start audio from a user interaction event, like a mouse click or screen touch event. Without this call audio may not start on some browsers.
 
@@ -451,11 +451,11 @@ The function is typically used to select between different OS-specific audio API
 
 It is only necessary to call this function if you want to specifically switch away from the default output mode for the operating system. The most optimal mode is selected by default for the operating system.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  (Windows, UWP, GameCore, Android, MacOS, iOS, Linux Only) This function can be called after [fmod_system_init](system#fmod_system_init) to perform special handling of driver disconnections, see `FMOD_SYSTEM_CALLBACK.DEVICELISTCHANGED`.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  When using the Studio API, switching to an NRT (non-realtime) output type after FMOD is already initialized will not behave correctly unless the Studio API was initialized with `FMOD_STUDIO_INIT.SYNCHRONOUS_UPDATE`.
 
@@ -538,7 +538,7 @@ A possible use for this function is to iterate through available sound devices f
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -566,7 +566,7 @@ This function retrieves identification information about a sound device specifie
 
 |Argument|Type|Description|
 |----|----|----|
-|driver_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound driver device. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
+|driver_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound driver device. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
 
 <br>
 
@@ -604,7 +604,7 @@ If this function is called after [fmod_system_init](system#fmod_system_init), th
 
 |Argument|Type|Description|
 |----|----|----|
-|driver|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The driver index where 0 represents the default for the output type. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
+|driver|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The driver index where 0 represents the default for the output type. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
 
 <br>
 
@@ -642,7 +642,7 @@ It returns the driver index where 0 represents the default for the output type.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -673,7 +673,7 @@ This function cannot be called after FMOD is already activated, it must be calle
 
 |Argument|Type|Description|
 |----|----|----|
-|software_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of real Channels to be allocated by FMOD. The default is 64.|
+|software_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of real Channels to be allocated by FMOD. The default is 64.|
 
 <br>
 
@@ -711,7 +711,7 @@ This function retrieves the maximum number of software mixed Channels possible.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -737,7 +737,7 @@ Altering the `sample_rate` from the OS / output preferred rate may incur extra l
 
 On lower power platforms such as mobile `sample_rate` will default to 24kHz to reduce CPU cost.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function must be called before [fmod_system_init](system#fmod_system_init), or after [fmod_system_close](system#fmod_system_close).
 
@@ -751,9 +751,9 @@ On lower power platforms such as mobile `sample_rate` will default to 24kHz to r
 
 |Argument|Type|Description|
 |----|----|----|
-|sample_rate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate of the mixer, in Hertz. A value in the range [8000, 192000]. Default is 48000.|
+|sample_rate|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate of the mixer, in Hertz. A value in the range [8000, 192000]. Default is 48000.|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker setup of the mixer.|
-|num_raw_speakers|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of speakers for `FMOD_SPEAKERMODE.RAW` mode.|
+|num_raw_speakers|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of speakers for `FMOD_SPEAKERMODE.RAW` mode.|
 
 <br>
 
@@ -815,9 +815,9 @@ To get the total buffer size multiply the `buff_size` by the `num_buffers` value
 
 To convert from milliseconds back to 'samples', simply multiply the value in milliseconds by the sample rate of the output (i.e. 48000 if that is what it is set to), then divide by 1000.
 
-The FMOD software mixer mixes to a ringbuffer (a `buffer_wrap` [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) in GameMaker). The size of this ringbuffer is determined here. It mixes a block of sound data every 'bufferlength' number of samples, and there are `num_buffers` number of these blocks that make up the entire ringbuffer. Adjusting these values can lead to extremely low latency performance (smaller values), or greater stability in sound output (larger values).
+The FMOD software mixer mixes to a ringbuffer (a `buffer_wrap` [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) in GameMaker). The size of this ringbuffer is determined here. It mixes a block of sound data every 'bufferlength' number of samples, and there are `num_buffers` number of these blocks that make up the entire ringbuffer. Adjusting these values can lead to extremely low latency performance (smaller values), or greater stability in sound output (larger values).
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  The `buff_size` is generally best left alone. Making the granularity smaller will just increase CPU usage (cache misses and DSP network overhead). Making it larger affects how often you hear commands update such as volume/pitch/pan changes. Anything above 20ms will be noticeable and sound parameter changes will be obvious instead of smooth.
 
@@ -854,8 +854,8 @@ show_debug_message("Mixer Average Latency   = {0}", _ms * (_num_buffers - 1.5));
 
 |Argument|Type|Description|
 |----|----|----|
-|buff_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine block size, in samples. The default is 1024. Use this to adjust mixer update granularity. See the description for more information on buffer length vs latency.|
-|num_buffers|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine number of buffers used. The default is 4. Use this to adjust mixer latency. See the description for more information on number of buffers vs latency.|
+|buff_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine block size, in samples. The default is 1024. Use this to adjust mixer update granularity. See the description for more information on buffer length vs latency.|
+|num_buffers|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine number of buffers used. The default is 4. Use this to adjust mixer latency. See the description for more information on number of buffers vs latency.|
 
 <br>
 
@@ -948,7 +948,7 @@ The stream may still stutter if the codec uses a large amount of cpu time, which
 
 |Argument|Type|Description|
 |----|----|----|
-|file_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The file buffer size. The default is 16384.|
+|file_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The file buffer size. The default is 16384.|
 |file_buffer_size_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The type of units for `file_buffer_size`. The default is `FMOD_TIMEUNIT.RAWBYTES`.|
 
 <br>
@@ -1115,9 +1115,9 @@ Users of the Studio API should be aware this function does not affect the speake
 |Argument|Type|Description|
 |----|----|----|
 |speaker|[FMOD_SPEAKER](constants#fmod_speaker)|The speaker.|
-|x|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The 2D X position relative to the listener. A value in the range [-1, 1], where: -1 = left, 0 = middle, +1 = right.|
-|y|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|2D Y position relative to the listener. A value in the range [-1, 1], where: -1 = back, 0 = middle, +1 = front.|
-|active|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of a speaker. `true` = included in 3D calculations, `false` = ignored.|
+|x|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The 2D X position relative to the listener. A value in the range [-1, 1], where: -1 = left, 0 = middle, +1 = right.|
+|y|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|2D Y position relative to the listener. A value in the range [-1, 1], where: -1 = back, 0 = middle, +1 = front.|
+|active|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of a speaker. `true` = included in 3D calculations, `false` = ignored.|
 
 <br>
 
@@ -1192,9 +1192,9 @@ The `rolloff_scale` is a global factor applied to the roll-off of sounds using r
 
 |Argument|Type|Description|
 |----|----|----|
-|doppler_scale|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A scaling factor for doppler shift. Default is 1.|
-|distance_factor|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A factor for converting game distance units to FMOD distance units. Default is 1.|
-|rolloff_scale|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A scaling factor for distance attenuation. When a sound uses a roll-off mode other than `FMOD_MODE.AS_3D_CUSTOMROLLOFF` and the distance is greater than the sound's minimum distance, the distance is scaled by the roll-off scale. Default is 1.|
+|doppler_scale|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A scaling factor for doppler shift. Default is 1.|
+|distance_factor|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A factor for converting game distance units to FMOD distance units. Default is 1.|
+|rolloff_scale|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A scaling factor for distance attenuation. When a sound uses a roll-off mode other than `FMOD_MODE.AS_3D_CUSTOMROLLOFF` and the distance is greater than the sound's minimum distance, the distance is scaled by the roll-off scale. Default is 1.|
 
 <br>
 
@@ -1252,7 +1252,7 @@ This function is useful mainly for split-screen game purposes.
 
 If the number of listeners is set to more than 1, then panning and doppler are turned off. All sound effects will be mono. FMOD uses a 'closest sound to the listener' method to determine what should be heard in this case.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Users of the Studio API should call [fmod_studio_system_set_num_listeners](studio_system#fmod_studio_system_set_num_listeners) instead of this function.
 
@@ -1266,7 +1266,7 @@ If the number of listeners is set to more than 1, then panning and doppler are t
 
 |Argument|Type|Description|
 |----|----|----|
-|num|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of listeners in the scene. A value in the range [1, [FMOD_MAX_LISTENERS](constants#fmod_max_listeners)]. The default is 1.|
+|num|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of listeners in the scene. A value in the range [1, [FMOD_MAX_LISTENERS](constants#fmod_max_listeners)]. The default is 1.|
 
 <br>
 
@@ -1290,7 +1290,7 @@ If the number of listeners is set to more than 1, then panning and doppler are t
 
 This function retrieves the number of 3D listeners.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Users of the Studio API should call [fmod_studio_system_get_num_listeners](studio_system#fmod_studio_system_get_num_listeners) instead of this function.
 
@@ -1306,7 +1306,7 @@ This function retrieves the number of 3D listeners.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1328,7 +1328,7 @@ This function overrides `FMOD_MODE.AS_3D_INVERSEROLLOFF`, `FMOD_MODE.AS_3D_LINEA
 
 See also: [Callback behavior](https://www.fmod.com/docs/2.02/api/glossary.html#callback-behavior)
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -1348,13 +1348,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"fmod_system_set_3d_rolloff_callback"`.|
-|distance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance.|
-|channel_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference to the channel for which this event is triggered.|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string value `"fmod_system_set_3d_rolloff_callback"`.|
+|distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance.|
+|channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference to the channel for which this event is triggered.|
 
 <br>
 
@@ -1386,7 +1386,7 @@ Basic authentication is supported using `user:password@host:port` format e.g. `b
 
 |Argument|Type|Description|
 |----|----|----|
-|proxy|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The proxy server URL. (as a [UTF-8 string](https://www.fmod.com/docs/2.02/api/glossary.html#string-format))|
+|proxy|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The proxy server URL. (as a [UTF-8 string](https://www.fmod.com/docs/2.02/api/glossary.html#string-format))|
 
 <br>
 
@@ -1422,7 +1422,7 @@ This function retrieves the URL of the proxy server used in internet streaming.
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -1450,7 +1450,7 @@ This function sets the timeout for network streams.
 
 |Argument|Type|Description|
 |----|----|----|
-|timeout|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The timeout value, expressed in milliseconds. Default is 5000.|
+|timeout|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The timeout value, expressed in milliseconds. Default is 5000.|
 
 <br>
 
@@ -1486,7 +1486,7 @@ This function retrieves the timeout value (in milliseconds) for network streams.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1506,7 +1506,7 @@ This function retrieves the FMOD version number.
 
 The FMOD version is a 32 bit hexadecimal value formatted as 16:8:8, with the upper 16 bits being the product version, the middle 8 bits being the major version and the bottom 8 bits being the minor version. For example a value of 0x00010203 is equal to 1.02.03.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  You should compare this against the `FMOD_VERSION` macro to make sure header and runtime library versions match.
 
@@ -1522,7 +1522,7 @@ The FMOD version is a 32 bit hexadecimal value formatted as 16:8:8, with the upp
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1604,7 +1604,7 @@ For readability, the percentage values are smoothed to provide a more stable out
 
 This function retrieves information about file reads.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The values returned are running totals that never reset.
 
@@ -1638,7 +1638,7 @@ This function retrieves information about file reads.
 
 This function retrieves the default matrix used to convert from one speaker mode to another.
 
-The matrix is returned as an [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm).
+The matrix is returned as an [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm).
 
 The gain for source channel 's' to target channel 't' is matrix[t * matrixhop + s].
 
@@ -1656,13 +1656,13 @@ If `source_speaker_mode` or `target_speaker_mode` is `FMOD_SPEAKERMODE.RAW`, thi
 |----|----|----|
 |source_speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode being converted from.|
 |target_speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode being converted to.|
-|matrix_hop|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of source channels in the matrix. If this is 0, the number of source channels will be derived from `source_speaker_mode`. A maximum value of [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width).|
+|matrix_hop|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of source channels in the matrix. If this is 0, the number of source channels will be derived from `source_speaker_mode`. A maximum value of [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width).|
 
 <br>
 
 **Returns:**
 
-> [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1696,7 +1696,7 @@ This function retrieves the channel count for a given speaker mode.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1723,7 +1723,7 @@ It returns a reference to the newly created [Sound](https://www.fmod.com/docs/2.
 * To open a sound as 2D, so that it is not affected by 3D processing, use the `FMOD_MODE.AS_2D` flag. 3D sound commands will be ignored on these types of sounds.
 * To open a sound as 3D, so that it is treated as a 3D sound, use the `FMOD_MODE.AS_3D` flag.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  `FMOD_MODE.OPENRAW`, `FMOD_MODE.OPENMEMORY`, `FMOD_MODE.OPENMEMORY_POINT` and `FMOD_MODE.OPENUSER` will not work here without the exinfo structure present, as more information is needed.
 
@@ -1733,11 +1733,11 @@ To account for slow media that might cause buffer underrun (skipping / stutterin
 
 As using `FMOD_MODE.OPENUSER` causes FMOD to ignore whatever is passed as the first argument `name_or_buffer`, recommended practice is to pass 0 or equivalent.
 
-Specifying `FMOD_MODE.OPENMEMORY_POINT` will POINT to the [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you pass as `name_or_buff`, rather than allocating its own sound buffers and duplicating it internally, this means you cannot free the memory while FMOD is using it, until after [fmod_sound_release](sound#fmod_sound_release) is called.
+Specifying `FMOD_MODE.OPENMEMORY_POINT` will POINT to the [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you pass as `name_or_buff`, rather than allocating its own sound buffers and duplicating it internally, this means you cannot free the memory while FMOD is using it, until after [fmod_sound_release](sound#fmod_sound_release) is called.
 
 With `FMOD_MODE.OPENMEMORY_POINT`, only PCM formats and compressed formats using `FMOD_MODE.CREATECOMPRESSEDSAMPLE` are supported.
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  Use of FMOD_MODE.NONBLOCKING is currently not supported for JavaScript.
 
@@ -1751,7 +1751,7 @@ With `FMOD_MODE.OPENMEMORY_POINT`, only PCM formats and compressed formats using
 
 |Argument|Type|Description|
 |----|----|----|
-|name_or_buff|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The name of the file or URL to open or a buffer to a preloaded sound memory block if `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT` is used.|
+|name_or_buff|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The name of the file or URL to open or a buffer to a preloaded sound memory block if `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT` is used.|
 |mode|[FMOD_MODE](constants#fmod_mode)|The behavior modifier for opening the sound.|
 |extra|[FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo)|OPTIONAL Extended information for creating the sound. Defaults to an empty struct.|
 
@@ -1759,7 +1759,7 @@ With `FMOD_MODE.OPENMEMORY_POINT`, only PCM formats and compressed formats using
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1793,7 +1793,7 @@ A stream only has one decode buffer and file handle, and therefore can only be p
 
 |Argument|Type|Description|
 |----|----|----|
-|name_or_buff|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The name of the file or URL to open or a [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) storing a preloaded sound memory block if `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT` is used.|
+|name_or_buff|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The name of the file or URL to open or a [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) storing a preloaded sound memory block if `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT` is used.|
 |mode|[FMOD_MODE](constants#fmod_mode)|The behavior modifier for opening the sound.|
 |extra|[FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo)|OPTIONAL Extended information while playing the sound.|
 
@@ -1801,7 +1801,7 @@ A stream only has one decode buffer and file handle, and therefore can only be p
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1837,7 +1837,7 @@ DSPs must be attached to the DSP graph before they become active, either via [fm
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1863,7 +1863,7 @@ DSPs must be attached to the DSP graph before they become active, either via [fm
 
 Using `FMOD_DSP_TYPE.VSTPLUGIN` or `FMOD_DSP_TYPE.WINAMPPLUGIN` will return the first loaded plugin of this type.
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  The extension currently doesn't support plugins.
 
@@ -1883,7 +1883,7 @@ Using `FMOD_DSP_TYPE.VSTPLUGIN` or `FMOD_DSP_TYPE.WINAMPPLUGIN` will return the 
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1919,13 +1919,13 @@ All ChannelGroups will initially output directly to the master ChannelGroup (See
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A label for the ChannelGroup, for identification purposes.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A label for the ChannelGroup, for identification purposes.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1963,13 +1963,13 @@ Once a SoundGroup is created, [fmod_sound_set_sound_group](sound#fmod_sound_set_
 
 |Argument|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the SoundGroup.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the SoundGroup.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2011,7 +2011,7 @@ Note about reverb DSP unit allocation. To remove the DSP unit and the associated
 
 If a 3D reverb is still present, and [fmod_system_set_reverb_properties](system#fmod_system_set_reverb_properties) function is called to free the reverb, the 3D reverb system will immediately recreate it upon the next [fmod_system_update](system#fmod_system_update) call.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  the 3D reverb system will not affect Studio events unless it is explicitly enabled by calling [fmod_studio_event_instance_set_reverb_level](event_instance#fmod_studio_event_instance_set_reverb_level) on each event instance.
 
@@ -2027,7 +2027,7 @@ If a 3D reverb is still present, and [fmod_system_set_reverb_properties](system#
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2067,15 +2067,15 @@ Playing more [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) th
 
 |Argument|Type|Description|
 |----|----|----|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the sound to play.|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the ChannelGroup to output to instead of the master.|
-|pause|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to start in the paused state. Start a Channel paused to allow altering attributes without it being audible, then follow it up with a call to [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) with `pause` = `false`.|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the sound to play.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the ChannelGroup to output to instead of the master.|
+|pause|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to start in the paused state. Start a Channel paused to allow altering attributes without it being audible, then follow it up with a call to [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) with `pause` = `false`.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2111,15 +2111,15 @@ Playing more [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) or
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) unit to play.|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) to output to instead of the master.|
-|pause|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to start in the paused state. Start a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) paused to allow altering attributes without it being audible, then follow it up with a call to [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) with `pause` = `false`.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) unit to play.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) to output to instead of the master.|
+|pause|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to start in the paused state. Start a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) paused to allow altering attributes without it being audible, then follow it up with a call to [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) with `pause` = `false`.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2149,13 +2149,13 @@ This function is mainly for getting handles to existing (playing) Channels and s
 
 |Argument|Type|Description|
 |----|----|----|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The channel's index in the FMOD [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) pool. Specify a Channel number from 0 to the `max_channels` value specified in [fmod_system_init](system#fmod_system_init) minus 1.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The channel's index in the FMOD [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) pool. Specify a Channel number from 0 to the `max_channels` value specified in [fmod_system_init](system#fmod_system_init) minus 1.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2188,7 +2188,7 @@ A master ChannelGroup can be used to do things like set the 'master volume' for 
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2220,7 +2220,7 @@ If a [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html) i
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2252,7 +2252,7 @@ velocity_units_per_second = (position_currentframe - position_lastframe) / time_
 
 At 60 FPS  the formula would look like `velocity_units_per_second = (position_currentframe - position_lastframe) / 0.0166667`.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Users of the Studio API should call [fmod_studio_system_set_listener_attributes](studio_system#fmod_studio_system_set_listener_attributes) instead of this function.
 
@@ -2266,7 +2266,7 @@ At 60 FPS  the formula would look like `velocity_units_per_second = (position_cu
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
 |position|[FmodVector](structs#fmodvector)|The position in 3D world space used for panning and attenuation, in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
 |velocity|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler, in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units) per second.|
 |forward|[FmodVector](structs#fmodvector)|The forwards orientation.|
@@ -2294,7 +2294,7 @@ At 60 FPS  the formula would look like `velocity_units_per_second = (position_cu
 
 This function retrieves the position, velocity and orientation of the specified 3D sound listener.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Users of the Studio API should call [fmod_studio_system_get_listener_attributes](studio_system#fmod_studio_system_get_listener_attributes) instead of this function.
 
@@ -2308,7 +2308,7 @@ This function retrieves the position, velocity and orientation of the specified 
 
 |Argument|Type|Description|
 |----|----|----|
-|listener_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the listener to get 3D attributes for. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+|listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the listener to get 3D attributes for. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
 
 <br>
 
@@ -2346,7 +2346,7 @@ When using each instance for the first time, FMOD will create an SFX reverb DSP 
 
 |Argument|Type|Description|
 |----|----|----|
-|reverb_instance_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the particular reverb instance to target. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
+|reverb_instance_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the particular reverb instance to target. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
 |properties|[FmodReverbProperties](structs#fmodreverbproperties)|The reverb environment description. Passing 0 to this function will delete the reverb.|
 
 <br>
@@ -2381,7 +2381,7 @@ This function retrieves the current reverb environment for the specified reverb 
 
 |Argument|Type|Description|
 |----|----|----|
-|reverb_instance_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the particular reverb instance to target.|
+|reverb_instance_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the particular reverb instance to target.|
 
 <br>
 
@@ -2419,8 +2419,8 @@ Ports are additional outputs supported by some [FMOD_OUTPUTTYPE](constants#fmod_
 |----|----|----|
 |port_type|[FMOD_PORT_TYPE](constants#fmod_port_type)|The port type (output mode specific).|
 |port_index|[FMOD_PORT_INDEX](constants#fmod_port_index)|The index to specify which instance of the specified `port_type` to use (output mode specific).|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to attach the port to.|
-|pass_thru|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the signal should additionally route to the existing ChannelGroup output.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to attach the port to.|
+|pass_thru|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the signal should additionally route to the existing ChannelGroup output.|
 
 <br>
 
@@ -2456,7 +2456,7 @@ Removing a [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgro
 
 |Argument|Type|Description|
 |----|----|----|
-|channel_group_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to detach the port from.|
+|channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The ChannelGroup to detach the port from.|
 
 <br>
 
@@ -2520,7 +2520,7 @@ This function retrieves identification information about an audio device specifi
 
 |Argument|Type|Description|
 |----|----|----|
-|record_driver_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+|record_driver_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
 
 <br>
 
@@ -2548,7 +2548,7 @@ This function retrieves the current recording position of the record buffer in P
 
 The position will return to 0 when [fmod_system_record_stop](system#fmod_system_record_stop) is called or when a non-looping recording reaches the end.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  on PS4, record devices are virtual so 'position' will continue to update if the device is unplugged (the OS is generating silence). [fmod_last_result](misc#fmod_last_result) will still report `FMOD_RESULT.ERR_RECORD_DISCONNECTED` for your information though.
 
@@ -2562,13 +2562,13 @@ The position will return to 0 when [fmod_system_record_stop](system#fmod_system_
 
 |Argument|Type|Description|
 |----|----|----|
-|device_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+|device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2604,9 +2604,9 @@ For lowest latency set the Sound sample rate to the rate returned by [fmod_syste
 
 |Argument|Type|Description|
 |----|----|----|
-|device_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
-|sound_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a user-created sound for the user to record to.|
-|loop|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A flag to tell the recording engine whether to continue recording to the provided sound from the start again, after it has reached the end. If this is set to `true` the data will be continually be overwritten once every loop.|
+|device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+|sound_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a user-created sound for the user to record to.|
+|loop|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A flag to tell the recording engine whether to continue recording to the provided sound from the start again, after it has reached the end. If this is set to `true` the data will be continually be overwritten once every loop.|
 
 <br>
 
@@ -2642,7 +2642,7 @@ This function stops the recording engine from recording to a pre-created Sound o
 
 |Argument|Type|Description|
 |----|----|----|
-|device_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+|device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
 
 <br>
 
@@ -2670,7 +2670,7 @@ Recording can be started with [fmod_system_record_start](system#fmod_system_reco
 
 [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_RECORD_DISCONNECTED` if the driver is unplugged.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  On PS4, record devices are virtual so 'position' will continue to update if the device is unplugged (the OS is generating silence). [fmod_last_result](misc#fmod_last_result) will still report `FMOD_RESULT.ERR_RECORD_DISCONNECTED` for your information though.
 
@@ -2684,13 +2684,13 @@ Recording can be started with [fmod_system_record_start](system#fmod_system_reco
 
 |Argument|Type|Description|
 |----|----|----|
-|device_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+|device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2727,14 +2727,14 @@ It is important to set the value of `max_world_size` to an appropriate value usi
 
 |Argument|Type|Description|
 |----|----|----|
-|max_polygons|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of polygons within this object.|
-|max_vertices|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of vertices within this object.|
+|max_polygons|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of polygons within this object.|
+|max_vertices|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of vertices within this object.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2769,7 +2769,7 @@ Setting `max_world_size` should be done first before creating any geometry. It c
 
 |Argument|Type|Description|
 |----|----|----|
-|max_world_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum size of the world from the centerpoint to the edge using the same units used in other 3D functions.|
+|max_world_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum size of the world from the centerpoint to the edge using the same units used in other 3D functions.|
 
 <br>
 
@@ -2810,7 +2810,7 @@ Excessive world size settings can also cause loss of precision and efficiency.
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2842,14 +2842,14 @@ This function avoids the need to manually create and add geometry for faster sta
 
 |Argument|Type|Description|
 |----|----|----|
-|buff|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|A buffer storing pre-saved geometry data from an earlier call to [fmod_geometry_save](geometry#fmod_geometry_save).|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the data in `buff`, in bytes.|
+|buff|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|A buffer storing pre-saved geometry data from an earlier call to [fmod_geometry_save](geometry#fmod_geometry_save).|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the data in `buff`, in bytes.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -2907,7 +2907,7 @@ An example of using this function may be for when you want to construct a DSP su
 
 Once the DSP engine no longer needs to be locked, it must be unlocked with [fmod_system_unlock_dsp](system#fmod_system_unlock_dsp).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The DSP engine should not be locked for a significant amount of time, otherwise inconsistency in the audio output may result. (audio skipping / stuttering).
 
@@ -2973,13 +2973,13 @@ The DSP engine must be locked with [fmod_system_lock_dsp](system#fmod_system_loc
 
 This function enables callbacks for System level notifications.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
->  FMOD System callbacks will be triggered as a [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) but the [async_load](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) DS map won't contain any specific information.
+>  FMOD System callbacks will be triggered as a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) but the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) DS map won't contain any specific information.
 
 See also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#callback-behavior)
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -3003,11 +3003,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|the string `"fmod_system_set_callback"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|the string `"fmod_system_set_callback"`|
 |kind|[FMOD_SYSTEM_CALLBACK](constants#fmod_system_callback)|The kind of callback triggered.|
 
 <br>
@@ -3026,11 +3026,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 This function sets a user value associated with the currently selected System object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  If you've created multiple systems, use [fmod_system_select](system#fmod_system_select) to select the FMOD system for which you want to set the user data and then call this function. After that, you can switch back using another call to [fmod_system_select](system#fmod_system_select).
 
@@ -3044,7 +3044,7 @@ This function sets a user value associated with the currently selected System ob
 
 |Argument|Type|Description|
 |----|----|----|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The user-specified data to be stored within the System object.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The user-specified data to be stored within the System object.|
 
 <br>
 
@@ -3068,11 +3068,11 @@ This function sets a user value associated with the currently selected System ob
 
 This function retrieves the user value associated with the currently selected System object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  If you've created multiple systems, use [fmod_system_select](system#fmod_system_select) to select the FMOD system of which you want to get the user data and then call this function. After that, you can switch back using another call to [fmod_system_select](system#fmod_system_select).
 
@@ -3088,7 +3088,7 @@ This function retrieves the user value associated with the currently selected Sy
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

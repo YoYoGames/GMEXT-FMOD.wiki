@@ -71,7 +71,7 @@ This function adds a [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html)
 
 The returned connection will remain valid until the units are disconnected.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  When a DSP has multiple inputs the signals are automatically mixed together, sent to the unit's output(s).
 
@@ -85,15 +85,15 @@ The returned connection will remain valid until the units are disconnected.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html).|
-|dsp_input_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the DSP unit to be added to `dsp_ref`.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html).|
+|dsp_input_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the DSP unit to be added to `dsp_ref`.|
 |dsp_connection_type|[FMOD_DSPCONNECTION_TYPE](constants#fmod_dspconnection_type)|The type of connection between the two units. Optional. Default is `FMOD_DSPCONNECTION_TYPE.STANDARD`.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -113,7 +113,7 @@ This function retrieves the DSP unit at the specified index in the input list.
 
 The returned connection will remain valid until the units are disconnected.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time-sensitive operations.
 
@@ -127,8 +127,8 @@ The returned connection will remain valid until the units are disconnected.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|dsp_chain_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into `dsp_ref`'s input list. A value in the range [0, [fmod_dsp_get_num_inputs](DSP#fmod_dsp_get_num_inputs)]|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_chain_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into `dsp_ref`'s input list. A value in the range [0, [fmod_dsp_get_num_inputs](DSP#fmod_dsp_get_num_inputs)]|
 
 <br>
 
@@ -154,7 +154,7 @@ This function retrieves the DSP unit at the specified index in the output list.
 
 The returned connection will remain valid until the units are disconnected.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time sensitive operations.
 
@@ -168,8 +168,8 @@ The returned connection will remain valid until the units are disconnected.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|dsp_chain_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A value in the range [0, [fmod_dsp_get_num_inputs](DSP#fmod_dsp_get_num_inputs)]|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_chain_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A value in the range [0, [fmod_dsp_get_num_inputs](DSP#fmod_dsp_get_num_inputs)]|
 
 <br>
 
@@ -193,7 +193,7 @@ The returned connection will remain valid until the units are disconnected.
 
 This function retrieves the number of DSP units in the given DSP's input list.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time sensitive operations.
 
@@ -207,13 +207,13 @@ This function retrieves the number of DSP units in the given DSP's input list.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -231,7 +231,7 @@ This function retrieves the number of DSP units in the given DSP's input list.
 
 This function retrieves the number of DSP units in the given DSP's output list.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This will flush the DSP queue (which blocks against the mixer) to ensure the input list is correct, avoid this during time sensitive operations.
 
@@ -245,13 +245,13 @@ This function retrieves the number of DSP units in the given DSP's output list.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -281,9 +281,9 @@ This is a convenience function that is faster than disconnecting all inputs and 
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|inputs|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all inputs should be disconnected.|
-|outputs|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all outputs should be disconnected.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|inputs|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all inputs should be disconnected.|
+|outputs|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all outputs should be disconnected.|
 
 <br>
 
@@ -321,9 +321,9 @@ After this operation `dsp_connection_ref` is no longer valid.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|dsp_other_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The input unit to disconnect, if not specified all inputs and outputs are disconnected from this unit.|
-|dsp_connection_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|When there is more than one connection between two units this can be used to define which of the connections should be disconnected. Defaults to the value 0.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_other_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The input unit to disconnect, if not specified all inputs and outputs are disconnected from this unit.|
+|dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|When there is more than one connection between two units this can be used to define which of the connections should be disconnected. Defaults to the value 0.|
 
 <br>
 
@@ -361,14 +361,14 @@ The function returns the index of the first data parameter of type `data_type` a
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|data_type|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The type of data to find. Typically of type `FMOD_DSP_PARAMETER_DATA_TYPE`.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|data_type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The type of data to find. Typically of type `FMOD_DSP_PARAMETER_DATA_TYPE`.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -398,13 +398,13 @@ You can use this value to enumerate all parameters of a DSP unit with [fmod_dsp_
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -432,9 +432,9 @@ This function sets a boolean parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
-|value|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter value.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|value|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter value.|
 
 <br>
 
@@ -468,14 +468,14 @@ This function retrieves a boolean parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -495,7 +495,7 @@ This function sets a binary data parameter by index.
 
 You write the binary data for the parameter to a buffer using the [Buffer functions](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) and then pass the buffer and the length of the data, in bytes, to this function. The first byte of the buffer is the first byte of the data.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function doesn't take an offset, so the first byte of data is at the start of the buffer (at an offset of 0 bytes).
 
@@ -509,10 +509,10 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
-|buffer|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that stores the data.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the buffer, in bytes.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|buffer|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that stores the data.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the buffer, in bytes.|
 
 <br>
 
@@ -536,15 +536,15 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 
 This function retrieves a binary data parameter by index.
 
-The binary data is copied to the [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you specify. A total number of `length` bytes are written.
+The binary data is copied to the [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you specify. A total number of `length` bytes are written.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  This function doesn't take an offset, so the data is written to the start of the buffer (at an offset of 0 bytes).
 
-> **:warning: WARNING**
+> [!WARNING]
 >
->  The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data should be large enough to hold the parameter value, as this function doesn't resize the buffer. Any parameter data beyond the length of the buffer will not be included.
+>  The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data should be large enough to hold the parameter value, as this function doesn't resize the buffer. Any parameter data beyond the length of the buffer will not be included.
 
 <br>
 
@@ -556,10 +556,10 @@ The binary data is copied to the [Buffer](https://manual.yoyogames.com/GameMaker
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
-|buffer|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data.|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to copy into the buffer, in bytes.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|buffer|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to copy into the buffer, in bytes.|
 
 <br>
 
@@ -593,9 +593,9 @@ This function sets a floating point parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
-|value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter floating point data.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter floating point data.|
 
 <br>
 
@@ -629,14 +629,14 @@ This function retrieves a floating point parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -664,9 +664,9 @@ This function sets an integer parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
-|value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter integer data.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter integer data.|
 
 <br>
 
@@ -700,14 +700,14 @@ This function retrieves an integer parameter by index.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -735,7 +735,7 @@ This function retrieves information about a specified parameter.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -759,7 +759,7 @@ This function retrieves information about a specified parameter.
 
 This function sets the PCM input format this DSP will receive when processing.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Setting the number of channels on a unit will force either a down or up mix to that channel count before processing the DSP read/process callback.
 
@@ -773,9 +773,9 @@ This function sets the PCM input format this DSP will receive when processing.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |channel_mask|[FMOD_CHANNELMASK](constants#fmod_channelmask)|Deprecated.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)fmod_dsp_get_output_channel_format].|
+|num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)fmod_dsp_get_output_channel_format].|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode to describe the channel mapping.|
 
 <br>
@@ -810,7 +810,7 @@ This function retrieves the PCM input format this DSP will receive when processi
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -844,9 +844,9 @@ This function retrieves the output format this DSP will produce when processing 
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |channel_mask_in|[FMOD_CHANNELMASK](constants#fmod_channelmask)|Deprecated.|
-|num_channels_in|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels for the input signal.|
+|num_channels_in|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels for the input signal.|
 |speaker_mode_in|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode for the input signal.|
 
 <br>
@@ -871,11 +871,11 @@ This function retrieves the output format this DSP will produce when processing 
 
 This function retrieves the signal metering information.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Requesting metering information when it hasn't been enabled will result in `FMOD_RESULT.ERR_BADCOMMAND`.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  `FMOD_INIT.PROFILE_METER_ALL` with [fmod_system_init](system#fmod_system_init) will automatically enable metering for all DSP units inside the mixer graph.
 
@@ -889,7 +889,7 @@ This function retrieves the signal metering information.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -917,7 +917,7 @@ Input metering is pre-processing, while output metering is post-processing.
 
 Enabled metering allows [fmod_dsp_get_metering_info](DSP#fmod_dsp_get_metering_info) to return metering information and allows FMOD profiling tools to visualize the levels.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  `FMOD_INIT.PROFILE_METER_ALL` with [fmod_system_init](system#fmod_system_init) will automatically enable metering for all DSP units inside the mixer graph.
 
@@ -931,9 +931,9 @@ Enabled metering allows [fmod_dsp_get_metering_info](DSP#fmod_dsp_get_metering_i
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|enabled_in|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the input signal.|
-|enabled_out|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the output signal.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|enabled_in|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the input signal.|
+|enabled_out|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The metering enabled state for the output signal.|
 
 <br>
 
@@ -967,7 +967,7 @@ This function retrieves the input and output signal metering enabled states.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -993,7 +993,7 @@ This function sets the processing active state.
 
 If `active` is false, processing of this unit and its inputs are stopped.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  When created, a DSP is inactive. If [fmod_channel_control_add_dsp](channel_control#fmod_channel_control_add_dsp) is used it will automatically be activated, otherwise it must be set to active manually.
 
@@ -1007,8 +1007,8 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|active|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state. Default is `false`.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|active|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state. Default is `false`.|
 
 <br>
 
@@ -1034,7 +1034,7 @@ This function retrieves the processing active state.
 
 If `active` is false, processing of this unit and its inputs are stopped.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  When created, a DSP is inactive. If [fmod_channel_control_add_dsp](channel_control#fmod_channel_control_add_dsp) is used it will automatically be activated, otherwise it must be set to active manually.
 
@@ -1048,13 +1048,13 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1084,8 +1084,8 @@ If `bypass` is `true`, processing of this unit is skipped but it continues to pr
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|bypass|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The bypass state. Default is `false`.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|bypass|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The bypass state. Default is `false`.|
 
 <br>
 
@@ -1121,13 +1121,13 @@ If the returned value is `true`, processing of this unit is skipped but it conti
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1155,10 +1155,10 @@ This function sets the scale of the wet and dry signal components.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|prewet|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is processed by the DSP. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
-|postwet|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Wet' (post-processed signal) mix that is output. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
-|dry|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is output. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. The default is 0.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|prewet|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is processed by the DSP. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|postwet|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Wet' (post-processed signal) mix that is output. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|dry|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is output. 0 = silent, 1 = full. Negative level inverts the signal. Values larger than 1 amplify the signal. The default is 0.|
 
 <br>
 
@@ -1192,7 +1192,7 @@ This function retrieves the scale of the wet and dry signal components.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1230,13 +1230,13 @@ Each DSP type has the potential to have differing idle behaviour based on the ty
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1266,7 +1266,7 @@ This will clear all internal state derived from input signal while retaining any
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1302,7 +1302,7 @@ If the DSP is not removed from the network with [fmod_channel_control_remove_dsp
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1338,7 +1338,7 @@ This is only valid for built-in FMOD effects. Any user plugins will simply retur
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1372,7 +1372,7 @@ This function retrieves information about this DSP unit.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1396,7 +1396,7 @@ This function retrieves information about this DSP unit.
 
 This function retrieves statistics on the mixer thread CPU usage for this unit.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  `FMOD_INIT.PROFILE_ENABLE` with [fmod_system_init](system#fmod_system_init) is required to call this function.
 
@@ -1410,7 +1410,7 @@ This function retrieves statistics on the mixer thread CPU usage for this unit.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1434,7 +1434,7 @@ This function retrieves statistics on the mixer thread CPU usage for this unit.
 
 This function sets a floating-point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
@@ -1448,8 +1448,8 @@ This function sets a floating-point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The floating point value stored on this object.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The floating point value stored on this object.|
 
 <br>
 
@@ -1473,7 +1473,7 @@ This function sets a floating-point user value associated with this object.
 
 This function retrieves a floating point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
@@ -1487,13 +1487,13 @@ This function retrieves a floating point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -1511,9 +1511,9 @@ This function retrieves a floating point user value associated with this object.
 
 This function enables DSP notifications for the given DSP.
 
-When enabled, callbacks for this DSP will be triggered as an [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+When enabled, callbacks for this DSP will be triggered as an [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -1525,7 +1525,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
@@ -1537,14 +1537,14 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_dsp_set_callback"`.|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"fmod_dsp_set_callback"`.|
 |kind|[FMOD_DSP_CALLBACK_TYPE](constants#fmod_dsp_callback_type)|The kind of DSP callback.|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP for which this callback is triggered.|
-|parameter_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The index of the DSP parameter that's released (only included when `kind` is `FMOD_DSP_CALLBACK_TYPE.DATAPARAMETERRELEASE`).|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP for which this callback is triggered.|
+|parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|OPTIONAL The index of the DSP parameter that's released (only included when `kind` is `FMOD_DSP_CALLBACK_TYPE.DATAPARAMETERRELEASE`).|
 
 <br>
 
@@ -1572,13 +1572,13 @@ This function retrieves the parent System object.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

@@ -56,8 +56,8 @@ An individual pause state is kept for each bus. Pausing a bus will override the 
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
-|pause|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|`true` to pause the bus, `false` to unpause.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|pause|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|`true` to pause the bus, `false` to unpause.|
 
 <br>
 
@@ -91,13 +91,13 @@ This function retrieves the pause state of the given bus, returning `true` if pa
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -125,7 +125,7 @@ This function stops all event instances that are routed into the bus. You pass i
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 |stop_mode|[FMOD_STUDIO_STOP_MODE](constants#fmod_studio_stop_mode)|The stop mode to use.|
 
 <br>
@@ -162,8 +162,8 @@ This volume is applied as a scaling factor to the volume level set in FMOD Studi
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Volume level. Negative level inverts the signal. Linear unit, range (-inf, inf), default: 1|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Volume level. Negative level inverts the signal. Linear unit, range (-inf, inf), default: 1|
 
 <br>
 
@@ -197,13 +197,13 @@ This function retrieves the volume level of the bus.
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -235,8 +235,8 @@ An individual mute state is kept for each bus. Muting a bus will override the mu
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
-|mute|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|`true` to mute, `false` to unmute.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|mute|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|`true` to mute, `false` to unmute.|
 
 <br>
 
@@ -270,13 +270,13 @@ This function retrieves the mute state. This will be `true` if muted and `false`
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -310,7 +310,7 @@ This function may be called at any time after a bank containing the bus has been
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 |port_index|[FMOD_PORT_INDEX](constants#fmod_port_index)|Port index to use when attaching to an output port.|
 
 <br>
@@ -345,7 +345,7 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
@@ -381,13 +381,13 @@ By default the ChannelGroup will only exist when it is needed; see [Signal Paths
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -421,7 +421,7 @@ You can call [fmod_studio_system_flush_commands](studio_system#fmod_studio_syste
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
@@ -457,7 +457,7 @@ This allows the system to destroy the ChannelGroup when it is not needed. See [S
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
@@ -493,7 +493,7 @@ This function retrieves the bus CPU usage data.
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
@@ -529,7 +529,7 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
@@ -563,13 +563,13 @@ This function retrieves the GUID of the given bus.
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -599,13 +599,13 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)
+> [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
 
 <br>
 
@@ -633,13 +633,13 @@ This function checks that the Bus reference is valid, returning `true` or `false
 
 |Argument|Type|Description|
 |----|----|----|
-|bus_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+|bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

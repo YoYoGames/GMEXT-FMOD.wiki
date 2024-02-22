@@ -18,7 +18,7 @@ sound_group = fmod_system_create_sound_group("SoundGroup");
 // Etc.
 ```
 
-> **:warning: WARNING**
+> [!WARNING]
 >
 >  While these handles are internally represented in the same way as GameMaker's built-in handles, they are *not* true handles from GameMaker's perspective.
 
@@ -34,7 +34,7 @@ result = fmod_last_result();
 show_debug_message("Result of fmod_system_create: {0}", result);
 ```
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  [fmod_last_result](misc#fmod_last_result) returns `FMOD_RESULT.OK` in case there were no errors.
 

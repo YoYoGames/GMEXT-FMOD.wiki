@@ -57,11 +57,11 @@ This function sets individual attributes for a polygon inside a geometry object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|polygon_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
-|direct_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the direct path where 0 represents no occlusion and 1 represents full occlusion.|
-|reverb_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the reverb path where 0 represents no occlusion and 1 represents full occlusion.|
-|double_sided|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|`true`: The polygon is double-sided. `false`: The polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+|direct_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the direct path where 0 represents no occlusion and 1 represents full occlusion.|
+|reverb_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the reverb path where 0 represents no occlusion and 1 represents full occlusion.|
+|double_sided|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|`true`: The polygon is double-sided. `false`: The polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
 
 <br>
 
@@ -95,8 +95,8 @@ This function retrieves the attributes for a polygon.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|polygon_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
 
 <br>
 
@@ -130,14 +130,14 @@ This function gets the number of vertices in a polygon.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|polygon_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -171,9 +171,9 @@ You may get better results if you want to modify your object by using [fmod_geom
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|polygon_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
-|vertex_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon vertex index. A value in the range [0, [fmod_geometry_get_polygon_num_vertices](geometry#fmod_geometry_get_polygon_num_vertices)].|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+|vertex_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon vertex index. A value in the range [0, [fmod_geometry_get_polygon_num_vertices](geometry#fmod_geometry_get_polygon_num_vertices)].|
 |position|[FmodVector](structs#fmodvector)||
 
 <br>
@@ -208,9 +208,9 @@ This function retrieves the position of a vertex.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|polygon_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
-|vertex_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon vertex index. A value in the range [0, [fmod_geometry_get_polygon_num_vertices](geometry#fmod_geometry_get_polygon_num_vertices)].|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+|vertex_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon vertex index. A value in the range [0, [fmod_geometry_get_polygon_num_vertices](geometry#fmod_geometry_get_polygon_num_vertices)].|
 
 <br>
 
@@ -234,7 +234,7 @@ This function retrieves the position of a vertex.
 
 This function sets the 3D position of the object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The position is in world space.
 
@@ -248,7 +248,7 @@ This function sets the 3D position of the object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |position|[FmodVector](structs#fmodvector)|The 3D position. Default is `{x: 0, y: 0, z: 0}`.|
 
 <br>
@@ -273,7 +273,7 @@ This function sets the 3D position of the object.
 
 This function retrieves the 3D position of the object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The position is in world space.
 
@@ -287,7 +287,7 @@ This function retrieves the 3D position of the object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
@@ -323,7 +323,7 @@ See remarks in [fmod_system_set_3d_listener_attributes](system#fmod_system_set_3
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |forward|[FmodVector](structs#fmodvector)|The forwards orientation. This vector must be of unit length and perpendicular to the up vector. Default is `{x: 0, y: 0, z: 1}`.|
 |up|[FmodVector](structs#fmodvector)|The upwards orientation. This vector must be of unit length and perpendicular to the forwards vector. Default is `{x: 0, y: 1, z: 0}`.|
 
@@ -359,7 +359,7 @@ This function retrieves the 3D orientation of the object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
@@ -393,7 +393,7 @@ This function sets the 3D scale of the object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |scale|[FmodVector](structs#fmodvector)|The scale value. Default is `{x: 1, y: 1, z: 1}`.|
 
 <br>
@@ -428,7 +428,7 @@ This function retrieves the 3D scale of the object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
@@ -454,15 +454,15 @@ This function adds a polygon.
 
 It returns the polygon index that you can use with other per polygon based functions as a handle.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  All vertices must lay in the same plane otherwise behavior may be unpredictable. The polygon is assumed to be convex. A non convex polygon will produce unpredictable behavior. Polygons with zero area will be ignored.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Polygons cannot be added if already at the maximum number of polygons or if the addition of their vertices would result in exceeding the maximum number of vertices.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Vertices of an object are in object space, not world space, and so are relative to the position, or center of the object. See [fmod_geometry_set_position](geometry#fmod_geometry_set_position).
 
@@ -476,17 +476,17 @@ It returns the polygon index that you can use with other per polygon based funct
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|direct_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
-|reverb_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
-|double_sided|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|`true`: The polygon is double-sided. `false`: The polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
-|vertices|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of vertices located in object space.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|direct_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|reverb_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor of the polygon for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|double_sided|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|`true`: The polygon is double-sided. `false`: The polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
+|vertices|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [FmodVector](structs#fmodvector)|An array of vertices located in object space.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -514,14 +514,14 @@ This function sets whether an object is processed by the geometry engine.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|active|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to allow this object to be processed by the geometry engine. Default is true.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|active|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to allow this object to be processed by the geometry engine. Default is true.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -549,13 +549,13 @@ This function retrieves whether an object is processed by the geometry engine.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
 **Returns:**
 
-> [Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -573,7 +573,7 @@ This function retrieves whether an object is processed by the geometry engine.
 
 This function retrieves the maximum number of polygons and vertices allocatable for this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The maximum number is set with [fmod_system_create_geometry](system#fmod_system_create_geometry).
 
@@ -587,13 +587,13 @@ This function retrieves the maximum number of polygons and vertices allocatable 
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -621,13 +621,13 @@ This function retrieves the number of polygons in this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -645,7 +645,7 @@ This function retrieves the number of polygons in this object.
 
 This function sets a floating-point user value associated with this object.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
@@ -659,8 +659,8 @@ This function sets a floating-point user value associated with this object.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be stored on this object.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value to be stored on this object.|
 
 <br>
 
@@ -684,7 +684,7 @@ This function sets a floating-point user value associated with this object.
 
 This function retrieves a user value associated with this object, as set with an earlier call to [fmod_geometry_set_user_data](geometry#fmod_geometry_set_user_data).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
@@ -698,13 +698,13 @@ This function retrieves a user value associated with this object, as set with an
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -732,7 +732,7 @@ This function frees a geometry object and releases its memory.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 
 <br>
 
@@ -754,11 +754,11 @@ This function frees a geometry object and releases its memory.
 
 <br />
 
-This function saves the geometry object as a serialized binary block to a [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm).
+This function saves the geometry object as a serialized binary block to a [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm).
 
 The function returns the size of the data written to the buffer, in bytes.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The data can be saved to a file if required and loaded later with [fmod_system_load_geometry](system#fmod_system_load_geometry).
 
@@ -772,14 +772,14 @@ The function returns the size of the data written to the buffer, in bytes.
 
 |Argument|Type|Description|
 |----|----|----|
-|geometry_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
-|buff|[Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The address of the [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) to write the data to.|
+|geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+|buff|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The address of the [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) to write the data to.|
 
 <br>
 
 **Returns:**
 
-> [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

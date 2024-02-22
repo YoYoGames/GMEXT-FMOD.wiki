@@ -4,17 +4,17 @@
 
 This module contains the structs used by the FMOD extension.
 
-When a function of the FMOD extension returns multiple values, it returns them as a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) or as an [Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of structs.
+When a function of the FMOD extension returns multiple values, it returns them as a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) or as an [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of structs.
 This happens in two situations:
 
-* The original FMOD function returns multiple values through [Out](https://www.fmod.com/docs/2.02/api/glossary.html#documentation-conventions) parameters. The extension groups these values into a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm) of which you can access variables by name. For example: [fmod_system_get_record_driver_info](system#fmod_system_get_record_driver_info) returns a [FmodSystemRecordDriverInfo](structs#fmodsystemrecorddriverinfo).
-* The original FMOD function returns multiple values in an FMOD "struct". The extension also groups these values into a [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm), which has the same variables as the corresponding FMOD "struct". For example: [fmod_studio_system_get_sound_info](studio_system#fmod_studio_system_get_sound_info) returns a [FmodStudioSoundInfo](structs#fmodstudiosoundinfo), which maps to FMOD's [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_sound_info) struct.
+* The original FMOD function returns multiple values through [Out](https://www.fmod.com/docs/2.02/api/glossary.html#documentation-conventions) parameters. The extension groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) of which you can access variables by name. For example: [fmod_system_get_record_driver_info](system#fmod_system_get_record_driver_info) returns a [FmodSystemRecordDriverInfo](structs#fmodsystemrecorddriverinfo).
+* The original FMOD function returns multiple values in an FMOD "struct". The extension also groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm), which has the same variables as the corresponding FMOD "struct". For example: [fmod_studio_system_get_sound_info](studio_system#fmod_studio_system_get_sound_info) returns a [FmodStudioSoundInfo](structs#fmodstudiosoundinfo), which maps to FMOD's [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_sound_info) struct.
 
-The returned [Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm)s are not actually created using the constructor function of their type. They do, however, have identical variable names.
+The returned [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)s are not actually created using the constructor function of their type. They do, however, have identical variable names.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
->  The FMOD extension is able to return these more complex data types (i.e. other than [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm) and [String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)) by packing the values received from FMOD into a [Buffer](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) and unpacking them on the other side.
+>  The FMOD extension is able to return these more complex data types (i.e. other than [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm) and [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)) by packing the values received from FMOD into a [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) and unpacking them on the other side.
 
 ## Structs
 
@@ -137,9 +137,9 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|x|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The x coordinate of the 3D vector.|
-|y|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The y coordinate of the 3D vector.|
-|z|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The z coordinate of the 3D vector.|
+|x|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The x coordinate of the 3D vector.|
+|y|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The y coordinate of the 3D vector.|
+|z|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The z coordinate of the 3D vector.|
 
 <br>
 
@@ -167,12 +167,12 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP mixing engine CPU usage. A percentage of `FMOD_THREAD_TYPE.MIXER`, or main thread if `FMOD_INIT.MIX_FROM_UPDATE` flag is used with [fmod_system_init](system#fmod_system_init).|
-|stream|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The streaming engine CPU usage. A percentage of `FMOD_THREAD_TYPE.STREAM`, or main thread if `FMOD_INIT.STREAM_FROM_UPDATE` flag is used with [fmod_system_init](system#fmod_system_init).|
-|geometry|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The geometry engine CPU usage. A percentage of `FMOD_THREAD_TYPE.GEOMETRY`.|
-|update|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The [fmod_system_update](system#fmod_system_update) CPU usage. A percentage of the main thread.|
-|convolution1|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The convolution reverb processing thread #1 CPU usage. A percentage of `FMOD_THREAD_TYPE.CONVOLUTION1`.|
-|convolution2|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The convolution reverb processing thread #2 CPU usage. A percentage of `FMOD_THREAD_TYPE.CONVOLUTION2`.|
+|dsp|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP mixing engine CPU usage. A percentage of `FMOD_THREAD_TYPE.MIXER`, or main thread if `FMOD_INIT.MIX_FROM_UPDATE` flag is used with [fmod_system_init](system#fmod_system_init).|
+|stream|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The streaming engine CPU usage. A percentage of `FMOD_THREAD_TYPE.STREAM`, or main thread if `FMOD_INIT.STREAM_FROM_UPDATE` flag is used with [fmod_system_init](system#fmod_system_init).|
+|geometry|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The geometry engine CPU usage. A percentage of `FMOD_THREAD_TYPE.GEOMETRY`.|
+|update|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [fmod_system_update](system#fmod_system_update) CPU usage. A percentage of the main thread.|
+|convolution1|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The convolution reverb processing thread #1 CPU usage. A percentage of `FMOD_THREAD_TYPE.CONVOLUTION1`.|
+|convolution2|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The convolution reverb processing thread #2 CPU usage. A percentage of `FMOD_THREAD_TYPE.CONVOLUTION2`.|
 
 <br>
 
@@ -192,8 +192,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|inclusive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The CPU time spent processing just this unit during the last mixer update. Expressed in microseconds.|
-|exclusive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The CPU time spent processing this unit and all of its input during the last mixer update. Expressed in microseconds.|
+|inclusive|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The CPU time spent processing just this unit during the last mixer update. Expressed in microseconds.|
+|exclusive|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The CPU time spent processing this unit and all of its input during the last mixer update. Expressed in microseconds.|
 
 <br>
 
@@ -214,8 +214,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|loop_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
-|loop_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
+|loop_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop start point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
+|loop_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The loop end point. A value in the range [0, [fmod_sound_get_length](sound#fmod_sound_get_length) - 1].|
 
 <br>
 
@@ -237,8 +237,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|min_distance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum volume distance for the sound.|
-|max_distance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum volume distance for the sound.|
+|min_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum volume distance for the sound.|
+|max_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum volume distance for the sound.|
 
 <br>
 
@@ -252,11 +252,11 @@ This struct is referenced by the following functions:
 
 This struct defines a reverb environment.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
->  Several presets for these properties are defined as [macros](manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#macros) in GameMaker, which you can find under [FMOD_REVERB_PRESETS](constants#fmod_reverb_presets).
+>  Several presets for these properties are defined as [macros](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#macros) in GameMaker, which you can find under [FMOD_REVERB_PRESETS](constants#fmod_reverb_presets).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  the default reverb properties are the same as the `FMOD_PRESET_GENERIC` preset.
 
@@ -270,18 +270,18 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|decay_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverberation decay time, in milliseconds. A value in the range [0, 20000].|
-|early_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial reflection delay time, in milliseconds. A value in the range [0, 300].|
-|late_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The late reverberation delay time relative to initial reflection, in milliseconds. A value in the range [0, 100].|
-|hf_reference|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference high frequency, in Hertz. A value in the range [20, 20000].|
-|hf_decay_ratio|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The high-frequency to mid-frequency decay time ratio, in percent. A value in the range [10, 100].Value that controls the modal density in the late reverberation decay.|
-|diffusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A (percent) value that controls the echo density in the late reverberation decay. A value in the range [10, 100].|
-|density|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A (percent) value that controls the modal density in the late reverberation decay. A value in the range [0, 100].|
-|low_shelf_frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference low frequency, in Hertz. A value in the range [20, 1000].|
-|low_shelf_gain|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at low frequencies, in decibels (dB). A value in the range [-36, 12].|
-|high_cut|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at high frequencies, in Hertz. A value in the range [0, 20000].|
-|early_late_mix|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The early reflections level relative to room effect, as a percentage. A value in the range [0, 100].|
-|wet_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The room effect level at mid frequencies, in decibels (dB). A value in the range [-80, 20].|
+|decay_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverberation decay time, in milliseconds. A value in the range [0, 20000].|
+|early_delay|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial reflection delay time, in milliseconds. A value in the range [0, 300].|
+|late_delay|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The late reverberation delay time relative to initial reflection, in milliseconds. A value in the range [0, 100].|
+|hf_reference|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference high frequency, in Hertz. A value in the range [20, 20000].|
+|hf_decay_ratio|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The high-frequency to mid-frequency decay time ratio, in percent. A value in the range [10, 100].Value that controls the modal density in the late reverberation decay.|
+|diffusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A (percent) value that controls the echo density in the late reverberation decay. A value in the range [10, 100].|
+|density|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A (percent) value that controls the modal density in the late reverberation decay. A value in the range [0, 100].|
+|low_shelf_frequency|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reference low frequency, in Hertz. A value in the range [20, 1000].|
+|low_shelf_gain|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at low frequencies, in decibels (dB). A value in the range [-36, 12].|
+|high_cut|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The relative room effect level at high frequencies, in Hertz. A value in the range [0, 20000].|
+|early_late_mix|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The early reflections level relative to room effect, as a percentage. A value in the range [0, 100].|
+|wet_level|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The room effect level at mid frequencies, in decibels (dB). A value in the range [-80, 20].|
 
 <br>
 
@@ -302,9 +302,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|inside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, in degrees. This is the angle spread within which the sound is unattenuated. Default is 360.|
-|outside_cone_angle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, in degrees. This is the angle spread outside of which the sound is attenuated to its `outsidevolume`. Default is 360.|
-|outside_volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A value in the range [0, 1]. Default is 1.|
+|inside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The inside cone angle, in degrees. This is the angle spread within which the sound is unattenuated. Default is 360.|
+|outside_cone_angle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The outside cone angle, in degrees. This is the angle spread outside of which the sound is attenuated to its `outsidevolume`. Default is 360.|
+|outside_volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The cone outside volume. A value in the range [0, 1]. Default is 1.|
 
 <br>
 
@@ -360,8 +360,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|current_alloced|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The currently allocated memory at the time of the call.|
-|max_alloced|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum allocated memory since [fmod_system_init](system#fmod_system_init).|
+|current_alloced|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The currently allocated memory at the time of the call.|
+|max_alloced|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum allocated memory since [fmod_system_init](system#fmod_system_init).|
 
 <br>
 
@@ -388,27 +388,27 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read starting at `file_offset`, or the length of the Sound to create for `FMOD_MODE.OPENUSER`, or the length of `name_or_buff` for `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT`.|
-|file_offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The file offset (in bytes) to start reading from.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
-|default_frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default frequency (in Hertz) of sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`.|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bytes to read starting at `file_offset`, or the length of the Sound to create for `FMOD_MODE.OPENUSER`, or the length of `name_or_buff` for `FMOD_MODE.OPENMEMORY` / `FMOD_MODE.OPENMEMORY_POINT`.|
+|file_offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The file offset (in bytes) to start reading from.|
+|num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
+|default_frequency|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default frequency (in Hertz) of sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`.|
 |format|[FMOD_SOUND_FORMAT](constants#fmod_sound_format)|The format of sound data for `FMOD_MODE.OPENUSER` / `FMOD_MODE.OPENRAW`.|
-|decode_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size (in samples) of the decoded buffer for `FMOD_MODE.CREATESTREAM`, or the block size used for `FMOD_MODE.OPENUSER`.|
-|initial_subsound|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial subsound to seek to for `FMOD_MODE.CREATESTREAM`.|
-|num_subsounds|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of subsounds available for `FMOD_MODE.OPENUSER`, or the maximum subsounds to load from file.|
-|inclusion_list_num|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The list of subsound indices to load from file.|
-|dls_name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The file path to a `FMOD_SOUND_TYPE.DLS` sample set to use when loading a `FMOD_SOUND_TYPE.MIDI` file, see the description for defaults.|
-|encryption_key|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Key for encrypted `FMOD_SOUND_TYPE.FSB` file, cannot be used in conjunction with `FMOD_MODE.OPENMEMORY_POINT`.|
-|max_polyphony|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum voice count for `FMOD_SOUND_TYPE.MIDI` / `FMOD_SOUND_TYPE.IT`. Default is 64.|
+|decode_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size (in samples) of the decoded buffer for `FMOD_MODE.CREATESTREAM`, or the block size used for `FMOD_MODE.OPENUSER`.|
+|initial_subsound|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial subsound to seek to for `FMOD_MODE.CREATESTREAM`.|
+|num_subsounds|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of subsounds available for `FMOD_MODE.OPENUSER`, or the maximum subsounds to load from file.|
+|inclusion_list_num|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The list of subsound indices to load from file.|
+|dls_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The file path to a `FMOD_SOUND_TYPE.DLS` sample set to use when loading a `FMOD_SOUND_TYPE.MIDI` file, see the description for defaults.|
+|encryption_key|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Key for encrypted `FMOD_SOUND_TYPE.FSB` file, cannot be used in conjunction with `FMOD_MODE.OPENMEMORY_POINT`.|
+|max_polyphony|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum voice count for `FMOD_SOUND_TYPE.MIDI` / `FMOD_SOUND_TYPE.IT`. Default is 64.|
 |suggested_sound_type|[FMOD_SOUND_TYPE](constants#fmod_sound_type)|Attempt to load using the specified type first instead of loading in codec priority order.|
-|file_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer size for reading the file, use -1 to disable buffering.|
+|file_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer size for reading the file, use -1 to disable buffering.|
 |channel_order|[FMOD_CHANNELORDER](constants#fmod_channelorder)|Custom ordering of speakers for this sound data.|
-|initial_seek_position|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial position to seek to for `FMOD_MODE.CREATESTREAM`.|
+|initial_seek_position|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial position to seek to for `FMOD_MODE.CREATESTREAM`.|
 |initial_seek_pos_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time units for `initial_seek_position`.|
-|ignore_set_filesystem|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore [System::setFileSystem](https://www.fmod.com/docs/2.02/api/core-api-system.html#system_setfilesystem) and `FMOD_CREATESOUNDEXINFO` file callbacks. Not implemented.|
-|audio_queue_policy|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The hardware / software decoding policy for `FMOD_SOUND_TYPE.AUDIOQUEUE`, see `FMOD_AUDIOQUEUE_CODECPOLICY`.|
-|min_midi_granularity|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer granularity for `FMOD_SOUND_TYPE.MIDI` sounds, smaller numbers give a more accurate reproduction at the cost of higher CPU usage.|
-|non_block_thread_id|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The thread index to execute `FMOD_MODE.NONBLOCKING` loads on for parallel Sound loading.|
+|ignore_set_filesystem|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore [System::setFileSystem](https://www.fmod.com/docs/2.02/api/core-api-system.html#system_setfilesystem) and `FMOD_CREATESOUNDEXINFO` file callbacks. Not implemented.|
+|audio_queue_policy|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The hardware / software decoding policy for `FMOD_SOUND_TYPE.AUDIOQUEUE`, see `FMOD_AUDIOQUEUE_CODECPOLICY`.|
+|min_midi_granularity|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer granularity for `FMOD_SOUND_TYPE.MIDI` sounds, smaller numbers give a more accurate reproduction at the cost of higher CPU usage.|
+|non_block_thread_id|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The thread index to execute `FMOD_MODE.NONBLOCKING` loads on for parallel Sound loading.|
 
 <br>
 
@@ -437,25 +437,25 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|max_mpeg_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of MPEG Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_adpcm_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of IMA-ADPCM Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_xma_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of XMA Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_vorbis_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of Vorbis Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_at9_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of AT9 Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_fadpcm_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of FADPCM Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
-|max_pcm_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Deprecated.|
-|asio_num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of elements in the `ASIOSpeakerList` on input, the number of elements in `ASIOChannelList` on output. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
-|vol0_virtual_vol|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.VOL0_BECOMES_VIRTUAL`, Channels with audibility below this will become virtual. See the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.|
-|default_decode_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with Streams, the default size of the double buffer. A value in the range [0, 30000].|
-|profile_port|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.PROFILE_ENABLE`, specify the port to listen on for connections by FMOD Studio or FMOD Profiler.|
-|geometry_max_fade_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Geometry](https://www.fmod.com/docs/2.02/api/core-api-geometry.html), the maximum time it takes for a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) to fade to the new volume level when its occlusion changes.|
-|distance_filter_center_freq|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.CHANNEL_DISTANCEFILTER`, the default center frequency for the distance filtering effect. A value in the range [10, 22050].|
-|reverb_3d_instance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Reverb3D](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html), selects which global reverb instance to use. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
-|dsp_buffer_pool_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `buffer_length` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_speakermode)). i.e. 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32kB.|
+|max_mpeg_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of MPEG Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_adpcm_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of IMA-ADPCM Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_xma_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of XMA Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_vorbis_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of Vorbis Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_at9_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of AT9 Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_fadpcm_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of FADPCM Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|max_pcm_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Deprecated.|
+|asio_num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of elements in the `ASIOSpeakerList` on input, the number of elements in `ASIOChannelList` on output. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
+|vol0_virtual_vol|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.VOL0_BECOMES_VIRTUAL`, Channels with audibility below this will become virtual. See the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.|
+|default_decode_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with Streams, the default size of the double buffer. A value in the range [0, 30000].|
+|profile_port|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.PROFILE_ENABLE`, specify the port to listen on for connections by FMOD Studio or FMOD Profiler.|
+|geometry_max_fade_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Geometry](https://www.fmod.com/docs/2.02/api/core-api-geometry.html), the maximum time it takes for a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) to fade to the new volume level when its occlusion changes.|
+|distance_filter_center_freq|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.CHANNEL_DISTANCEFILTER`, the default center frequency for the distance filtering effect. A value in the range [10, 22050].|
+|reverb_3d_instance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Reverb3D](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html), selects which global reverb instance to use. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
+|dsp_buffer_pool_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `buffer_length` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_speakermode)). i.e. 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32kB.|
 |resampler_method|[FMOD_DSP_RESAMPLER](constants#fmod_dsp_resampler)|The resampling method used by [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html).|
-|random_seed|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The seed value to initialize the internal random number generator.|
-|max_convolution_threads|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of CPU threads to use for `FMOD_DSP_TYPE.CONVOLUTIONREVERB` effect. 1 = effect is entirely processed inside the `FMOD_THREAD_TYPE.MIXER` thread. 2 and 3 offloads different parts of the convolution processing into different threads (`FMOD_THREAD_TYPE.CONVOLUTION1` and `FMOD_THREAD_TYPE.CONVOLUTION2` to increase throughput. A value in the range [0, 3].|
-|max_opus_codecs|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of Opus Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
+|random_seed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The seed value to initialize the internal random number generator.|
+|max_convolution_threads|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of CPU threads to use for `FMOD_DSP_TYPE.CONVOLUTIONREVERB` effect. 1 = effect is entirely processed inside the `FMOD_THREAD_TYPE.MIXER` thread. 2 and 3 offloads different parts of the convolution processing into different threads (`FMOD_THREAD_TYPE.CONVOLUTION1` and `FMOD_THREAD_TYPE.CONVOLUTION2` to increase throughput. A value in the range [0, 3].|
+|max_opus_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of Opus Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
 
 <br>
 
@@ -475,12 +475,12 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound driver device. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the device.|
-|guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The GUID that uniquely identifies the device.|
-|system_rate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate this device operates at.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound driver device. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the device.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The GUID that uniquely identifies the device.|
+|system_rate|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate this device operates at.|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker setup this device is currently using.|
-|speaker_mode_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in the current speaker setup.|
+|speaker_mode_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in the current speaker setup.|
 
 <br>
 
@@ -500,9 +500,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|sample_rate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate of the mixer.|
+|sample_rate|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate of the mixer.|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker setup of the mixer.|
-|num_raw_speakers|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of speakers for `FMOD_SPEAKERMODE.RAW` mode.|
+|num_raw_speakers|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of speakers for `FMOD_SPEAKERMODE.RAW` mode.|
 
 <br>
 
@@ -522,8 +522,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|buff_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine block size, in samples. The default value is 1024.|
-|num_buffers|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of buffers used by the mixer engine. The default value is 4.|
+|buff_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer engine block size, in samples. The default value is 1024.|
+|num_buffers|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of buffers used by the mixer engine. The default value is 4.|
 
 <br>
 
@@ -543,7 +543,7 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|file_buffer_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer size.|
+|file_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer size.|
 |file_buffer_size_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The type of units for `file_buffer_size`. The default is `FMOD_TIMEUNIT.RAWBYTES`.|
 
 <br>
@@ -564,9 +564,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|x|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D X position relative to the listener. -1 = left, 0 = middle, +1 = right.|
-|y|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D Y position relative to the listener. -1 = back, 0 = middle, +1 = front.|
-|active|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of the speaker. `true` = included in 3D calculations, `false` = ignored.|
+|x|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D X position relative to the listener. -1 = left, 0 = middle, +1 = right.|
+|y|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The speaker's 2D Y position relative to the listener. -1 = back, 0 = middle, +1 = front.|
+|active|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The active state of the speaker. `true` = included in 3D calculations, `false` = ignored.|
 
 <br>
 
@@ -586,9 +586,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|doppler_scale|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a scaling factor for doppler shift.|
-|distance_factor|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a factor for converting game distance units to FMOD distance units.|
-|rolloff_scale|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a scaling factor for distance attenuation. When a sound uses a roll-off mode other than `FMOD_MODE.AS_3D_CUSTOMROLLOFF` and the distance is greater than the sound's minimum distance, the distance is scaled by the roll-off scale.|
+|doppler_scale|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a scaling factor for doppler shift.|
+|distance_factor|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a factor for converting game distance units to FMOD distance units.|
+|rolloff_scale|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a scaling factor for distance attenuation. When a sound uses a roll-off mode other than `FMOD_MODE.AS_3D_CUSTOMROLLOFF` and the distance is greater than the sound's minimum distance, the distance is scaled by the roll-off scale.|
 
 <br>
 
@@ -610,8 +610,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of playing Channels (both real and virtual).|
-|real_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of playing real (non-virtual) Channels.|
+|channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of playing Channels (both real and virtual).|
+|real_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of playing real (non-virtual) Channels.|
 
 <br>
 
@@ -631,9 +631,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|sample_bytes_read|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read from file for loading sample data.|
-|stream_bytes_read|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read from file for streaming sounds.|
-|other_bytes_read|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read for non-audio data such as FMOD Studio banks.|
+|sample_bytes_read|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read from file for loading sample data.|
+|stream_bytes_read|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read from file for streaming sounds.|
+|other_bytes_read|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Total bytes read for non-audio data such as FMOD Studio banks.|
 
 <br>
 
@@ -653,8 +653,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|num_drivers|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of recording drivers available for this output mode.|
-|num_connected|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of recording drivers currently plugged in.|
+|num_drivers|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of recording drivers available for this output mode.|
+|num_connected|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of recording drivers currently plugged in.|
 
 <br>
 
@@ -674,11 +674,11 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the device.|
-|guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A GUID that uniquely identifies the device.|
-|system_rate|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate the device operates at.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the device.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A GUID that uniquely identifies the device.|
+|system_rate|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The sample rate the device operates at.|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker configuration the device is currently using.|
-|speaker_mode_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in the current speaker setup.|
+|speaker_mode_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels in the current speaker setup.|
 |state|[FMOD_DRIVER_STATE](constants#fmod_driver_state)|Flags that provide additional information about the driver.|
 
 <br>
@@ -699,8 +699,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|direct|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The direct occlusion value. 0 = not occluded at all / full volume, 1 = fully occluded / silent.|
-|reverb|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverb occlusion value. 0 = not occluded at all / wet, 1 = fully occluded / dry.|
+|direct|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The direct occlusion value. 0 = not occluded at all / full volume, 1 = fully occluded / silent.|
+|reverb|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The reverb occlusion value. 0 = not occluded at all / wet, 1 = fully occluded / dry.|
 |listener|[FmodVector](structs#fmodvector)|The listener position.|
 |source|[FmodVector](structs#fmodvector)|The source position.|
 
@@ -743,9 +743,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|custom|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `custom_level` instead.|
-|custom_level|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The attenuation factor where 1 represents no attenuation and 0 represents complete attenuation.|
-|center_freq|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The center frequency of the band-pass filter used to simulate distance attenuation. A value in the range [10, 22050]. 0 for default of `FmodSystemAdvancedSettings.distance_filter_center_freq`.|
+|custom|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to override automatic distance filtering and use `custom_level` instead.|
+|custom_level|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The attenuation factor where 1 represents no attenuation and 0 represents complete attenuation.|
+|center_freq|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The center frequency of the band-pass filter used to simulate distance attenuation. A value in the range [10, 22050]. 0 for default of `FmodSystemAdvancedSettings.distance_filter_center_freq`.|
 
 <br>
 
@@ -765,8 +765,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|min_dist|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [0, `infinity`]. Default is 1.|
-|max_dist|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [`min_dist`, `infinity`]. Default is 1.|
+|min_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [0, `infinity`]. Default is 1.|
+|max_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [`min_dist`, `infinity`]. Default is 1.|
 
 <br>
 
@@ -786,8 +786,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|direct|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
-|reverb|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|direct|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
+|reverb|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion. Default is 0.|
 
 <br>
 
@@ -799,7 +799,7 @@ This struct is referenced by the following functions:
 
 This struct stores a 2 dimensional pan matrix that maps the signal from input channels (columns) to output speakers (rows).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Matrix element values can be below 0 to invert a signal and above 1 to amplify the signal. Note that increasing the signal level too far may cause audible distortion.
 
@@ -811,9 +811,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|matrix|[Any](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm#variable)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
-|out_channels|[Any](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm#variable)|The number of valid output channels (rows) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
-|in_channels|[Any](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm#variable)|Number of valid input channels (columns) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
+|matrix|[Any](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
+|out_channels|[Any](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of valid output channels (rows) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
+|in_channels|[Any](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Number of valid input channels (columns) in `matrix`. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
 
 <br>
 
@@ -833,8 +833,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node. Expressed in samples.|
-|parent_clock|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node of the parent ChannelGroup. Expressed in samples.|
+|dsp_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node. Expressed in samples.|
+|parent_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock value for the tail DSP (`FMOD_CHANNELCONTROL_DSP_INDEX.TAIL`) node of the parent ChannelGroup. Expressed in samples.|
 
 <br>
 
@@ -854,9 +854,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp_clock_start|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|[DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) to audibly start playing sound at, expressed in samples.|
-|dsp_clock_end|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock of the parent ChannelGroup to audibly stop playing sound at, expressed in samples.|
-|stop_channels|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|True: When `dspclock_end` is reached, behaves like [fmod_channel_control_stop](channel_control#fmod_channel_control_stop) has been called.<br>False: When `dspclock_end` is reached, behaves like [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) has been called, a subsequent `dspclock_start` allows it to resume.|
+|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|[DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) to audibly start playing sound at, expressed in samples.|
+|dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock of the parent ChannelGroup to audibly stop playing sound at, expressed in samples.|
+|stop_channels|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|True: When `dspclock_end` is reached, behaves like [fmod_channel_control_stop](channel_control#fmod_channel_control_stop) has been called.<br>False: When `dspclock_end` is reached, behaves like [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) has been called, a subsequent `dspclock_start` allows it to resume.|
 
 <br>
 
@@ -876,9 +876,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|num_points|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of fade points.|
-|point_dsp_clock|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm)|An array of [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock values that represent the fade point times. Expressed in samples.|
-|point_volume|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm)|An array of volume levels that represent the fade point values.|
+|num_points|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of fade points.|
+|point_dsp_clock|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|An array of [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock values that represent the fade point times. Expressed in samples.|
+|point_volume|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|An array of volume levels that represent the fade point values.|
 
 <br>
 
@@ -899,8 +899,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit at a specific index in a DSP's input list.|
-|dsp_connection_ref|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSPConnection](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html) through which the two are connected.|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit at a specific index in a DSP's input list.|
+|dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSPConnection](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html) through which the two are connected.|
 
 <br>
 
@@ -922,7 +922,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |channel_mask|[FMOD_CHANNELMASK](constants#fmod_channelmask)|Deprecated.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed.|
+|num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels to be processed.|
 |speaker_mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode to describe the channel mapping.|
 
 <br>
@@ -945,10 +945,10 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|num_samples|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of samples considered for this metering info.|
-|peak_level|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm)|The peak level per channel.|
-|rms_level|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm)|The RMS level per channel.|
-|num_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels.|
+|num_samples|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of samples considered for this metering info.|
+|peak_level|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|The peak level per channel.|
+|rms_level|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|The RMS level per channel.|
+|num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels.|
 
 <br>
 
@@ -989,8 +989,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|enabled_in|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether metering is enabled for the input signal.|
-|enabled_out|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether metering is enabled for the output signal.|
+|enabled_in|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether metering is enabled for the input signal.|
+|enabled_out|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether metering is enabled for the output signal.|
 
 <br>
 
@@ -1010,9 +1010,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|pre_wet|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is processed by the DSP. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
-|post_wet|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Wet' (post-processed signal) mix that is output. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
-|dry|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is output. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|pre_wet|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is processed by the DSP. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|post_wet|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Wet' (post-processed signal) mix that is output. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
+|dry|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The level of the 'Dry' (pre-processed signal) mix that is output. 0 = silent, 1 = full. A negative level inverts the signal. Values larger than 1 amplify the signal. Default is 1.|
 
 <br>
 
@@ -1032,11 +1032,11 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of this unit will be written (null-terminated) to the provided 32 byte buffer.|
-|version|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The version number of this unit, usually formated as hex AAAABBBB where the AAAA is the major version number and the BBBB is the minor version number.|
-|channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels this unit processes where 0 represents "any".|
-|config_width|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The configuration dialog box width where 0 represents "no dialog box".|
-|config_height|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The configuration dialog box height where 0 represents "no dialog box".|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of this unit will be written (null-terminated) to the provided 32 byte buffer.|
+|version|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The version number of this unit, usually formated as hex AAAABBBB where the AAAA is the major version number and the BBBB is the minor version number.|
+|channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels this unit processes where 0 represents "any".|
+|config_width|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The configuration dialog box width where 0 represents "no dialog box".|
+|config_height|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The configuration dialog box height where 0 represents "no dialog box".|
 
 <br>
 
@@ -1058,9 +1058,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|matrix|[Array](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
-|out_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of valid output channels (rows) in `matrix`.|
-|in_channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of valid input channels (columns) in `matrix`|
+|matrix|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A two-dimensional array of volume levels in row-major order. Each row represents an output speaker, each column represents an input channel.|
+|out_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of valid output channels (rows) in `matrix`.|
+|in_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of valid input channels (columns) in `matrix`|
 
 <br>
 
@@ -1082,10 +1082,10 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|type|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter type ([FMOD_DSP_PARAMETER_TYPE](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_type)).|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
-|label|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unit type label.|
-|description|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the parameter.|
+|type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter type ([FMOD_DSP_PARAMETER_TYPE](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_type)).|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
+|label|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unit type label.|
+|description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the parameter.|
 |int_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The integer value in case of an integer.|
 |float_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The floating-point value in case of a float.|
 |bool_value|[FmodDspParameterDescValue](structs#fmoddspparameterdescvalue)|The boolean value in case of a boolean.|
@@ -1110,9 +1110,9 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|default_val|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default value.|
-|minimum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum value.|
-|maximum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum value.|
+|default_val|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default value.|
+|minimum|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum value.|
+|maximum|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum value.|
 
 <br>
 
@@ -1132,9 +1132,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|direct_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion.|
-|reverb_occlusion|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion.|
-|double_sided|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the polygon is double-sided. True: Polygon is double-sided.<br>False: Polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
+|direct_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the direct path where 0 represents no occlusion and 1 represents full occlusion.|
+|reverb_occlusion|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The occlusion factor for the reverb path where 0 represents no occlusion and 1 represents full occlusion.|
+|double_sided|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the polygon is double-sided. True: Polygon is double-sided.<br>False: Polygon is single-sided, and the winding of the polygon (which determines the polygon's normal) determines which side of the polygon will cause occlusion.|
 
 <br>
 
@@ -1178,8 +1178,8 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |position|[FmodVector](structs#fmodvector)|The position in 3D space representing the center of the reverb.|
-|min_distance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint within which the reverb will have full effect.|
-|max_distance|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint beyond which the reverb will have no effect.|
+|min_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint within which the reverb will have full effect.|
+|max_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint beyond which the reverb will have no effect.|
 
 <br>
 
@@ -1201,8 +1201,8 @@ This struct is referenced by the following functions:
 |----|----|----|
 |type|[FMOD_SOUND_TYPE](constants#fmod_sound_type)|The type of sound.|
 |format|[FMOD_SOUND_FORMAT](constants#fmod_sound_format)|The format of the sound.|
-|channels|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels.|
-|bits|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bits per sample, corresponding to `format`.|
+|channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels.|
+|bits|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of bits per sample, corresponding to `format`.|
 
 <br>
 
@@ -1214,7 +1214,7 @@ This struct is referenced by the following functions:
 
 This struct stores the number of metadata tags of a particular [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html).
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  'Tags' are metadata stored within a sound file. These can be things like a song's name, composer, etc.
 
@@ -1226,8 +1226,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|num_tags|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of tags.|
-|num_tags_updated|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of tags updated since this function was last called.|
+|num_tags|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of tags.|
+|num_tags_updated|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of tags updated since this function was last called.|
 
 <br>
 
@@ -1249,10 +1249,10 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The tag name.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The tag name.|
 |type|[FMOD_TAGTYPE](constants#fmod_tagtype)|The tag type.|
-|update|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|True if this tag has been updated since last being accessed with [fmod_sound_get_tag](sound#fmod_sound_get_tag).|
-|data_len|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the binary tag data, in bytes. For example, an [ID3v1](https://en.wikipedia.org/wiki/ID3) tag always consists of 128 bytes. Other tag types store more data and can have a variable size.|
+|update|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|True if this tag has been updated since last being accessed with [fmod_sound_get_tag](sound#fmod_sound_get_tag).|
+|data_len|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of the binary tag data, in bytes. For example, an [ID3v1](https://en.wikipedia.org/wiki/ID3) tag always consists of 128 bytes. Other tag types store more data and can have a variable size.|
 |data_type|[FMOD_TAGDATATYPE](constants#fmod_tagdatatype)|Tge tag data type.|
 
 <br>
@@ -1273,8 +1273,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|frequency|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default playback frequency, in Hertz. Default is 48000.|
-|priority|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default priority where 0 is the highest priority. A value in the range [0, 256]. Default is 128.|
+|frequency|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default playback frequency, in Hertz. Default is 48000.|
+|priority|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default priority where 0 is the highest priority. A value in the range [0, 256]. Default is 128.|
 
 <br>
 
@@ -1295,9 +1295,9 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |open_state|[FMOD_OPENSTATE](constants#fmod_openstate)|The open state of a sound.|
-|percent_buffered|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The filled percentage of a stream's file buffer.|
-|starving|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The starving state. `true` if a stream has decoded more than the stream file buffer has ready.|
-|disk_busy|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the disk is currently being accessed for this sound.|
+|percent_buffered|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The filled percentage of a stream's file buffer.|
+|starving|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The starving state. `true` if a stream has decoded more than the stream file buffer has ready.|
+|disk_busy|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether the disk is currently being accessed for this sound.|
 
 <br>
 
@@ -1317,8 +1317,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|length|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data chunk, in bytes.|
-|patch_address|[Pointer](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The address of the data chunk in FMOD's memory (required in the later call to [fmod_sound_unlock](sound#fmod_sound_unlock)).|
+|length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data chunk, in bytes.|
+|patch_address|[Pointer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The address of the data chunk in FMOD's memory (required in the later call to [fmod_sound_unlock](sound#fmod_sound_unlock)).|
 
 <br>
 
@@ -1362,8 +1362,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the sync point.|
-|offset|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset of the sync point (expressed in the units as passed to [fmod_sound_get_sync_point](sound#fmod_sound_get_sync_point))|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the sync point.|
+|offset|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset of the sync point (expressed in the units as passed to [fmod_sound_get_sync_point](sound#fmod_sound_get_sync_point))|
 
 <br>
 
@@ -1377,7 +1377,7 @@ This struct is referenced by the following functions:
 
 This struct stores FMOD Studio memory usage statistics.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  Memory usage `exclusive` and `inclusive` values do not include sample data loaded in memory because sample data is a shared resource. Streaming sample data is not a shared resource and is included in the `exclusive` and `inclusive` values.
 
@@ -1391,9 +1391,9 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|inclusive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of memory belonging exclusively to the bus or event plus the inclusive memory sizes of all buses and event instances which route into it.|
-|exclusive|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of memory belonging to the bus or event instance.|
-|sample_data|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of shared sample memory referenced by the bus or event instance, inclusive of all sample memory referenced by all buses and event instances which route into it.|
+|inclusive|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of memory belonging exclusively to the bus or event plus the inclusive memory sizes of all buses and event instances which route into it.|
+|exclusive|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of memory belonging to the bus or event instance.|
+|sample_data|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The size of shared sample memory referenced by the bus or event instance, inclusive of all sample memory referenced by all buses and event instances which route into it.|
 
 <br>
 
@@ -1405,11 +1405,11 @@ This struct is referenced by the following functions:
 
 This struct stores an FMOD Studio parameter value.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  [Automatic parameters](https://www.fmod.com/docs/2.02/api/glossary.html#automatic-parameter) always return value as 0 since they can never have their value set from the public API.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  `final_value` is the final value of the parameter after applying adjustments due to automation, modulation, seek speed, and parameter velocity to `value`. This is calculated asynchronously when the Studio system updates.
 
@@ -1424,8 +1424,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter value as set from the public API.|
-|final_value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The final combined parameter value.|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter value as set from the public API.|
+|final_value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The final combined parameter value.|
 
 <br>
 
@@ -1460,8 +1460,8 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|data1|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The first half of the ID.|
-|data2|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The second half of the ID.|
+|data1|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The first half of the ID.|
+|data2|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The second half of the ID.|
 
 <br>
 
@@ -1481,8 +1481,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|command_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The current command index.|
-|command_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The current playback time.|
+|command_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The current command index.|
+|command_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The current playback time.|
 
 <br>
 
@@ -1496,7 +1496,7 @@ This struct is referenced by the following functions:
 
 This struct describes a command replay command.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The handle values in the `instance_handle` and `output_handle` are from the recorded session and are not valid handles during playback.
 
@@ -1508,13 +1508,13 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|command_name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully qualified C++ name of the API function for this command.|
-|parent_command_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the command that created the instance this command operates on, or -1 if the command does not operate on any instance.|
-|frame_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The playback time at which this command will be executed.|
+|command_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The fully qualified C++ name of the API function for this command.|
+|parent_command_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the command that created the instance this command operates on, or -1 if the command does not operate on any instance.|
+|frame_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The playback time at which this command will be executed.|
 |instance_type|[FMOD_STUDIO_INSTANCETYPE](constants#fmod_studio_instancetype)|The type of object that this command uses as an instance.|
 |output_type|[FMOD_STUDIO_INSTANCETYPE](constants#fmod_studio_instancetype)|The type of object that this command outputs.|
-|instance_handle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The original handle value of the instance.|
-|output_handle|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The original handle value of the command output.|
+|instance_handle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The original handle value of the instance.|
+|output_handle|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The original handle value of the command output.|
 
 <br>
 
@@ -1526,7 +1526,7 @@ This struct is referenced by the following functions:
 
 This struct stores a volume level.
 
-> **:information_source: NOTE**
+> [!NOTE]
 >
 >  The final combined value returned in `final_volume` combines the volume set using the public API with the result of any automation or modulation. The final combined volume is calculated asynchronously when the Studio system updates.
 
@@ -1538,8 +1538,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume as set from the public API.|
-|final_volume|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The final combined volume.|
+|volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume as set from the public API.|
+|final_volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The final combined volume.|
 
 <br>
 
@@ -1582,11 +1582,11 @@ This struct is referenced by the following structs:
 
 |Member|Type|Description|
 |----|----|----|
-|current_usage|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The current buffer usage in bytes.|
-|peak_usage|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The peak buffer usage in bytes.|
-|capacity|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer capacity in bytes.|
-|stall_count|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cumulative number of stalls due to buffer overflow.|
-|stall_time|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The cumulative amount of time stalled due to buffer overflow, in seconds.|
+|current_usage|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The current buffer usage in bytes.|
+|peak_usage|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The peak buffer usage in bytes.|
+|capacity|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The buffer capacity in bytes.|
+|stall_count|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The cumulative number of stalls due to buffer overflow.|
+|stall_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The cumulative amount of time stalled due to buffer overflow, in seconds.|
 
 <br>
 
@@ -1632,7 +1632,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |core|[FmodCPUUsage](structs#fmodcpuusage)|The CPU usage of FMOD Core.|
-|studio|[Struct](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Structs.htm)|The CPU usage of FMOD Studio. A struct that contains a single variable `update`. This is the [fmod_studio_system_update](studio_system#fmod_studio_system_update) CPU usage. Percentage of main thread, or main thread if `FMOD_STUDIO_INIT.SYNCHRONOUS_UPDATE` flag is used with [fmod_studio_system_init](studio_system#fmod_studio_system_init).|
+|studio|[Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The CPU usage of FMOD Studio. A struct that contains a single variable `update`. This is the [fmod_studio_system_update](studio_system#fmod_studio_system_update) CPU usage. Percentage of main thread, or main thread if `FMOD_STUDIO_INIT.SYNCHRONOUS_UPDATE` flag is used with [fmod_studio_system_init](studio_system#fmod_studio_system_init).|
 
 <br>
 
@@ -1655,9 +1655,9 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |ext_info|[FmodSystemCreateSoundExInfo](structs#fmodsystemcreatesoundexinfo)|Extra information required for loading the sound.|
-|name_or_data|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename or memory buffer that contains the sound.|
+|name_or_data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename or memory buffer that contains the sound.|
 |mode|[FMOD_MODE](constants#fmod_mode)|The mode flags required for loading the sound. Default is `FMOD_MODE.DEFAULT`.|
-|sub_sound_index|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The subsound index for loading the sound.|
+|sub_sound_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The subsound index for loading the sound.|
 
 <br>
 
@@ -1677,8 +1677,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|path|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [Path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) to an object.|
-|guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) of an object.|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [Path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) to an object.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) of an object.|
 
 <br>
 
@@ -1705,14 +1705,14 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter ID.|
-|minimum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum parameter value.|
-|maximum|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum parameter value.|
-|default_value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The default parameter value.|
+|minimum|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The minimum parameter value.|
+|maximum|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum parameter value.|
+|default_value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The default parameter value.|
 |type|[FMOD_STUDIO_PARAMETER_TYPE](constants#fmod_studio_parameter_type)|The parameter type.|
 |flags|[FMOD_STUDIO_PARAMETER_FLAGS](constants#fmod_studio_parameter_flags)|The parameter behavior flags.|
-|guid|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter GUID.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter GUID.|
 
 <br>
 
@@ -1735,12 +1735,12 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|name|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
 |type|[FMOD_STUDIO_USER_PROPERTY_TYPE](constants#fmod_studio_user_property_type)|The user property type.|
-|string_value|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|String value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.STRING`.|
-|int_value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Integer (real) value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.INTEGER`.|
-|bool_value|[Boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Boolean value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.BOOLEAN`.|
-|float_value|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Float (real) value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.FLOAT`.|
+|string_value|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|String value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.STRING`.|
+|int_value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Integer (real) value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.INTEGER`.|
+|bool_value|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Boolean value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.BOOLEAN`.|
+|float_value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Float (real) value. Only valid when type is `FMOD_STUDIO_USER_PROPERTY_TYPE.FLOAT`.|
 
 <br>
 
@@ -1763,11 +1763,11 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|command_queue_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Command queue size for studio async processing. Default: 32768|
-|handle_initial_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Initial size to allocate for handles. Memory for handles will grow as needed in pages. Default: `8192 * 8`|
-|studio_update_period|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Update period of Studio when in async mode, in milliseconds. Will be quantized to the nearest multiple of mixer duration. Default: 20|
-|idle_sampledata_pool_size|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Size in bytes of sample data to retain in memory when no longer used, to avoid repeated disk I/O. Use -1 to disable. Default: 262144|
-|streaming_schedule_delay|[Real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|Specify the schedule delay for streams, in samples. Lower values can reduce latency when scheduling events containing streams but may cause scheduling issues if too small. Default: 8192|
-|encryption_key|[String](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Specify the key for loading sounds from encrypted banks. (UTF-8 string). Default: `pointer_null`|
+|command_queue_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Command queue size for studio async processing. Default: 32768|
+|handle_initial_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Initial size to allocate for handles. Memory for handles will grow as needed in pages. Default: `8192 * 8`|
+|studio_update_period|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Update period of Studio when in async mode, in milliseconds. Will be quantized to the nearest multiple of mixer duration. Default: 20|
+|idle_sampledata_pool_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Size in bytes of sample data to retain in memory when no longer used, to avoid repeated disk I/O. Use -1 to disable. Default: 262144|
+|streaming_schedule_delay|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specify the schedule delay for streams, in samples. Lower values can reduce latency when scheduling events containing streams but may cause scheduling issues if too small. Default: 8192|
+|encryption_key|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Specify the key for loading sounds from encrypted banks. (UTF-8 string). Default: `pointer_null`|
 
 <br>
