@@ -15,6 +15,7 @@
  * [Reverb3D](reverb_3d)
  * [Sound](sound)
  * [Sound Group](sound_group)
+ * [Geometry](geometry)
  * [Miscellaneous](misc)
 
 ### FMOD Studio Reference
@@ -26,3 +27,8 @@
  * [Event Instance](event_instance)
  * [FMOD Studio System](studio_system)
  * [VCA](studio_vca)
+
+### Extras
+
+ * [Constants](constants)
+ * [Structs](structs)

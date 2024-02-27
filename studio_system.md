@@ -124,6 +124,8 @@ The core system used by the studio system is initialized at the same time as the
 
 The `flags` parameter is passed to [fmod_system_init](system#fmod_system_init) to initialize the core.
 
+See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarted) for examples on initialising and updating FMOD systems.
+
 <br>
 
 **Syntax:**
@@ -191,6 +193,8 @@ This will free the memory used by the Studio System object and everything create
 <br />
 
 This function updates the FMOD Studio System.
+
+See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarted) for examples on initialising and updating FMOD systems.
 
 <br>
 

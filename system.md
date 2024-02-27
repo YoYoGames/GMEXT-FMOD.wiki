@@ -219,6 +219,8 @@ Most API functions require an initialized System object before they will succeed
 >
 >  [fmod_system_set_output](system#fmod_system_set_output) can be called before or after [fmod_system_init](system#fmod_system_init) on Android, GameCore, UWP, Windows and Mac. Other platforms can only call this before [fmod_system_init](system#fmod_system_init).
 
+See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarted) for examples on initialising and updating FMOD systems.
+
 <br>
 
 **Syntax:**
@@ -344,6 +346,8 @@ If `FMOD_OUTPUTTYPE.NOSOUND_NRT` or `FMOD_OUTPUTTYPE.WAVWRITER_NRT` output modes
 This can be used for faster than realtime updates to the decoding or DSP engine which might be useful if the output is the wav writer for example.
 
 If `FMOD_INIT.STREAM_FROM_UPDATE` is used, this function will update the stream engine. Combining this with the non realtime output will mean smoother captured output.
+
+See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarted) for examples on initialising and updating FMOD systems.
 
 <br>
 
