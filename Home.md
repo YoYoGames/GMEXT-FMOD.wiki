@@ -29,6 +29,7 @@ This section lists the extension modules that belong under the FMOD [Core API](h
 * [Reverb3D](reverb_3d)
 * [Sound](sound)
 * [Sound Group](sound_group)
+* [Geometry](geometry)
 * [Miscellaneous](misc)
 
 ## FMOD Studio Modules
