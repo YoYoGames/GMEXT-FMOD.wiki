@@ -536,6 +536,8 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 
 This function retrieves a binary data parameter by index.
 
+It returns 0 if the function succeeds or a value greater than 0 that's the buffer size needed to store the parameter data. In this case you should resize the buffer to the return value using [buffer_resize](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/buffer_resize.htm).
+
 The binary data is copied to the [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that you specify. A total number of `length` bytes are written.
 
 > [!NOTE]
@@ -565,7 +567,23 @@ The binary data is copied to the [Buffer](https://manual.gamemaker.io/monthly/en
 
 **Returns:**
 
-> N/A
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
+
+<br>
+
+**Example:**
+
+```gml
+/// Step Event
+var _required_size = fmod_dsp_get_parameter_data(dsp_fft, FMOD_DSP_FFT.SPECTRUMDATA, fft_buffer);
+if (buffer_get_size(fft_buffer) < _required_size)
+{
+    buffer_resize(fft_buffer, _required_size);
+}
+```
+The code example above attempts to get the spectrum data of an FFT DSP and store it in a buffer `fft_buffer`.
+If the size of the buffer is less than the size returned, the buffer is resized.
+Note that no new call to the function is made since this code executes in the Step event and will be executed again in the next step anyway.
 
 <br>
 
