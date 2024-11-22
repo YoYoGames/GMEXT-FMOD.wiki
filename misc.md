@@ -49,6 +49,10 @@ This information is byte accurate and counts all allocs and frees internally. Th
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodMemoryStats](structs#fmodmemorystats)
@@ -92,6 +96,10 @@ See Also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#c
 |flags|[FMOD_DEBUG_FLAGS](constants#fmod_debug_flags)|The debug level, type and display control flags. More than one mode can be set at once by combining them with the OR operator.|
 |mode|[FMOD_DEBUG_MODE](constants#fmod_debug_mode)|The destination for log messages. The default is `FMOD_DEBUG_MODE.TTY`.|
 |filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The filename to use when mode is set to file, only required when using that mode. The default is `pointer_null`.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -140,6 +148,10 @@ The stack size can be specified explicitly, however for each thread you should p
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -169,6 +181,10 @@ You should therefore use this function if you want to get the result of the last
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_RESULT](constants#fmod_result)
@@ -195,6 +211,10 @@ Since FMOD uses direct C++ access to the file system, it doesn't know anything a
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -218,6 +238,10 @@ Since FMOD uses direct C++ access to the file system, it doesn't know anything a
 > ```gml
 > fmod_path_user()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

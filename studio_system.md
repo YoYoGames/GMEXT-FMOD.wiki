@@ -100,6 +100,10 @@ Call [fmod_studio_system_release](studio_system#fmod_studio_system_release) to f
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -142,6 +146,10 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -171,6 +179,10 @@ This will free the memory used by the Studio System object and everything create
 > ```gml
 > fmod_studio_system_release()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -206,6 +218,10 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -236,6 +252,10 @@ This function blocks the calling thread until all pending commands have been exe
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -263,6 +283,10 @@ This function blocks until all sample loading and unloading has completed.
 > ```gml
 > fmod_studio_system_flush_sample_loading()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -306,6 +330,10 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -344,6 +372,10 @@ If a bank has been split, separating out assets and optionally streams from the 
 |----|----|----|
 |filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Name of the file on the disk.|
 |flags|[FMOD_STUDIO_LOAD_BANK](constants#fmod_studio_load_bank)|Flags to control bank loading.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -394,6 +426,10 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -421,6 +457,10 @@ This function unloads all currently loaded banks.
 > ```gml
 > fmod_studio_system_unload_all()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -462,6 +502,10 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -493,6 +537,10 @@ This function retrieves a loaded bank by its GUID.
 |Argument|Type|Description|
 |----|----|----|
 |guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bank [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths).|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -528,6 +576,10 @@ May be used in conjunction with [fmod_studio_system_get_bank_list](studio_system
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -557,6 +609,10 @@ May be used in conjunction with [fmod_studio_system_get_bank_count](studio_syste
 > ```gml
 > fmod_studio_system_get_bank_list()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -598,6 +654,10 @@ If you don't pass a value for `attenuation`, the listener only uses the position
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -629,6 +689,10 @@ This function retrieves listener 3D attributes, containing a struct for the attr
 |Argument|Type|Description|
 |----|----|----|
 |listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Index of listener to set 3D attributes on. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -673,6 +737,10 @@ The sum of all the listener weights should add up to at least 1. It is a user er
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -704,6 +772,10 @@ This function retrieves the weighting value of the listener.
 |Argument|Type|Description|
 |----|----|----|
 |listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Listener index.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -745,6 +817,10 @@ See the [Studio 3D Events](https://www.fmod.com/docs/2.02/api/white-papers-studi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -772,6 +848,10 @@ This function retrieves the number of listeners.
 > ```gml
 > fmod_studio_system_get_num_listeners()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -813,6 +893,10 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -844,6 +928,10 @@ This function allows you to retrieve a handle for any bus in the global mixer us
 |Argument|Type|Description|
 |----|----|----|
 |guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bus GUID.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -885,6 +973,10 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -916,6 +1008,10 @@ This function allows you to retrieve a handle to any loaded event description by
 |Argument|Type|Description|
 |----|----|----|
 |guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Event or snapshot GUID.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -953,6 +1049,10 @@ This function retrieves a global parameter value struct by its unique identifier
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioParameter](structs#fmodstudioparameter)
@@ -986,6 +1086,10 @@ This function sets a global parameter value by unique identifier.
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter identifier.|
 |value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given identifier.|
 |ignore_seek_speed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1027,6 +1131,10 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1058,6 +1166,10 @@ This function retrieves a global parameter value struct by name.
 |Argument|Type|Description|
 |----|----|----|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1097,6 +1209,10 @@ This function sets a global parameter value by name.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1130,6 +1246,10 @@ This function sets a global parameter value by name, looking up the value label.
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive). (UTF-8 string)|
 |label|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Labeled value for given name.|
 |ignore_seek_speed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Specifies whether to ignore the parameter's seek speed and set the value immediately.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1169,6 +1289,10 @@ This function retrieves a global parameter by name or path.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
@@ -1203,6 +1327,10 @@ This function retrieves a global parameter by ID.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
@@ -1233,6 +1361,10 @@ This function retrieves the number of global parameters.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1260,6 +1392,10 @@ This function retrieves an array of global parameters.
 > ```gml
 > fmod_studio_system_get_parameter_description_list()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1300,6 +1436,10 @@ This function retrieves a global parameter label by name or path.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -1332,6 +1472,10 @@ This function retrieves a global parameter label by ID.
 |----|----|----|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter ID.|
 |label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Label index to retrieve.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1373,6 +1517,10 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1407,6 +1555,10 @@ This function allows you to retrieve a handle for any VCA in the global mixer by
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1438,6 +1590,10 @@ This function sets advanced settings. This must be called prior to Studio initia
 |Argument|Type|Description|
 |----|----|----|
 |settings|[FmodStudioAdvancedSettings](structs#fmodstudioadvancedsettings)||
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1482,6 +1638,10 @@ This function retrieves advanced settings.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioAdvancedSettings](structs#fmodstudioadvancedsettings)
@@ -1521,6 +1681,10 @@ Unless the `FMOD_STUDIO_COMMANDCAPTURE.SKIP_INITIAL_STATE` flag is specified, th
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1548,6 +1712,10 @@ This function stops recording Studio commands.
 > ```gml
 > fmod_studio_system_stop_command_capture()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1586,6 +1754,10 @@ This function loads a command replay and returns its handle.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1620,6 +1792,10 @@ Stalls due to the studio command queue overflowing can be avoided by setting a l
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioBufferUsage](structs#fmodstudiobufferusage)
@@ -1647,6 +1823,10 @@ This function resets the memory buffer usage statistics tracked by the FMOD Stud
 > ```gml
 > fmod_studio_system_reset_buffer_usage()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1679,6 +1859,10 @@ For readability, the percentage values are smoothed to provide a more stable out
 > ```gml
 > fmod_studio_system_get_cpu_usage()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1716,6 +1900,10 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioMemoryUsage](structs#fmodstudiomemoryusage)
@@ -1749,6 +1937,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |type|[FMOD_STUDIO_SYSTEM_CALLBACK](constants#fmod_studio_system_callback)||
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1798,6 +1990,10 @@ This function allows you to attach a real value to this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1825,6 +2021,10 @@ This function retrieves the real value attached to this object. Returns `NaN` if
 > ```gml
 > fmod_studio_system_get_user_data()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1868,6 +2068,10 @@ When the banks have been loaded via [fmod_studio_system_load_bank_memory](studio
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioSoundInfo](structs#fmodstudiosoundinfo)
@@ -1897,6 +2101,10 @@ The Core System object can be retrieved before initializing the Studio System ob
 > ```gml
 > fmod_studio_system_get_core_system()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1938,6 +2146,10 @@ The path can be copied to the system clipboard from FMOD Studio using the "Copy 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -1974,6 +2186,10 @@ The [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strin
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -2001,6 +2217,10 @@ This function checks that the System reference is valid and has been initialized
 > ```gml
 > fmod_studio_system_is_valid()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

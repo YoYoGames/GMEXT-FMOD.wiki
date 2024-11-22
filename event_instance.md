@@ -82,6 +82,10 @@ Generally it is a best practice to call [fmod_studio_event_instance_release](eve
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -114,6 +118,10 @@ This function stops playback.
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |mode|[FMOD_STUDIO_STOP_MODE](constants#fmod_studio_stop_mode)|The stop mode to use.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -153,6 +161,10 @@ If the instance is invalid, this will return `FMOD_STUDIO_PLAYBACK_STATE.STOPPED
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_STUDIO_PLAYBACK_STATE](constants#fmod_studio_playback_state)
@@ -188,6 +200,10 @@ This function sets the pause state of the EventInstance.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -219,6 +235,10 @@ This function returns the pause state of the EventInstance (`true` if paused, ot
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -260,6 +280,10 @@ This results in `FMOD_RESULT.ERR_EVENT_NOTFOUND` (in the next call to [fmod_last
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -297,6 +321,10 @@ The pitch multiplier is used to modulate the event instance's pitch. The pitch m
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -328,6 +356,10 @@ This function retrieves the pitch multiplier assigned to the EventInstance.
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -371,6 +403,10 @@ An FMOD spatializer or object spatializer may override the values set for `FMOD_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -405,6 +441,10 @@ A default [FMOD_STUDIO_EVENT_PROPERTY](constants#fmod_studio_event_property) val
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |property|[FMOD_STUDIO_EVENT_PROPERTY](constants#fmod_studio_event_property)|Property type to get the value of.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -443,6 +483,10 @@ This function sets the timeline cursor position.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -474,6 +518,10 @@ This function retrieves the timeline cursor position.
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -514,6 +562,10 @@ This volume is applied as a scaling factor for the event volume. It does not ove
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -548,6 +600,10 @@ This function retrieves the volume level.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioEventInstanceVolume](structs#fmodstudioeventinstancevolume)
@@ -579,6 +635,10 @@ This function checks whether an event instance has been virtualized due to the p
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -619,6 +679,10 @@ An event's 3D attributes specify its position, velocity and orientation. The 3D 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -650,6 +714,10 @@ This function retrieves the 3D attributes struct for the given EventInstance.
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -693,6 +761,10 @@ For example to create a mask for listener index 0 and 2 the calculation would be
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -727,6 +799,10 @@ This function retrieves the listener mask.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -758,6 +834,10 @@ This function retrieves the minimum and maximum distances for 3D attenuation as 
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -801,6 +881,10 @@ If the event has no parameter matching name then `FMOD_RESULT.ERR_EVENT_NOTFOUND
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive, UTF-8 string).|
 |value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given name.|
 |ignore_seek_speed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to ignore the parameter's seek speed and set the value immediately.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -849,6 +933,10 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -881,6 +969,10 @@ This function retrieves a parameter value by name.
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Parameter name (case-insensitive, UTF-8 string).|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -922,6 +1014,10 @@ If the specified parameter is read only, is an automatic parameter or is not of 
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|Parameter identifier.|
 |value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Value for given identifier.|
 |ignore_seek_speed|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether to ignore the parameter's seek speed and set the value immediately.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -968,6 +1064,10 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1000,6 +1100,10 @@ This function retrieves a parameter value by unique identifier.
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter identifier.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1036,6 +1140,10 @@ Until the event instance has been fully created this function will result in `FM
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1077,6 +1185,10 @@ This controls the send level for the signal from the event instance to a core re
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1109,6 +1221,10 @@ This function retrieves the core reverb send level.
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Core reverb instance index, Range: [0, 3]|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1148,6 +1264,10 @@ This function retrieves the event CPU usage data.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodCPUUsage](structs#fmodcpuusage)
@@ -1181,6 +1301,10 @@ Memory usage statistics are only available in logging builds, in release builds 
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1218,6 +1342,10 @@ This function operates asynchronously, which means that it does not immediately 
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
 |type|[FMOD_STUDIO_EVENT_CALLBACK](constants#fmod_studio_event_callback)|Bitfield specifying which callback types are required.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1278,6 +1406,10 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1314,6 +1446,10 @@ Returns `NaN` if no attached user data is found.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1345,6 +1481,10 @@ This function retrieves a handle to the EventDescription for the given EventInst
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1384,6 +1524,10 @@ Generally it is a best practice to release event instances immediately after cal
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1415,6 +1559,10 @@ This function checks whether the EventInstance reference is valid (`true`) or no
 |Argument|Type|Description|
 |----|----|----|
 |event_instance_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventInstance.|
+
+<br>
+
+ <br>
 
 <br>
 

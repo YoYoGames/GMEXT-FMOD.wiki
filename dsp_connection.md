@@ -53,6 +53,10 @@ This function sets the connection's volume scale.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -86,6 +90,10 @@ The function returns the volume scale applied to the input before being passed t
 |Argument|Type|Description|
 |----|----|----|
 |dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSPConnection.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -146,6 +154,10 @@ Example 5.1 unit matrix:
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -180,6 +192,10 @@ A matrix element is referenced from the incoming matrix data as `out_channel * i
 |----|----|----|
 |dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSPConnection.|
 |in_channel_hop|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The width (total number of columns) of the destination matrix. Can be larger than `in_channels` to represent a smaller valid region inside a larger matrix.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -219,6 +235,10 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -255,6 +275,10 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -286,6 +310,10 @@ This function retrieves the type of DSP connection between 2 DSP units.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSPConnection.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -328,6 +356,10 @@ This function sets a floating-point user value associated with this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -363,6 +395,10 @@ This function retrieves the floating-point user value associated with this objec
 |Argument|Type|Description|
 |----|----|----|
 |dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSPConnection.|
+
+<br>
+
+ <br>
 
 <br>
 

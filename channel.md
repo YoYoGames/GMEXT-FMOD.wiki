@@ -68,6 +68,10 @@ This function sets the frequency or playback rate.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -99,6 +103,10 @@ This function retrieves the playback frequency or playback rate.
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -143,6 +151,10 @@ See the FMOD [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-vi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -180,6 +192,10 @@ The function returns the priority value where 0 represents most important and 25
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -231,6 +247,10 @@ This function sets the current playback position.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -271,6 +291,10 @@ This function retrieves the current playback position.
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
 |time_unit|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time units in which the `position` parameter is expressed.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -317,6 +341,10 @@ This function sets the channelgroup this object outputs to.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -348,6 +376,10 @@ This function retrieves the ChannelGroup this object outputs to.
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -390,6 +422,10 @@ This function sets the number of times to loop before stopping.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -427,6 +463,10 @@ The returned value is the times to loop before stopping where 0 represents "ones
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -479,6 +519,10 @@ See also: [Streaming Issues](https://www.fmod.com/docs/2.02/api/glossary.html#st
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -520,6 +564,10 @@ This function retrieves the loop start and end points.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodLoopPoints](structs#fmodlooppoints)
@@ -555,6 +603,10 @@ See the FMOD [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-vi
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -596,6 +648,10 @@ This function retrieves the currently playing sound.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -634,6 +690,10 @@ This function retrieves the index of this object in the system channel pool.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -665,6 +725,10 @@ This function retrieves the system that created this object.
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 

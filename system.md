@@ -125,6 +125,10 @@ Use [fmod_system_release](system#fmod_system_release) to free the system object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -155,6 +159,10 @@ This function selects the FMOD system the `fmod_system_*` functions work on.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -182,6 +190,10 @@ This function returns the number of FMOD [Systems](https://www.fmod.com/docs/2.0
 > ```gml
 > fmod_system_count()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -236,6 +248,10 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -267,6 +283,10 @@ This function closes and frees the given FMOD [System](https://www.fmod.com/docs
 > ```gml
 > fmod_system_release()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -305,6 +325,10 @@ All pre-initialize configuration settings will remain and the System can be rein
 |Argument|Type|Description|
 |----|----|----|
 |system_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a system.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -359,6 +383,10 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -390,6 +418,10 @@ All internal state will be maintained, i.e. created [Sounds](https://www.fmod.co
 > ```gml
 > fmod_system_mixer_suspend()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -428,6 +460,10 @@ All internal state will resume, i.e. created [Sounds](https://www.fmod.com/docs/
 > ```gml
 > fmod_system_mixer_resume()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -477,6 +513,10 @@ It is only necessary to call this function if you want to specifically switch aw
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -504,6 +544,10 @@ This function retrieves the type of output interface used to run the mixer.
 > ```gml
 > fmod_system_get_output()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -540,6 +584,10 @@ A possible use for this function is to iterate through available sound devices f
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -571,6 +619,10 @@ This function retrieves identification information about a sound device specifie
 |Argument|Type|Description|
 |----|----|----|
 |driver_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the sound driver device. A value in the range [0, [fmod_system_get_num_drivers](system#fmod_system_get_num_drivers)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -612,6 +664,10 @@ If this function is called after [fmod_system_init](system#fmod_system_init), th
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -641,6 +697,10 @@ It returns the driver index where 0 represents the default for the output type.
 > ```gml
 > fmod_system_get_driver()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -681,6 +741,10 @@ This function cannot be called after FMOD is already activated, it must be calle
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -710,6 +774,10 @@ This function retrieves the maximum number of software mixed Channels possible.
 > ```gml
 > fmod_system_get_software_channels()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -761,6 +829,10 @@ On lower power platforms such as mobile `sample_rate` will default to 24kHz to r
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -788,6 +860,10 @@ This function retrieves the output format for the software mixer.
 > ```gml
 > fmod_system_get_software_format()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -863,6 +939,10 @@ show_debug_message("Mixer Average Latency   = {0}", _ms * (_num_buffers - 1.5));
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -896,6 +976,10 @@ To convert from milliseconds back to 'samples', simply multiply the value in mil
 > ```gml
 > fmod_system_get_dsp_buffer_size()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -957,6 +1041,10 @@ The stream may still stutter if the codec uses a large amount of cpu time, which
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -994,6 +1082,10 @@ Valid units for the [FMOD_TIMEUNIT](constants#fmod_timeunit) of `file_buffer_siz
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodSystemStreamBufferSize](structs#fmodsystemstreambuffersize)
@@ -1028,6 +1120,10 @@ This function sets advanced settings for the system object, typically to allow a
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1055,6 +1151,10 @@ This function retrieves the advanced settings for the system object.
 > ```gml
 > fmod_system_get_advanced_settings()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1125,6 +1225,10 @@ Users of the Studio API should be aware this function does not affect the speake
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1156,6 +1260,10 @@ This function retrieves the position of the specified speaker for the current sp
 |Argument|Type|Description|
 |----|----|----|
 |speaker|[FMOD_SPEAKER](constants#fmod_speaker)|The speaker.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1202,6 +1310,10 @@ The `rolloff_scale` is a global factor applied to the roll-off of sounds using r
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1229,6 +1341,10 @@ This function retrieves the global doppler scale, distance factor and roll-off s
 > ```gml
 > fmod_system_get_3d_settings()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1274,6 +1390,10 @@ If the number of listeners is set to more than 1, then panning and doppler are t
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1305,6 +1425,10 @@ This function retrieves the number of 3D listeners.
 > ```gml
 > fmod_system_get_3d_num_listeners()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1341,6 +1465,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > fmod_system_set_3d_rolloff_callback()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1394,6 +1522,10 @@ Basic authentication is supported using `user:password@host:port` format e.g. `b
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1421,6 +1553,10 @@ This function retrieves the URL of the proxy server used in internet streaming.
 > ```gml
 > fmod_system_get_network_proxy()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1458,6 +1594,10 @@ This function sets the timeout for network streams.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1485,6 +1625,10 @@ This function retrieves the timeout value (in milliseconds) for network streams.
 > ```gml
 > fmod_system_get_network_timeout()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1524,6 +1668,10 @@ The FMOD version is a 32 bit hexadecimal value formatted as 16:8:8, with the upp
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1553,6 +1701,10 @@ For differences between real and virtual voices see the [Virtual Voices](https:/
 > ```gml
 > fmod_system_get_channels_playing()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1588,6 +1740,10 @@ For readability, the percentage values are smoothed to provide a more stable out
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodCPUUsage](structs#fmodcpuusage)
@@ -1619,6 +1775,10 @@ This function retrieves information about file reads.
 > ```gml
 > fmod_system_get_file_usage()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1664,6 +1824,10 @@ If `source_speaker_mode` or `target_speaker_mode` is `FMOD_SPEAKERMODE.RAW`, thi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1695,6 +1859,10 @@ This function retrieves the channel count for a given speaker mode.
 |Argument|Type|Description|
 |----|----|----|
 |mode|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode to query.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1761,6 +1929,10 @@ With `FMOD_MODE.OPENMEMORY_POINT`, only PCM formats and compressed formats using
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1803,6 +1975,10 @@ A stream only has one decode buffer and file handle, and therefore can only be p
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1836,6 +2012,10 @@ DSPs must be attached to the DSP graph before they become active, either via [fm
 > ```gml
 > fmod_system_create_dsp()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1885,6 +2065,10 @@ Using `FMOD_DSP_TYPE.VSTPLUGIN` or `FMOD_DSP_TYPE.WINAMPPLUGIN` will return the 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1924,6 +2108,10 @@ All ChannelGroups will initially output directly to the master ChannelGroup (See
 |Argument|Type|Description|
 |----|----|----|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A label for the ChannelGroup, for identification purposes.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1968,6 +2156,10 @@ Once a SoundGroup is created, [fmod_sound_set_sound_group](sound#fmod_sound_set_
 |Argument|Type|Description|
 |----|----|----|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2029,6 +2221,10 @@ If a 3D reverb is still present, and [fmod_system_set_reverb_properties](system#
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2077,6 +2273,10 @@ Playing more [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) th
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2121,6 +2321,10 @@ Playing more [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) or
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2157,6 +2361,10 @@ This function is mainly for getting handles to existing (playing) Channels and s
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2190,6 +2398,10 @@ A master ChannelGroup can be used to do things like set the 'master volume' for 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2219,6 +2431,10 @@ If a [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html) i
 > ```gml
 > fmod_system_get_master_sound_group()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2278,6 +2494,10 @@ At 60 FPS  the formula would look like `velocity_units_per_second = (position_cu
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2313,6 +2533,10 @@ This function retrieves the position, velocity and orientation of the specified 
 |Argument|Type|Description|
 |----|----|----|
 |listener_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the listener to get 3D attributes for. Listeners are indexed from 0, to [FMOD_MAX_LISTENERS](constants#fmod_max_listeners) - 1, in a multi-listener environment.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2355,6 +2579,10 @@ When using each instance for the first time, FMOD will create an SFX reverb DSP 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2386,6 +2614,10 @@ This function retrieves the current reverb environment for the specified reverb 
 |Argument|Type|Description|
 |----|----|----|
 |reverb_instance_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the particular reverb instance to target.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2428,6 +2660,10 @@ Ports are additional outputs supported by some [FMOD_OUTPUTTYPE](constants#fmod_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2464,6 +2700,10 @@ Removing a [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgro
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2491,6 +2731,10 @@ This function retrieves the number of recording devices available for this outpu
 > ```gml
 > fmod_system_get_record_num_drivers()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2525,6 +2769,10 @@ This function retrieves identification information about an audio device specifi
 |Argument|Type|Description|
 |----|----|----|
 |record_driver_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2567,6 +2815,10 @@ The position will return to 0 when [fmod_system_record_stop](system#fmod_system_
 |Argument|Type|Description|
 |----|----|----|
 |device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2614,6 +2866,10 @@ For lowest latency set the Sound sample rate to the rate returned by [fmod_syste
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2647,6 +2903,10 @@ This function stops the recording engine from recording to a pre-created Sound o
 |Argument|Type|Description|
 |----|----|----|
 |device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2689,6 +2949,10 @@ Recording can be started with [fmod_system_record_start](system#fmod_system_reco
 |Argument|Type|Description|
 |----|----|----|
 |device_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The index of the recording device. A value in the range [0, [fmod_system_get_record_num_drivers](system#fmod_system_get_record_num_drivers)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2736,6 +3000,10 @@ It is important to set the value of `max_world_size` to an appropriate value usi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2777,6 +3045,10 @@ Setting `max_world_size` should be done first before creating any geometry. It c
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2809,6 +3081,10 @@ Excessive world size settings can also cause loss of precision and efficiency.
 > ```gml
 > fmod_system_get_geometry_settings()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2851,6 +3127,10 @@ This function avoids the need to manually create and add geometry for faster sta
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -2880,6 +3160,10 @@ If single-sided polygons have been created, it is important to get the source an
 > ```gml
 > fmod_system_get_geometry_occlusion()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2925,6 +3209,10 @@ Once the DSP engine no longer needs to be locked, it must be unlocked with [fmod
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -2954,6 +3242,10 @@ The DSP engine must be locked with [fmod_system_lock_dsp](system#fmod_system_loc
 > ```gml
 > fmod_system_unlock_dsp()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -2996,6 +3288,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |type|[FMOD_SYSTEM_CALLBACK](constants#fmod_system_callback)|A bitfield specifying which callback types are required, to filter out unwanted callbacks. Use `FMOD_SYSTEM_CALLBACK.ALL` to receive all supported callback kinds.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -3052,6 +3348,10 @@ This function sets a user value associated with the currently selected System ob
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -3087,6 +3387,10 @@ This function retrieves the user value associated with the currently selected Sy
 > ```gml
 > fmod_system_get_user_data()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

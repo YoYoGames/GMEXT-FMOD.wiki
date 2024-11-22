@@ -65,6 +65,10 @@ This function sets individual attributes for a polygon inside a geometry object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -100,6 +104,10 @@ This function retrieves the attributes for a polygon.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodGeometryPolygonAttributes](structs#fmodgeometrypolygonattributes)
@@ -132,6 +140,10 @@ This function gets the number of vertices in a polygon.
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -178,6 +190,10 @@ You may get better results if you want to modify your object by using [fmod_geom
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -211,6 +227,10 @@ This function retrieves the position of a vertex.
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |polygon_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon index. A value in the range [0, [fmod_geometry_get_num_polygons](geometry#fmod_geometry_get_num_polygons)].|
 |vertex_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The polygon vertex index. A value in the range [0, [fmod_geometry_get_polygon_num_vertices](geometry#fmod_geometry_get_polygon_num_vertices)].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -253,6 +273,10 @@ This function sets the 3D position of the object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -288,6 +312,10 @@ This function retrieves the 3D position of the object.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -329,6 +357,10 @@ See remarks in [fmod_system_set_3d_listener_attributes](system#fmod_system_set_3
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -360,6 +392,10 @@ This function retrieves the 3D orientation of the object.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -398,6 +434,10 @@ This function sets the 3D scale of the object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -429,6 +469,10 @@ This function retrieves the 3D scale of the object.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -484,6 +528,10 @@ It returns the polygon index that you can use with other per polygon based funct
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -519,6 +567,10 @@ This function sets whether an object is processed by the geometry engine.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -550,6 +602,10 @@ This function retrieves whether an object is processed by the geometry engine.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -591,6 +647,10 @@ This function retrieves the maximum number of polygons and vertices allocatable 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -622,6 +682,10 @@ This function retrieves the number of polygons in this object.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -664,6 +728,10 @@ This function sets a floating-point user value associated with this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -702,6 +770,10 @@ This function retrieves a user value associated with this object, as set with an
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -733,6 +805,10 @@ This function frees a geometry object and releases its memory.
 |Argument|Type|Description|
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -774,6 +850,10 @@ The function returns the size of the data written to the buffer, in bytes.
 |----|----|----|
 |geometry_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a geometry.|
 |buff|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The address of the [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) to write the data to.|
+
+<br>
+
+ <br>
 
 <br>
 

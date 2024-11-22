@@ -91,6 +91,10 @@ The returned connection will remain valid until the units are disconnected.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -129,6 +133,10 @@ The returned connection will remain valid until the units are disconnected.
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |dsp_chain_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into `dsp_ref`'s input list. A value in the range [0, [fmod_dsp_get_num_inputs](DSP#fmod_dsp_get_num_inputs)]|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -173,6 +181,10 @@ The returned connection will remain valid until the units are disconnected.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodDSPConnectionData](structs#fmoddspconnectiondata)
@@ -208,6 +220,10 @@ This function retrieves the number of DSP units in the given DSP's input list.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -249,6 +265,10 @@ This function retrieves the number of DSP units in the given DSP's output list.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -284,6 +304,10 @@ This is a convenience function that is faster than disconnecting all inputs and 
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |inputs|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all inputs should be disconnected.|
 |outputs|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether all outputs should be disconnected.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -327,6 +351,10 @@ After this operation `dsp_connection_ref` is no longer valid.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -366,6 +394,10 @@ The function returns the index of the first data parameter of type `data_type` a
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -399,6 +431,10 @@ You can use this value to enumerate all parameters of a DSP unit with [fmod_dsp_
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -438,6 +474,10 @@ This function sets a boolean parameter by index.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -470,6 +510,10 @@ This function retrieves a boolean parameter by index.
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -513,6 +557,10 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 |parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |buffer|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that stores the data.|
 |length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data in the buffer, in bytes.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -562,6 +610,10 @@ The binary data is copied to the [Buffer](https://manual.gamemaker.io/monthly/en
 |parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
 |buffer|[Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm)|The [Buffer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Buffers/Buffers.htm) that receives the data.|
 |length|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The length of the data to copy into the buffer, in bytes.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -617,6 +669,10 @@ This function sets a floating point parameter by index.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -649,6 +705,10 @@ This function retrieves a floating point parameter by index.
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
 |parameter_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter index. A value in the range [0, [fmod_dsp_get_num_parameters](DSP#fmod_dsp_get_num_parameters) - 1].|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -688,6 +748,10 @@ This function sets an integer parameter by index.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -723,6 +787,10 @@ This function retrieves an integer parameter by index.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -754,6 +822,10 @@ This function retrieves information about a specified parameter.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -798,6 +870,10 @@ This function sets the PCM input format this DSP will receive when processing.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -829,6 +905,10 @@ This function retrieves the PCM input format this DSP will receive when processi
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -866,6 +946,10 @@ This function retrieves the output format this DSP will produce when processing 
 |channel_mask_in|[FMOD_CHANNELMASK](constants#fmod_channelmask)|Deprecated.|
 |num_channels_in|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of channels for the input signal.|
 |speaker_mode_in|[FMOD_SPEAKERMODE](constants#fmod_speakermode)|The speaker mode for the input signal.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -908,6 +992,10 @@ This function retrieves the signal metering information.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -955,6 +1043,10 @@ Enabled metering allows [fmod_dsp_get_metering_info](DSP#fmod_dsp_get_metering_i
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -986,6 +1078,10 @@ This function retrieves the input and output signal metering enabled states.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1030,6 +1126,10 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1070,6 +1170,10 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1107,6 +1211,10 @@ If `bypass` is `true`, processing of this unit is skipped but it continues to pr
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1140,6 +1248,10 @@ If the returned value is `true`, processing of this unit is skipped but it conti
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1180,6 +1292,10 @@ This function sets the scale of the wet and dry signal components.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1211,6 +1327,10 @@ This function retrieves the scale of the wet and dry signal components.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1252,6 +1372,10 @@ Each DSP type has the potential to have differing idle behaviour based on the ty
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1285,6 +1409,10 @@ This will clear all internal state derived from input signal while retaining any
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1324,6 +1452,10 @@ If the DSP is not removed from the network with [fmod_channel_control_remove_dsp
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1360,6 +1492,10 @@ This is only valid for built-in FMOD effects. Any user plugins will simply retur
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_DSP_TYPE](constants#fmod_dsp_type)
@@ -1391,6 +1527,10 @@ This function retrieves information about this DSP unit.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1429,6 +1569,10 @@ This function retrieves statistics on the mixer thread CPU usage for this unit.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1471,6 +1615,10 @@ This function sets a floating-point user value associated with this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1509,6 +1657,10 @@ This function retrieves a floating point user value associated with this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1544,6 +1696,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1591,6 +1747,10 @@ This function retrieves the parent System object.
 |Argument|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP.|
+
+<br>
+
+ <br>
 
 <br>
 

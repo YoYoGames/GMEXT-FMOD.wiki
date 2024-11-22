@@ -66,6 +66,10 @@ This function sets a path substition that will be used when loading banks with t
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -105,6 +109,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -156,6 +164,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -218,6 +230,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -271,6 +287,10 @@ If the replay is already running then calling this function will restart replay 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -304,6 +324,10 @@ If the `FMOD_STUDIO_COMMANDREPLAY.SKIP_CLEANUP` flag has been used then the syst
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -343,6 +367,10 @@ If this function is called before [fmod_studio_command_replay_start](command_rep
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodCommandReplayCurrentCommand](structs#fmodcommandreplaycurrentcommand)
@@ -374,6 +402,10 @@ This function retrieves the playback state of the given CommandReplay.
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -412,6 +444,10 @@ This function sets the paused state of the given CommandReplay.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -443,6 +479,10 @@ This function retrieves the paused state of the given CommandReplay (`true` if p
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -481,6 +521,10 @@ This function seeks the playback position to a command.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -513,6 +557,10 @@ This function moves the playback position to the the first command at or after `
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
 |time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time to seek to.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -553,6 +601,10 @@ This will return an index for the first command at or after `time`. If `time` is
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -586,6 +638,10 @@ May be used in conjunction with [fmod_studio_command_replay_get_command_info](co
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -626,6 +682,10 @@ May be used in conjunction with [fmod_studio_command_replay_get_command_count](c
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodCommandReplayCommandInfo](structs#fmodcommandreplaycommandinfo)
@@ -663,6 +723,10 @@ If the string representation of the command is too long to fit in the buffer it 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -694,6 +758,10 @@ This function retrieves the total playback time.
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -731,6 +799,10 @@ This function retrieves the Studio System object associated with this replay obj
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -762,6 +834,10 @@ This function checks that the CommandReplay reference is valid.
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -802,6 +878,10 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -838,6 +918,10 @@ The function returns `NaN` if there is no user data attached to the bank.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -869,6 +953,10 @@ This function releases the command replay.
 |Argument|Type|Description|
 |----|----|----|
 |command_replay_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a CommandReplay.|
+
+<br>
+
+ <br>
 
 <br>
 

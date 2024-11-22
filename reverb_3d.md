@@ -57,6 +57,10 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -90,6 +94,10 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -143,6 +151,10 @@ This function sets the environmental properties of a reverb sphere.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -176,6 +188,10 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -216,6 +232,10 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -249,6 +269,10 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -287,6 +311,10 @@ This function releases the memory for a reverb object and makes it inactive.
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -329,6 +357,10 @@ This function sets a single floating-point user value associated with this objec
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -364,6 +396,10 @@ This function retrieves a floating-point user value associated with this object,
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
+
+<br>
+
+ <br>
 
 <br>
 

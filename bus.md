@@ -61,6 +61,10 @@ An individual pause state is kept for each bus. Pausing a bus will override the 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -92,6 +96,10 @@ This function retrieves the pause state of the given bus, returning `true` if pa
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -127,6 +135,10 @@ This function stops all event instances that are routed into the bus. You pass i
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
 |stop_mode|[FMOD_STUDIO_STOP_MODE](constants#fmod_studio_stop_mode)|The stop mode to use.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -167,6 +179,10 @@ This volume is applied as a scaling factor to the volume level set in FMOD Studi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -198,6 +214,10 @@ This function retrieves the volume level of the bus.
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -240,6 +260,10 @@ An individual mute state is kept for each bus. Muting a bus will override the mu
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -271,6 +295,10 @@ This function retrieves the mute state. This will be `true` if muted and `false`
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -315,6 +343,10 @@ This function may be called at any time after a bank containing the bus has been
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -346,6 +378,10 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -382,6 +418,10 @@ By default the ChannelGroup will only exist when it is needed; see [Signal Paths
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -425,6 +465,10 @@ You can call [fmod_studio_system_flush_commands](studio_system#fmod_studio_syste
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -458,6 +502,10 @@ This allows the system to destroy the ChannelGroup when it is not needed. See [S
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -497,6 +545,10 @@ This function retrieves the bus CPU usage data.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodCPUUsage](structs#fmodcpuusage)
@@ -533,6 +585,10 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioMemoryUsage](structs#fmodstudiomemoryusage)
@@ -564,6 +620,10 @@ This function retrieves the GUID of the given bus.
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -603,6 +663,10 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -634,6 +698,10 @@ This function checks that the Bus reference is valid, returning `true` or `false
 |Argument|Type|Description|
 |----|----|----|
 |bus_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bus.|
+
+<br>
+
+ <br>
 
 <br>
 

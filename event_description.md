@@ -81,6 +81,10 @@ Sample data can be loaded ahead of time with [fmod_studio_event_description_load
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -114,6 +118,10 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_list
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -153,6 +161,10 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_coun
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -184,6 +196,10 @@ This function immediately stops and releases all instances of the event.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -223,6 +239,10 @@ Sample data is loaded asynchronously, [fmod_studio_event_description_get_sample_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -256,6 +276,10 @@ Sample data will not be unloaded until all instances of the event are released.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -295,6 +319,10 @@ If the event is invalid, then the state is set to `FMOD_STUDIO_LOADING_STATE.UNL
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_STUDIO_LOADING_STATE](constants#fmod_studio_loading_state)
@@ -328,6 +356,10 @@ This will return `true` if the event is 3D and `false` if not.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -366,6 +398,10 @@ Note: If the event was built to a bank using versions of FMOD Studio prior to 2.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -409,6 +445,10 @@ Note: If the event contains nested events built to separate banks and those bank
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -442,6 +482,10 @@ This will return `true` if the event is a snapshot and `false` if not.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -481,6 +525,10 @@ Note: If the event contains nested events built to separate banks and those bank
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -515,6 +563,10 @@ This function retrieves whether the event has any sustain points (`true` or `fal
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -546,6 +598,10 @@ This function retrieves the minimum and maximum distances for 3D attenuation, as
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -585,6 +641,10 @@ Retrieves the largest Sound Size value of all Spatializers and 3D Object Spatial
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -620,6 +680,10 @@ This function retrieves an event parameter description by name.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
@@ -652,6 +716,10 @@ This function retrieves an event parameter description by ID.
 |----|----|----|
 |event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter ID struct.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -692,6 +760,10 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioParameterDescription](structs#fmodstudioparameterdescription)
@@ -725,6 +797,10 @@ May be used in conjunction with [fmod_studio_event_description_get_parameter_des
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -766,6 +842,10 @@ This function retrieves an event parameter label by name or path.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -799,6 +879,10 @@ This function retrieves an event parameter label by ID.
 |event_descriptor_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |parameter_id|[FmodStudioParameterId](structs#fmodstudioparameterid)|The parameter ID struct.|
 |label_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The label index to retrieve.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -840,6 +924,10 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -872,6 +960,10 @@ This function retrieves a user property by name.
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The user property name (UTF-8 string).|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -912,6 +1004,10 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioUserProperty](structs#fmodstudiouserproperty)
@@ -948,6 +1044,10 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -979,6 +1079,10 @@ This function retrieves the GUID of the EventDescription.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1018,6 +1122,10 @@ A timeline's length is the largest of any logic markers, transition leadouts and
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1051,6 +1159,10 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1090,6 +1202,10 @@ This function operates asynchronously, which means that it does not immediately 
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
 |type|[FMOD_STUDIO_EVENT_CALLBACK](constants#fmod_studio_event_callback)|The bitfield specifying which callback types are required.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -1150,6 +1266,10 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -1186,6 +1306,10 @@ Returns `NaN` when no attached value is found.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -1217,6 +1341,10 @@ This function checks that the EventDescription reference is valid.
 |Argument|Type|Description|
 |----|----|----|
 |event_description_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to an EventDescription.|
+
+<br>
+
+ <br>
 
 <br>
 

@@ -61,6 +61,10 @@ If an asynchronous load failed due to a file error, state will contain `FMOD_STU
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_STUDIO_LOADING_STATE](constants#fmod_studio_loading_state)
@@ -99,6 +103,10 @@ This function is equivalent to calling [fmod_studio_event_description_load_sampl
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -132,6 +140,10 @@ Sample data loading is reference counted and the sample data will remain loaded 
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -173,6 +185,10 @@ If [fmod_studio_bank_load_sample_data](bank#fmod_studio_bank_load_sample_data) h
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FMOD_STUDIO_LOADING_STATE](constants#fmod_studio_loading_state)
@@ -208,6 +224,10 @@ If the bank was loaded from user-managed memory, e.g. by [fmod_studio_system_loa
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -247,6 +267,10 @@ May be used in conjunction with [fmod_studio_bank_get_bus_list](bank#fmod_studio
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -280,6 +304,10 @@ May be used in conjunction with [fmod_studio_bank_get_bus_count](bank#fmod_studi
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -321,6 +349,10 @@ This function counts the events which were added to the bank by the sound design
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -359,6 +391,10 @@ This function retrieves the events which were added to the bank by the sound des
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -392,6 +428,10 @@ May be used in conjunction with [fmod_studio_bank_get_string_info](bank#fmod_stu
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -432,6 +472,10 @@ May be used in conjunction with [fmod_studio_bank_get_string_count](bank#fmod_st
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [FmodStudioStringInfo](structs#fmodstudiostringinfo)
@@ -465,6 +509,10 @@ May be used in conjunction with [fmod_studio_bank_get_vca_list](bank#fmod_studio
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -504,6 +552,10 @@ May be used in conjunction with [fmod_studio_bank_get_vca_count](bank#fmod_studi
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -535,6 +587,10 @@ This function retrieves the GUID of the given bank.
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -574,6 +630,10 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -605,6 +665,10 @@ This function checks whether the given Bank reference is valid, returning `true`
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -643,6 +707,10 @@ This function allows a real value to be attached to this object. See [User Data]
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -676,6 +744,10 @@ The function returns `NaN` if there is no user data attached to the bank.
 |Argument|Type|Description|
 |----|----|----|
 |bank_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a bank.|
+
+<br>
+
+ <br>
 
 <br>
 

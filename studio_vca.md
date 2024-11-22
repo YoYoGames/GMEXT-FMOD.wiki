@@ -49,6 +49,10 @@ The VCA volume level is used to linearly modulate the levels of the buses and VC
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -83,6 +87,10 @@ This function retrieves the volume level set by [fmod_studio_vca_set_volume](stu
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -114,6 +122,10 @@ This function retrieves the GUID of the given VCA.
 |Argument|Type|Description|
 |----|----|----|
 |vca_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a vca.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -153,6 +165,10 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)
@@ -184,6 +200,10 @@ This function checks that the VCA reference is valid.
 |Argument|Type|Description|
 |----|----|----|
 |vca_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a vca.|
+
+<br>
+
+ <br>
 
 <br>
 

@@ -64,6 +64,10 @@ Use [fmod_sound_group_set_max_audible_behavior](sound_group#fmod_sound_group_set
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -95,6 +99,10 @@ This function retrieves the maximum number of playbacks to be audible at once in
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -133,6 +141,10 @@ This function changes the way the sound playback behaves when too many sounds ar
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -164,6 +176,10 @@ This function retrieves the current max audible behavior.
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -206,6 +222,10 @@ When more sounds are playing in a SoundGroup than are specified with [fmod_sound
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -237,6 +257,10 @@ This function retrieves the current mute fade time, in seconds.
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -278,6 +302,10 @@ This function sets the volume of the sound group.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -312,6 +340,10 @@ This function retrieves the volume level of the sound group.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -343,6 +375,10 @@ This function retrieves the current number of [Sounds](https://www.fmod.com/docs
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -385,6 +421,10 @@ This function retrieves a sound.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -418,6 +458,10 @@ The function returns the number of [Channels](https://www.fmod.com/docs/2.02/api
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -455,6 +499,10 @@ This function stops all sounds within this sound group.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -486,6 +534,10 @@ This function retrieves the name of the sound group.
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -527,6 +579,10 @@ This function releases a soundgroup object and returns all sounds back to the ma
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -558,6 +614,10 @@ This function retrieves the parent System object.
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -600,6 +660,10 @@ This function sets a floating-point user value associated with this object.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -635,6 +699,10 @@ This function retrieves a user value associated with this object, as set with an
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
+
+<br>
+
+ <br>
 
 <br>
 

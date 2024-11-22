@@ -61,6 +61,10 @@ This function sets the channelgroup this object outputs to.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -92,6 +96,10 @@ This function retrieves the ChannelGroup this object outputs to.
 |Argument|Type|Description|
 |----|----|----|
 |channel_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -129,6 +137,10 @@ This function retrieves the number of Channels that feed into this group.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -163,6 +175,10 @@ The function returns a reference to the Channel.
 |----|----|----|
 |channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
 |index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the list of [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) inputs.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -204,6 +220,10 @@ The function returns a reference to the [DSPConnection](https://www.fmod.com/doc
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -235,6 +255,10 @@ This function retrieves the number of ChannelGroups that feed into to this group
 |Argument|Type|Description|
 |----|----|----|
 |channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -273,6 +297,10 @@ This function retrieves the ChannelGroup at the specified index in the list of g
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -307,6 +335,10 @@ This function retrieves the ChannelGroup this object outputs to.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -338,6 +370,10 @@ This function retrieves the name set when the group was created.
 |Argument|Type|Description|
 |----|----|----|
 |channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -379,6 +415,10 @@ This function frees the memory for the group.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -410,6 +450,10 @@ This function retrieves the [System](https://www.fmod.com/docs/2.02/api/core-api
 |Argument|Type|Description|
 |----|----|----|
 |channel_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelGroup.|
+
+<br>
+
+ <br>
 
 <br>
 
