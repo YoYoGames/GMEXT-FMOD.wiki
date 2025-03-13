@@ -2,7 +2,7 @@
 
 # **Event Instance**
 
-> **FMOD Object:** [Studio::EventInstance](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html)
+> **FMOD Object:** [Studio::EventInstance](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html)
 
 <br />
 
@@ -58,7 +58,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_event_instance_start
 
-> **FMOD Function:** [Studio::EventInstance::start](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_start)
+> **FMOD Function:** [Studio::EventInstance::start](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_start)
 
 <br />
 
@@ -100,7 +100,7 @@ Generally it is a best practice to call [fmod_studio_event_instance_release](eve
 
 # fmod_studio_event_instance_stop
 
-> **FMOD Function:** [Studio::EventInstance::stop](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_stop)
+> **FMOD Function:** [Studio::EventInstance::stop](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_stop)
 
 <br />
 
@@ -139,7 +139,7 @@ This function stops playback.
 
 # fmod_studio_event_instance_get_playback_state
 
-> **FMOD Function:** [Studio::EventInstance::getPlaybackState](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getplaybackstate)
+> **FMOD Function:** [Studio::EventInstance::getPlaybackState](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getplaybackstate)
 
 <br />
 
@@ -179,7 +179,7 @@ If the instance is invalid, this will return `FMOD_STUDIO_PLAYBACK_STATE.STOPPED
 
 # fmod_studio_event_instance_set_paused
 
-> **FMOD Function:** [Studio::EventInstance::setPaused](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setpaused)
+> **FMOD Function:** [Studio::EventInstance::setPaused](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setpaused)
 
 <br />
 
@@ -218,7 +218,7 @@ This function sets the pause state of the EventInstance.
 
 # fmod_studio_event_instance_get_paused
 
-> **FMOD Function:** [Studio::EventInstance::getPaused](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getpaused)
+> **FMOD Function:** [Studio::EventInstance::getPaused](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getpaused)
 
 <br />
 
@@ -256,7 +256,7 @@ This function returns the pause state of the EventInstance (`true` if paused, ot
 
 # fmod_studio_event_instance_keyoff
 
-> **FMOD Function:** [Studio::EventInstance::keyOff](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_keyoff)
+> **FMOD Function:** [Studio::EventInstance::keyOff](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_keyoff)
 
 <br />
 
@@ -298,7 +298,7 @@ This results in `FMOD_RESULT.ERR_EVENT_NOTFOUND` (in the next call to [fmod_last
 
 # fmod_studio_event_instance_set_pitch
 
-> **FMOD Function:** [Studio::EventInstance::setPitch](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setpitch)
+> **FMOD Function:** [Studio::EventInstance::setPitch](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setpitch)
 
 <br />
 
@@ -339,7 +339,7 @@ The pitch multiplier is used to modulate the event instance's pitch. The pitch m
 
 # fmod_studio_event_instance_get_pitch
 
-> **FMOD Function:** [Studio::EventInstance::getPitch](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getpitch)
+> **FMOD Function:** [Studio::EventInstance::getPitch](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getpitch)
 
 <br />
 
@@ -377,7 +377,7 @@ This function retrieves the pitch multiplier assigned to the EventInstance.
 
 # fmod_studio_event_instance_set_property
 
-> **FMOD Function:** [Studio::EventInstance::setProperty](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setproperty)
+> **FMOD Function:** [Studio::EventInstance::setProperty](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setproperty)
 
 <br />
 
@@ -421,7 +421,7 @@ An FMOD spatializer or object spatializer may override the values set for `FMOD_
 
 # fmod_studio_event_instance_get_property
 
-> **FMOD Function:** [Studio::EventInstance::getProperty](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getproperty)
+> **FMOD Function:** [Studio::EventInstance::getProperty](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getproperty)
 
 <br />
 
@@ -462,7 +462,7 @@ A default [FMOD_STUDIO_EVENT_PROPERTY](constants#fmod_studio_event_property) val
 
 # fmod_studio_event_instance_set_timeline_position
 
-> **FMOD Function:** [Studio::EventInstance::setTimelinePosition](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_settimelineposition)
+> **FMOD Function:** [Studio::EventInstance::setTimelinePosition](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_settimelineposition)
 
 <br />
 
@@ -501,7 +501,7 @@ This function sets the timeline cursor position.
 
 # fmod_studio_event_instance_get_timeline_position
 
-> **FMOD Function:** [Studio::EventInstance::getTimelinePosition](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_gettimelineposition)
+> **FMOD Function:** [Studio::EventInstance::getTimelinePosition](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_gettimelineposition)
 
 <br />
 
@@ -539,7 +539,7 @@ This function retrieves the timeline cursor position.
 
 # fmod_studio_event_instance_set_volume
 
-> **FMOD Function:** [Studio::EventInstance::setVolume](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setvolume)
+> **FMOD Function:** [Studio::EventInstance::setVolume](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setvolume)
 
 <br />
 
@@ -580,7 +580,7 @@ This volume is applied as a scaling factor for the event volume. It does not ove
 
 # fmod_studio_event_instance_get_volume
 
-> **FMOD Function:** [Studio::EventInstance::getVolume](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getvolume)
+> **FMOD Function:** [Studio::EventInstance::getVolume](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getvolume)
 
 <br />
 
@@ -618,7 +618,7 @@ This function retrieves the volume level.
 
 # fmod_studio_event_instance_is_virtual
 
-> **FMOD Function:** [Studio::EventInstance::isVirtual](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_isvirtual)
+> **FMOD Function:** [Studio::EventInstance::isVirtual](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_isvirtual)
 
 <br />
 
@@ -656,7 +656,7 @@ This function checks whether an event instance has been virtualized due to the p
 
 # fmod_studio_event_instance_set_3d_attributes
 
-> **FMOD Function:** [Studio::EventInstance::set3DAttributes](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_set3dattributes)
+> **FMOD Function:** [Studio::EventInstance::set3DAttributes](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_set3dattributes)
 
 <br />
 
@@ -697,7 +697,7 @@ An event's 3D attributes specify its position, velocity and orientation. The 3D 
 
 # fmod_studio_event_instance_get_3d_attributes
 
-> **FMOD Function:** [Studio::EventInstance::get3DAttributes](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_get3dattributes)
+> **FMOD Function:** [Studio::EventInstance::get3DAttributes](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_get3dattributes)
 
 <br />
 
@@ -735,13 +735,13 @@ This function retrieves the 3D attributes struct for the given EventInstance.
 
 # fmod_studio_event_instance_set_listener_mask
 
-> **FMOD Function:** [Studio::EventInstance::setListenerMask](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setlistenermask)
+> **FMOD Function:** [Studio::EventInstance::setListenerMask](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setlistenermask)
 
 <br />
 
 This function sets the listener mask.
 
-The listener mask controls which listeners are considered when calculating 3D panning and the values of listener relative [automatic parameters](https://www.fmod.com/docs/2.02/api/glossary.html#automatic-parameter).
+The listener mask controls which listeners are considered when calculating 3D panning and the values of listener relative [automatic parameters](https://www.fmod.com/docs/2.03/api/glossary.html#automatic-parameter).
 
 To create the mask you must perform bitwise OR and shift operations, the basic form is `1 << listener_index` OR'd together with other required listener indices.
 For example to create a mask for listener index 0 and 2 the calculation would be `mask = (1 << 0) | (1 << 2)`, to include all listeners use the default mask of `0xFFFFFFFF`.
@@ -779,7 +779,7 @@ For example to create a mask for listener index 0 and 2 the calculation would be
 
 # fmod_studio_event_instance_get_listener_mask
 
-> **FMOD Function:** [Studio::EventInstance::getListenerMask](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getlistenermask)
+> **FMOD Function:** [Studio::EventInstance::getListenerMask](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getlistenermask)
 
 <br />
 
@@ -817,7 +817,7 @@ This function retrieves the listener mask.
 
 # fmod_studio_event_instance_get_min_max_distance
 
-> **FMOD Function:** [Studio::EventInstance::getMinMaxDistance](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getminmaxdistance)
+> **FMOD Function:** [Studio::EventInstance::getMinMaxDistance](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getminmaxdistance)
 
 <br />
 
@@ -855,7 +855,7 @@ This function retrieves the minimum and maximum distances for 3D attenuation as 
 
 # fmod_studio_event_instance_set_parameter_by_name
 
-> **FMOD Function:** [Studio::EventInstance::setParameterByName](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyname)
+> **FMOD Function:** [Studio::EventInstance::setParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyname)
 
 <br />
 
@@ -902,7 +902,7 @@ If the event has no parameter matching name then `FMOD_RESULT.ERR_EVENT_NOTFOUND
 
 # fmod_studio_event_instance_set_parameter_by_name_with_label
 
-> **FMOD Function:** [Studio::EventInstance::setParameterByNameWithLabel](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbynamewithlabel)
+> **FMOD Function:** [Studio::EventInstance::setParameterByNameWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbynamewithlabel)
 
 <br />
 
@@ -951,7 +951,7 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 # fmod_studio_event_instance_get_parameter_by_name
 
-> **FMOD Function:** [Studio::EventInstance::getParameterByName](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getparameterbyname)
+> **FMOD Function:** [Studio::EventInstance::getParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getparameterbyname)
 
 <br />
 
@@ -990,7 +990,7 @@ This function retrieves a parameter value by name.
 
 # fmod_studio_event_instance_set_parameter_by_id
 
-> **FMOD Function:** [Studio::EventInstance::setParameterByID](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyid)
+> **FMOD Function:** [Studio::EventInstance::setParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyid)
 
 <br />
 
@@ -1035,7 +1035,7 @@ If the specified parameter is read only, is an automatic parameter or is not of 
 
 # fmod_studio_event_instance_set_parameter_by_id_with_label
 
-> **FMOD Function:** [Studio::EventInstance::setParameterByIDWithLabel](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyidwithlabel)
+> **FMOD Function:** [Studio::EventInstance::setParameterByIDWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setparameterbyidwithlabel)
 
 <br />
 
@@ -1082,7 +1082,7 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 # fmod_studio_event_instance_get_parameter_by_id
 
-> **FMOD Function:** [Studio::EventInstance::getParameterByID](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getparameterbyid)
+> **FMOD Function:** [Studio::EventInstance::getParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getparameterbyid)
 
 <br />
 
@@ -1121,7 +1121,7 @@ This function retrieves a parameter value by unique identifier.
 
 # fmod_studio_event_instance_get_channel_group
 
-> **FMOD Function:** [Studio::EventInstance::getChannelGroup](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getchannelgroup)
+> **FMOD Function:** [Studio::EventInstance::getChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getchannelgroup)
 
 <br />
 
@@ -1161,7 +1161,7 @@ Until the event instance has been fully created this function will result in `FM
 
 # fmod_studio_event_instance_set_reverb_level
 
-> **FMOD Function:** [Studio::EventInstance::setReverbLevel](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setreverblevel)
+> **FMOD Function:** [Studio::EventInstance::setReverbLevel](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setreverblevel)
 
 <br />
 
@@ -1203,7 +1203,7 @@ This controls the send level for the signal from the event instance to a core re
 
 # fmod_studio_event_instance_get_reverb_level
 
-> **FMOD Function:** [Studio::EventInstance::getReverbLevel](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getreverblevel)
+> **FMOD Function:** [Studio::EventInstance::getReverbLevel](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getreverblevel)
 
 <br />
 
@@ -1242,7 +1242,7 @@ This function retrieves the core reverb send level.
 
 # fmod_studio_event_instance_get_cpu_usage
 
-> **FMOD Function:** [Studio::EventInstance::getCPUUsage](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getcpuusage)
+> **FMOD Function:** [Studio::EventInstance::getCPUUsage](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getcpuusage)
 
 <br />
 
@@ -1282,7 +1282,7 @@ This function retrieves the event CPU usage data.
 
 # fmod_studio_event_instance_get_memory_usage
 
-> **FMOD Function:** [Studio::EventInstance::getMemoryUsage](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getmemoryusage)
+> **FMOD Function:** [Studio::EventInstance::getMemoryUsage](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getmemoryusage)
 
 <br />
 
@@ -1322,7 +1322,7 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 # fmod_studio_event_instance_set_callback
 
-> **FMOD Function:** [Studio::EventInstance::setCallback](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setcallback)
+> **FMOD Function:** [Studio::EventInstance::setCallback](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setcallback)
 
 <br />
 
@@ -1385,11 +1385,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_studio_event_instance_set_user_data
 
-> **FMOD Function:** [Studio::EventInstance::setUserData](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_setuserdata)
+> **FMOD Function:** [Studio::EventInstance::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_setuserdata)
 
 <br />
 
-This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data) for an example of how to get and set user data.
+This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data) for an example of how to get and set user data.
 
 <br>
 
@@ -1424,7 +1424,7 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 # fmod_studio_event_instance_get_user_data
 
-> **FMOD Function:** [Studio::EventInstance::getUserData](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getuserdata)
+> **FMOD Function:** [Studio::EventInstance::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getuserdata)
 
 <br />
 
@@ -1464,7 +1464,7 @@ Returns `NaN` if no attached user data is found.
 
 # fmod_studio_event_instance_get_description
 
-> **FMOD Function:** [Studio::EventInstance::getDescription](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_getdescription)
+> **FMOD Function:** [Studio::EventInstance::getDescription](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_getdescription)
 
 <br />
 
@@ -1502,7 +1502,7 @@ This function retrieves a handle to the EventDescription for the given EventInst
 
 # fmod_studio_event_instance_release
 
-> **FMOD Function:** [Studio::EventInstance::release](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_release)
+> **FMOD Function:** [Studio::EventInstance::release](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_release)
 
 <br />
 
@@ -1542,7 +1542,7 @@ Generally it is a best practice to release event instances immediately after cal
 
 # fmod_studio_event_instance_is_valid
 
-> **FMOD Function:** [Studio::EventInstance::isValid](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html#studio_eventinstance_isvalid)
+> **FMOD Function:** [Studio::EventInstance::isValid](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#studio_eventinstance_isvalid)
 
 <br />
 

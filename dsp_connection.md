@@ -2,13 +2,13 @@
 
 # **DSP Connection**
 
-> **FMOD Object:** [DSPConnection](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html)
+> **FMOD Object:** [DSPConnection](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html)
 
 <br />
 
 This module holds the functionality related to Digital Signal Processor (DSP) Connections.
 
-See the [DSP Architecture Guide](https://www.fmod.com/docs/2.02/api/white-papers-dsp-architecture.html) for more information.
+See the [DSP Architecture Guide](https://www.fmod.com/docs/2.03/api/white-papers-dsp-architecture.html) for more information.
 
 ## Functions
 
@@ -32,7 +32,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_dsp_connection_set_mix
 
-> **FMOD Function:** [DSPConnection::setMix](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_setmix)
+> **FMOD Function:** [DSPConnection::setMix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setmix)
 
 <br />
 
@@ -71,7 +71,7 @@ This function sets the connection's volume scale.
 
 # fmod_dsp_connection_get_mix
 
-> **FMOD Function:** [DSPConnection::getMix](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_getmix)
+> **FMOD Function:** [DSPConnection::getMix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getmix)
 
 <br />
 
@@ -111,7 +111,7 @@ The function returns the volume scale applied to the input before being passed t
 
 # fmod_dsp_connection_set_mix_matrix
 
-> **FMOD Function:** [DSPConnection::setMixMatrix](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_setmixmatrix)
+> **FMOD Function:** [DSPConnection::setMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setmixmatrix)
 
 <br />
 
@@ -172,7 +172,7 @@ Example 5.1 unit matrix:
 
 # fmod_dsp_connection_get_mix_matrix
 
-> **FMOD Function:** [DSPConnection::getMixMatrix](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_getmixmatrix)
+> **FMOD Function:** [DSPConnection::getMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getmixmatrix)
 
 <br />
 
@@ -213,7 +213,7 @@ A matrix element is referenced from the incoming matrix data as `out_channel * i
 
 # fmod_dsp_connection_get_input
 
-> **FMOD Function:** [DSPConnection::getInput](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_getinput)
+> **FMOD Function:** [DSPConnection::getInput](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getinput)
 
 <br />
 
@@ -253,7 +253,7 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 # fmod_dsp_connection_get_output
 
-> **FMOD Function:** [DSPConnection::getOutput](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_getoutput)
+> **FMOD Function:** [DSPConnection::getOutput](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getoutput)
 
 <br />
 
@@ -293,7 +293,7 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 # fmod_dsp_connection_get_type
 
-> **FMOD Function:** [DSPConnection::getType](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_gettype)
+> **FMOD Function:** [DSPConnection::getType](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_gettype)
 
 <br />
 
@@ -331,7 +331,7 @@ This function retrieves the type of DSP connection between 2 DSP units.
 
 # fmod_dsp_connection_set_user_data
 
-> **FMOD Function:** [DSPConnection::setUserData](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_setuserdata)
+> **FMOD Function:** [DSPConnection::setUserData](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setuserdata)
 
 <br />
 
@@ -339,7 +339,7 @@ This function sets a floating-point user value associated with this object.
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -374,7 +374,7 @@ This function sets a floating-point user value associated with this object.
 
 # fmod_dsp_connection_get_user_data
 
-> **FMOD Function:** [DSPConnection::getUserData](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html#dspconnection_getuserdata)
+> **FMOD Function:** [DSPConnection::getUserData](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getuserdata)
 
 <br />
 
@@ -382,7 +382,7 @@ This function retrieves the floating-point user value associated with this objec
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -18,7 +18,7 @@ This section contains guides to get started with the FMOD extension.
 
 ## FMOD Core Modules
 
-This section lists the extension modules that belong under the FMOD [Core API](https://www.fmod.com/docs/2.02/api/core-api.html), along with a number of miscellaneous functions that don't fit elsewhere.
+This section lists the extension modules that belong under the FMOD [Core API](https://www.fmod.com/docs/2.03/api/core-api.html), along with a number of miscellaneous functions that don't fit elsewhere.
 
 * [System](system)
 * [Channel](channel)
@@ -34,7 +34,7 @@ This section lists the extension modules that belong under the FMOD [Core API](h
 
 ## FMOD Studio Modules
 
-This section lists the extension modules that belong under the FMOD [Studio API](https://www.fmod.com/docs/2.02/api/studio-api.html).
+This section lists the extension modules that belong under the FMOD [Studio API](https://www.fmod.com/docs/2.03/api/studio-api.html).
 
 * [Bank](bank)
 * [Bus](bus)

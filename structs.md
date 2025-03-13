@@ -7,8 +7,8 @@ This module contains the structs used by the FMOD extension.
 When a function of the FMOD extension returns multiple values, it returns them as a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) or as an [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm) of structs.
 This happens in two situations:
 
-* The original FMOD function returns multiple values through [Out](https://www.fmod.com/docs/2.02/api/glossary.html#documentation-conventions) parameters. The extension groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) of which you can access variables by name. For example: [fmod_system_get_record_driver_info](system#fmod_system_get_record_driver_info) returns a [FmodSystemRecordDriverInfo](structs#fmodsystemrecorddriverinfo).
-* The original FMOD function returns multiple values in an FMOD "struct". The extension also groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm), which has the same variables as the corresponding FMOD "struct". For example: [fmod_studio_system_get_sound_info](studio_system#fmod_studio_system_get_sound_info) returns a [FmodStudioSoundInfo](structs#fmodstudiosoundinfo), which maps to FMOD's [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_sound_info) struct.
+* The original FMOD function returns multiple values through [Out](https://www.fmod.com/docs/2.03/api/glossary.html#documentation-conventions) parameters. The extension groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) of which you can access variables by name. For example: [fmod_system_get_record_driver_info](system#fmod_system_get_record_driver_info) returns a [FmodSystemRecordDriverInfo](structs#fmodsystemrecorddriverinfo).
+* The original FMOD function returns multiple values in an FMOD "struct". The extension also groups these values into a [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm), which has the same variables as the corresponding FMOD "struct". For example: [fmod_studio_system_get_sound_info](studio_system#fmod_studio_system_get_sound_info) returns a [FmodStudioSoundInfo](structs#fmodstudiosoundinfo), which maps to FMOD's [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_sound_info) struct.
 
 The returned [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)s are not actually created using the constructor function of their type. They do, however, have identical variable names.
 
@@ -95,13 +95,13 @@ This module offers a collection of structs, which serve as custom data models fo
 
 # FmodVector
 
-> **FMOD Struct:** [FMOD_VECTOR](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_vector)
+> **FMOD Struct:** [FMOD_VECTOR](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_vector)
 
 This struct describes a vector in 3D space.
 
 > Important
 >
->  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
+>  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
 This struct is referenced by the following functions:
 
@@ -149,7 +149,7 @@ This struct is referenced by the following structs:
 
 # FmodCPUUsage
 
-> **FMOD Struct:** [FMOD_CPU_USAGE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_cpu_usage)
+> **FMOD Struct:** [FMOD_CPU_USAGE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_cpu_usage)
 
 This struct stores performance information for FMOD's Core API functionality.
 
@@ -248,7 +248,7 @@ This struct is referenced by the following functions:
 
 # FmodReverbProperties
 
-> **FMOD Struct:** [FMOD_REVERB_PROPERTIES](https://www.fmod.com/docs/2.02/api/core-api-system.html#fmod_reverb_properties)
+> **FMOD Struct:** [FMOD_REVERB_PROPERTIES](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_reverb_properties)
 
 This struct defines a reverb environment.
 
@@ -314,13 +314,13 @@ This struct is referenced by the following functions:
 
 # Fmod3DAttributes
 
-> **FMOD Struct:** [FMOD_3D_ATTRIBUTES](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_3d_attributes)
+> **FMOD Struct:** [FMOD_3D_ATTRIBUTES](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_3d_attributes)
 
 This structure describes a position, velocity and orientation.
 
 > Important
 >
->  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
+>  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
 This struct is referenced by the following functions:
 
@@ -371,7 +371,7 @@ This struct is referenced by the following functions:
 
 # FmodSystemCreateSoundExInfo
 
-> **FMOD Struct:** [FMOD_CREATESOUNDEXINFO](https://www.fmod.com/docs/2.02/api/core-api-system.html#fmod_createsoundexinfo)
+> **FMOD Struct:** [FMOD_CREATESOUNDEXINFO](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_createsoundexinfo)
 
 This struct holds additional options for creating a Sound.
 
@@ -405,7 +405,7 @@ This struct is referenced by the following structs:
 |channel_order|[FMOD_CHANNELORDER](constants#fmod_channelorder)|Custom ordering of speakers for this sound data.|
 |initial_seek_position|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The initial position to seek to for `FMOD_MODE.CREATESTREAM`.|
 |initial_seek_pos_type|[FMOD_TIMEUNIT](constants#fmod_timeunit)|The time units for `initial_seek_position`.|
-|ignore_set_filesystem|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore [System::setFileSystem](https://www.fmod.com/docs/2.02/api/core-api-system.html#system_setfilesystem) and `FMOD_CREATESOUNDEXINFO` file callbacks. Not implemented.|
+|ignore_set_filesystem|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Ignore [System::setFileSystem](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setfilesystem) and `FMOD_CREATESOUNDEXINFO` file callbacks. Not implemented.|
 |audio_queue_policy|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The hardware / software decoding policy for `FMOD_SOUND_TYPE.AUDIOQUEUE`, see `FMOD_AUDIOQUEUE_CODECPOLICY`.|
 |min_midi_granularity|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The mixer granularity for `FMOD_SOUND_TYPE.MIDI` sounds, smaller numbers give a more accurate reproduction at the cost of higher CPU usage.|
 |non_block_thread_id|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The thread index to execute `FMOD_MODE.NONBLOCKING` loads on for parallel Sound loading.|
@@ -418,7 +418,7 @@ This struct is referenced by the following structs:
 
 # FmodSystemAdvancedSettings
 
-> **FMOD Struct:** [FMOD_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.02/api/core-api-system.html#fmod_advancedsettings)
+> **FMOD Struct:** [FMOD_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_advancedsettings)
 
 This struct stores advanced configuration settings.
 
@@ -426,7 +426,7 @@ This is a structure to allow configuration of lesser used system level settings.
 
 Specifying one of the codec maximums will help determine the maximum CPU usage of playing `FMOD_MODE.CREATECOMPRESSEDSAMPLE` Sounds of that type as well as the memory requirements. Memory will be allocated for 'up front' (during [fmod_system_init](system#fmod_system_init)) if these values are specified as non zero. If any are zero, it allocates memory for the codec whenever a file of the type in question is loaded. So if `max_mpeg_codecs` is 0 for example, it will allocate memory for the MPEG codecs the first time an MP3 is loaded or an MP3 based .FSB file is loaded.
 
-Setting `dsp_buffer_pool_size` will pre-allocate memory for the FMOD DSP network. See [DSP architecture guide](https://www.fmod.com/docs/2.02/api/white-papers-dsp-architecture.html). By default 8 buffers are created up front. A large network might require more if the aim is to avoid real-time allocations from the FMOD mixer thread.
+Setting `dsp_buffer_pool_size` will pre-allocate memory for the FMOD DSP network. See [DSP architecture guide](https://www.fmod.com/docs/2.03/api/white-papers-dsp-architecture.html). By default 8 buffers are created up front. A large network might require more if the aim is to avoid real-time allocations from the FMOD mixer thread.
 
 This struct is referenced by the following functions:
 
@@ -445,14 +445,14 @@ This struct is referenced by the following functions:
 |max_fadpcm_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of FADPCM Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
 |max_pcm_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Deprecated.|
 |asio_num_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of elements in the `ASIOSpeakerList` on input, the number of elements in `ASIOChannelList` on output. A value in the range [0, [FMOD_MAX_CHANNEL_WIDTH](constants#fmod_max_channel_width)].|
-|vol0_virtual_vol|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.VOL0_BECOMES_VIRTUAL`, Channels with audibility below this will become virtual. See the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.|
+|vol0_virtual_vol|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.VOL0_BECOMES_VIRTUAL`, Channels with audibility below this will become virtual. See the [Virtual Voices](https://www.fmod.com/docs/2.03/api/white-papers-virtual-voices.html) guide for more information.|
 |default_decode_buffer_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with Streams, the default size of the double buffer. A value in the range [0, 30000].|
 |profile_port|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.PROFILE_ENABLE`, specify the port to listen on for connections by FMOD Studio or FMOD Profiler.|
-|geometry_max_fade_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Geometry](https://www.fmod.com/docs/2.02/api/core-api-geometry.html), the maximum time it takes for a [Channel](https://www.fmod.com/docs/2.02/api/core-api-channel.html) to fade to the new volume level when its occlusion changes.|
+|geometry_max_fade_time|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Geometry](https://www.fmod.com/docs/2.03/api/core-api-geometry.html), the maximum time it takes for a [Channel](https://www.fmod.com/docs/2.03/api/core-api-channel.html) to fade to the new volume level when its occlusion changes.|
 |distance_filter_center_freq|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with `FMOD_INIT.CHANNEL_DISTANCEFILTER`, the default center frequency for the distance filtering effect. A value in the range [10, 22050].|
-|reverb_3d_instance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Reverb3D](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html), selects which global reverb instance to use. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
-|dsp_buffer_pool_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `buffer_length` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_speakermode)). i.e. 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32kB.|
-|resampler_method|[FMOD_DSP_RESAMPLER](constants#fmod_dsp_resampler)|The resampling method used by [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html).|
+|reverb_3d_instance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|For use with [Reverb3D](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html), selects which global reverb instance to use. A value in the range [0, [FMOD_REVERB_MAXINSTANCES](constants#fmod_reverb_maxinstances)].|
+|dsp_buffer_pool_size|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of intermediate mixing buffers in the 'DSP buffer pool'. Each buffer in bytes will be `buffer_length` (See [fmod_system_get_dsp_buffer_size](system#fmod_system_get_dsp_buffer_size)) * sizeof(float) * output mode speaker count (See [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_speakermode)). i.e. 7.1 @ 1024 DSP block size = 1024 * 4 * 8 = 32kB.|
+|resampler_method|[FMOD_DSP_RESAMPLER](constants#fmod_dsp_resampler)|The resampling method used by [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html).|
 |random_seed|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The seed value to initialize the internal random number generator.|
 |max_convolution_threads|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of CPU threads to use for `FMOD_DSP_TYPE.CONVOLUTIONREVERB` effect. 1 = effect is entirely processed inside the `FMOD_THREAD_TYPE.MIXER` thread. 2 and 3 offloads different parts of the convolution processing into different threads (`FMOD_THREAD_TYPE.CONVOLUTION1` and `FMOD_THREAD_TYPE.CONVOLUTION2` to increase throughput. A value in the range [0, 3].|
 |max_opus_codecs|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of Opus Sounds created as `FMOD_MODE.CREATECOMPRESSEDSAMPLE`. A value in the range [0, 256].|
@@ -598,9 +598,9 @@ This struct is referenced by the following functions:
 
 # FmodSystemChannelsPlaying
 
-This struct holds information on the number of playing [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html).
+This struct holds information on the number of playing [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html).
 
-For differences between real and virtual voices see the [Virtual Voices](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html) guide for more information.
+For differences between real and virtual voices see the [Virtual Voices](https://www.fmod.com/docs/2.03/api/white-papers-virtual-voices.html) guide for more information.
 
 This struct is referenced by the following functions:
 
@@ -722,8 +722,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|pos|[FmodVector](structs#fmodvector)|The position in 3D space used for panning and attenuation. Expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
-|vel|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler. Expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units) per second.|
+|pos|[FmodVector](structs#fmodvector)|The position in 3D space used for panning and attenuation. Expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units).|
+|vel|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler. Expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units) per second.|
 
 <br>
 
@@ -765,8 +765,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|min_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [0, `infinity`]. Default is 1.|
-|max_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units). A value in the range [`min_dist`, `infinity`]. Default is 1.|
+|min_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation begins, expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units). A value in the range [0, `infinity`]. Default is 1.|
+|max_dist|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the source where attenuation ends, expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units). A value in the range [`min_dist`, `infinity`]. Default is 1.|
 
 <br>
 
@@ -823,7 +823,7 @@ This struct is referenced by the following functions:
 
 # FmodControlDSPClock
 
-This struct holds the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock values at a point in time.
+This struct holds the [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock values at a point in time.
 
 This struct is referenced by the following functions:
 
@@ -854,7 +854,7 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|[DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) to audibly start playing sound at, expressed in samples.|
+|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|[DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html) to audibly start playing sound at, expressed in samples.|
 |dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|DSP clock of the parent ChannelGroup to audibly stop playing sound at, expressed in samples.|
 |stop_channels|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|True: When `dspclock_end` is reached, behaves like [fmod_channel_control_stop](channel_control#fmod_channel_control_stop) has been called.<br>False: When `dspclock_end` is reached, behaves like [fmod_channel_control_set_paused](channel_control#fmod_channel_control_set_paused) has been called, a subsequent `dspclock_start` allows it to resume.|
 
@@ -877,7 +877,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |num_points|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of fade points.|
-|point_dsp_clock|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|An array of [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock values that represent the fade point times. Expressed in samples.|
+|point_dsp_clock|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|An array of [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock values that represent the fade point times. Expressed in samples.|
 |point_volume|[Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|An array of volume levels that represent the fade point values.|
 
 <br>
@@ -900,7 +900,7 @@ This struct is referenced by the following functions:
 |Member|Type|Description|
 |----|----|----|
 |dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The DSP unit at a specific index in a DSP's input list.|
-|dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSPConnection](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html) through which the two are connected.|
+|dsp_connection_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSPConnection](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html) through which the two are connected.|
 
 <br>
 
@@ -933,7 +933,7 @@ This struct is referenced by the following functions:
 
 # FmodDSPMeteringInfo
 
-> **FMOD Struct:** [FMOD_DSP_METERING_INFO](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_metering_info)
+> **FMOD Struct:** [FMOD_DSP_METERING_INFO](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_metering_info)
 
 This struct stores DSP metering information.
 
@@ -979,7 +979,7 @@ This struct is referenced by the following functions:
 
 # FmodDSPMeteringEnableInfo
 
-This struct holds information on whether input/output signal metering is enabled for a given [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html).
+This struct holds information on whether input/output signal metering is enabled for a given [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html).
 
 This struct is referenced by the following functions:
 
@@ -1070,7 +1070,7 @@ This struct is referenced by the following functions:
 
 # FmodDspParameterDesc
 
-> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_desc)
+> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_parameter_desc)
 
 This struct is a base structure for DSP parameter descriptions.
 
@@ -1082,7 +1082,7 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter type ([FMOD_DSP_PARAMETER_TYPE](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_type)).|
+|type|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The parameter type ([FMOD_DSP_PARAMETER_TYPE](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_parameter_type)).|
 |name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The parameter name.|
 |label|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The unit type label.|
 |description|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The description of the parameter.|
@@ -1098,7 +1098,7 @@ This struct is referenced by the following functions:
 
 # FmodDspParameterDescValue
 
-> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC_*](https://www.fmod.com/docs/2.02/api/plugin-api-dsp.html#fmod_dsp_parameter_desc_bool)
+> **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC_*](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_parameter_desc_bool)
 
 This struct stores a parameter description.
 
@@ -1167,7 +1167,7 @@ This struct is referenced by the following functions:
 
 This struct stores the 3D attributes of a reverb sphere.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 This struct is referenced by the following functions:
 
@@ -1189,7 +1189,7 @@ This struct is referenced by the following functions:
 
 # FmodSoundFormat
 
-This struct stores format information about a [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html).
+This struct stores format information about a [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html).
 
 This struct is referenced by the following functions:
 
@@ -1212,7 +1212,7 @@ This struct is referenced by the following functions:
 
 # FmodSoundNumTags
 
-This struct stores the number of metadata tags of a particular [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html).
+This struct stores the number of metadata tags of a particular [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html).
 
 > [!NOTE]
 >
@@ -1237,7 +1237,7 @@ This struct is referenced by the following functions:
 
 # FmodSoundTag
 
-> **FMOD Struct:** [FMOD_TAG](https://www.fmod.com/docs/2.02/api/core-api-sound.html#fmod_tag)
+> **FMOD Struct:** [FMOD_TAG](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_tag)
 
 This struct holds tag data / metadata description.
 
@@ -1349,7 +1349,7 @@ This struct is referenced by the following functions:
 
 # FmodSyncPoint
 
-> **FMOD Struct:** [FMOD_SYNCPOINT](https://www.fmod.com/docs/2.02/api/core-api-common.html#fmod_syncpoint)
+> **FMOD Struct:** [FMOD_SYNCPOINT](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_syncpoint)
 
 This struct stores information about a sync point.
 
@@ -1373,7 +1373,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioMemoryUsage
 
-> **FMOD Struct:** [FMOD_STUDIO_MEMORY_USAGE](https://www.fmod.com/docs/2.02/api/studio-api-common.html#fmod_studio_memory_usage)
+> **FMOD Struct:** [FMOD_STUDIO_MEMORY_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_memory_usage)
 
 This struct stores FMOD Studio memory usage statistics.
 
@@ -1407,7 +1407,7 @@ This struct stores an FMOD Studio parameter value.
 
 > [!NOTE]
 >
->  [Automatic parameters](https://www.fmod.com/docs/2.02/api/glossary.html#automatic-parameter) always return value as 0 since they can never have their value set from the public API.
+>  [Automatic parameters](https://www.fmod.com/docs/2.03/api/glossary.html#automatic-parameter) always return value as 0 since they can never have their value set from the public API.
 
 > [!NOTE]
 >
@@ -1435,7 +1435,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioParameterId
 
-> **FMOD Struct:** [FMOD_STUDIO_PARAMETER_ID](https://www.fmod.com/docs/2.02/api/studio-api-common.html#fmod_studio_parameter_id)
+> **FMOD Struct:** [FMOD_STUDIO_PARAMETER_ID](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_id)
 
 This struct holds an event parameter identifier.
 
@@ -1492,7 +1492,7 @@ This struct is referenced by the following functions:
 
 # FmodCommandReplayCommandInfo
 
-> **FMOD Struct:** [FMOD_STUDIO_COMMAND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#fmod_studio_command_info)
+> **FMOD Struct:** [FMOD_STUDIO_COMMAND_INFO](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#fmod_studio_command_info)
 
 This struct describes a command replay command.
 
@@ -1570,7 +1570,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioBufferInfo
 
-> **FMOD Struct:** [FMOD_STUDIO_BUFFER_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_buffer_info)
+> **FMOD Struct:** [FMOD_STUDIO_BUFFER_INFO](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_buffer_info)
 
 This struct stores information for a single buffer in FMOD Studio.
 
@@ -1596,7 +1596,7 @@ This struct is referenced by the following structs:
 
 # FmodStudioBufferUsage
 
-> **FMOD Struct:** [FMOD_STUDIO_BUFFER_USAGE](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_buffer_usage)
+> **FMOD Struct:** [FMOD_STUDIO_BUFFER_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_buffer_usage)
 
 This struct stores information for FMOD Studio buffer usage.
 
@@ -1619,7 +1619,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioCPUUsage
 
-> **FMOD Struct:** [FMOD_STUDIO_CPU_USAGE](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_cpu_usage)
+> **FMOD Struct:** [FMOD_STUDIO_CPU_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_cpu_usage)
 
 This struct stores performance information for Studio API functionality.
 
@@ -1642,7 +1642,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioSoundInfo
 
-> **FMOD Struct:** [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_sound_info)
+> **FMOD Struct:** [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_sound_info)
 
 This struct describes a sound in the audio table.
 
@@ -1677,8 +1677,8 @@ This struct is referenced by the following functions:
 
 |Member|Type|Description|
 |----|----|----|
-|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [Path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) to an object.|
-|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) of an object.|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [Path](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) to an object.|
+|guid|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [GUID](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) of an object.|
 
 <br>
 
@@ -1688,7 +1688,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioParameterDescription
 
-> **FMOD Struct:** [FMOD_STUDIO_PARAMETER_DESCRIPTION](https://www.fmod.com/docs/2.02/api/studio-api-common.html#fmod_studio_parameter_description)
+> **FMOD Struct:** [FMOD_STUDIO_PARAMETER_DESCRIPTION](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_description)
 
 This struct describes an event parameter.
 
@@ -1722,7 +1722,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioUserProperty
 
-> **FMOD Struct:** [FMOD_STUDIO_USER_PROPERTY](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#fmod_studio_user_property)
+> **FMOD Struct:** [FMOD_STUDIO_USER_PROPERTY](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#fmod_studio_user_property)
 
 This struct describes a user property object.
 
@@ -1750,7 +1750,7 @@ This struct is referenced by the following functions:
 
 # FmodStudioAdvancedSettings
 
-> **FMOD Struct:** [FMOD_STUDIO_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.02/api/studio-api-system.html#fmod_studio_advancedsettings)
+> **FMOD Struct:** [FMOD_STUDIO_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_advancedsettings)
 
 This struct describes a Studio advanced settings object.
 

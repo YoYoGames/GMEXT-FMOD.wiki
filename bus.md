@@ -2,7 +2,7 @@
 
 # **Bus**
 
-> **FMOD Object:** [Studio::Bus](https://www.fmod.com/docs/2.02/api/studio-api-bus.html)
+> **FMOD Object:** [Studio::Bus](https://www.fmod.com/docs/2.03/api/studio-api-bus.html)
 
 <br />
 
@@ -38,7 +38,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_bus_set_paused
 
-> **FMOD Function:** [Studio::Bus::setPaused](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_setpaused)
+> **FMOD Function:** [Studio::Bus::setPaused](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setpaused)
 
 <br />
 
@@ -79,7 +79,7 @@ An individual pause state is kept for each bus. Pausing a bus will override the 
 
 # fmod_studio_bus_get_paused
 
-> **FMOD Function:** [Studio::Bus::getPaused](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getpaused)
+> **FMOD Function:** [Studio::Bus::getPaused](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getpaused)
 
 <br />
 
@@ -117,7 +117,7 @@ This function retrieves the pause state of the given bus, returning `true` if pa
 
 # fmod_studio_bus_stop_all_events
 
-> **FMOD Function:** [Studio::Bus::stopAllEvents](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_stopallevents)
+> **FMOD Function:** [Studio::Bus::stopAllEvents](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_stopallevents)
 
 <br />
 
@@ -156,7 +156,7 @@ This function stops all event instances that are routed into the bus. You pass i
 
 # fmod_studio_bus_set_volume
 
-> **FMOD Function:** [Studio::Bus::setVolume](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_setvolume)
+> **FMOD Function:** [Studio::Bus::setVolume](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setvolume)
 
 <br />
 
@@ -197,7 +197,7 @@ This volume is applied as a scaling factor to the volume level set in FMOD Studi
 
 # fmod_studio_bus_get_volume
 
-> **FMOD Function:** [Studio::Bus::getVolume](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getvolume)
+> **FMOD Function:** [Studio::Bus::getVolume](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getvolume)
 
 <br />
 
@@ -235,7 +235,7 @@ This function retrieves the volume level of the bus.
 
 # fmod_studio_bus_set_mute
 
-> **FMOD Function:** [Studio::Bus::setMute](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_setmute)
+> **FMOD Function:** [Studio::Bus::setMute](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setmute)
 
 <br />
 
@@ -278,7 +278,7 @@ An individual mute state is kept for each bus. Muting a bus will override the mu
 
 # fmod_studio_bus_get_mute
 
-> **FMOD Function:** [Studio::Bus::getMute](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getmute)
+> **FMOD Function:** [Studio::Bus::getMute](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getmute)
 
 <br />
 
@@ -316,7 +316,7 @@ This function retrieves the mute state. This will be `true` if muted and `false`
 
 # fmod_studio_bus_set_port_index
 
-> **FMOD Function:** [Studio::Bus::setPortIndex](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_setportindex)
+> **FMOD Function:** [Studio::Bus::setPortIndex](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setportindex)
 
 <br />
 
@@ -361,7 +361,7 @@ This function may be called at any time after a bank containing the bus has been
 
 # fmod_studio_bus_get_port_index
 
-> **FMOD Function:** [Studio::Bus::getPortIndex](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getportindex)
+> **FMOD Function:** [Studio::Bus::getPortIndex](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getportindex)
 
 <br />
 
@@ -399,13 +399,13 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 
 # fmod_studio_bus_get_channel_group
 
-> **FMOD Function:** [Studio::Bus::getChannelGroup](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getchannelgroup)
+> **FMOD Function:** [Studio::Bus::getChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getchannelgroup)
 
 <br />
 
 This function retrieves the core ChannelGroup.
 
-By default the ChannelGroup will only exist when it is needed; see [Signal Paths](https://www.fmod.com/docs/2.02/api/studio-guide.html#signal-paths) for details. If the ChannelGroup does not exist, the next call to [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_STUDIO_NOT_LOADED`.
+By default the ChannelGroup will only exist when it is needed; see [Signal Paths](https://www.fmod.com/docs/2.03/api/studio-guide.html#signal-paths) for details. If the ChannelGroup does not exist, the next call to [fmod_last_result](misc#fmod_last_result) will return `FMOD_RESULT.ERR_STUDIO_NOT_LOADED`.
 
 <br>
 
@@ -439,13 +439,13 @@ By default the ChannelGroup will only exist when it is needed; see [Signal Paths
 
 # fmod_studio_bus_lock_channel_group
 
-> **FMOD Function:** [Studio::Bus::lockChannelGroup](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_lockchannelgroup)
+> **FMOD Function:** [Studio::Bus::lockChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_lockchannelgroup)
 
 <br />
 
 This function locks the core ChannelGroup.
 
-This forces the system to create the ChannelGroup and keep it available until [fmod_studio_bus_unlock_channel_group](bus#fmod_studio_bus_unlock_channel_group) is called. See [Signal Paths](https://www.fmod.com/docs/2.02/api/studio-guide.html#signal-paths) for details.
+This forces the system to create the ChannelGroup and keep it available until [fmod_studio_bus_unlock_channel_group](bus#fmod_studio_bus_unlock_channel_group) is called. See [Signal Paths](https://www.fmod.com/docs/2.03/api/studio-guide.html#signal-paths) for details.
 
 The ChannelGroup may not be available immediately after calling this function. When Studio has been initialized in asynchronous mode, the ChannelGroup will not be created until the command has been executed in the async thread. When Studio has been initialized with `FMOD_STUDIO_INIT.SYNCHRONOUS_UPDATE`, the ChannelGroup will be created in the next [fmod_studio_system_update](studio_system#fmod_studio_system_update) call.
 
@@ -483,13 +483,13 @@ You can call [fmod_studio_system_flush_commands](studio_system#fmod_studio_syste
 
 # fmod_studio_bus_unlock_channel_group
 
-> **FMOD Function:** [Studio::Bus::unlockChannelGroup](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_unlockchannelgroup)
+> **FMOD Function:** [Studio::Bus::unlockChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_unlockchannelgroup)
 
 <br />
 
 This function unlocks the core ChannelGroup.
 
-This allows the system to destroy the ChannelGroup when it is not needed. See [Signal Paths](https://www.fmod.com/docs/2.02/api/studio-guide.html#signal-paths) for details.
+This allows the system to destroy the ChannelGroup when it is not needed. See [Signal Paths](https://www.fmod.com/docs/2.03/api/studio-guide.html#signal-paths) for details.
 
 <br>
 
@@ -523,7 +523,7 @@ This allows the system to destroy the ChannelGroup when it is not needed. See [S
 
 # fmod_studio_bus_get_cpu_usage
 
-> **FMOD Function:** [Studio::Bus::getCPUUsage](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getcpuusage)
+> **FMOD Function:** [Studio::Bus::getCPUUsage](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getcpuusage)
 
 <br />
 
@@ -563,7 +563,7 @@ This function retrieves the bus CPU usage data.
 
 # fmod_studio_bus_get_memory_usage
 
-> **FMOD Function:** [Studio::Bus::getMemoryUsage](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getmemoryusage)
+> **FMOD Function:** [Studio::Bus::getMemoryUsage](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getmemoryusage)
 
 <br />
 
@@ -603,7 +603,7 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 # fmod_studio_bus_get_id
 
-> **FMOD Function:** [Studio::Bus::getID](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getid)
+> **FMOD Function:** [Studio::Bus::getID](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getid)
 
 <br />
 
@@ -641,7 +641,7 @@ This function retrieves the GUID of the given bus.
 
 # fmod_studio_bus_get_path
 
-> **FMOD Function:** [Studio::Bus::getPath](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_getpath)
+> **FMOD Function:** [Studio::Bus::getPath](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getpath)
 
 <br />
 
@@ -681,7 +681,7 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 # fmod_studio_bus_is_valid
 
-> **FMOD Function:** [Studio::Bus::isValid](https://www.fmod.com/docs/2.02/api/studio-api-bus.html#studio_bus_isvalid)
+> **FMOD Function:** [Studio::Bus::isValid](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_isvalid)
 
 <br />
 

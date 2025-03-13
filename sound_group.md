@@ -2,7 +2,7 @@
 
 # **Sound Group**
 
-> **FMOD Object:** [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html)
+> **FMOD Object:** [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html)
 
 <br />
 
@@ -38,7 +38,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_sound_group_set_max_audible
 
-> **FMOD Function:** [SoundGroup::setMaxAudible](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_setmaxaudible)
+> **FMOD Function:** [SoundGroup::setMaxAudible](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_setmaxaudible)
 
 <br />
 
@@ -82,7 +82,7 @@ Use [fmod_sound_group_set_max_audible_behavior](sound_group#fmod_sound_group_set
 
 # fmod_sound_group_get_max_audible
 
-> **FMOD Function:** [SoundGroup::getMaxAudible](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getmaxaudible)
+> **FMOD Function:** [SoundGroup::getMaxAudible](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getmaxaudible)
 
 <br />
 
@@ -120,7 +120,7 @@ This function retrieves the maximum number of playbacks to be audible at once in
 
 # fmod_sound_group_set_max_audible_behavior
 
-> **FMOD Function:** [SoundGroup::setMaxAudibleBehavior](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_setmaxaudiblebehavior)
+> **FMOD Function:** [SoundGroup::setMaxAudibleBehavior](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_setmaxaudiblebehavior)
 
 <br />
 
@@ -137,7 +137,7 @@ This function changes the way the sound playback behaves when too many sounds ar
 |Argument|Type|Description|
 |----|----|----|
 |sound_group_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a SoundGroup.|
-|behavior|[FMOD_SOUNDGROUP_BEHAVIOR](constants#fmod_soundgroup_behavior)|The [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html)'s max playbacks behavior. The default is `FMOD_SOUNDGROUP_BEHAVIOR.FAIL`.|
+|behavior|[FMOD_SOUNDGROUP_BEHAVIOR](constants#fmod_soundgroup_behavior)|The [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html)'s max playbacks behavior. The default is `FMOD_SOUNDGROUP_BEHAVIOR.FAIL`.|
 
 <br>
 
@@ -159,7 +159,7 @@ This function changes the way the sound playback behaves when too many sounds ar
 
 # fmod_sound_group_get_max_audible_behavior
 
-> **FMOD Function:** [SoundGroup::getMaxAudibleBehavior](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getmaxaudiblebehavior)
+> **FMOD Function:** [SoundGroup::getMaxAudibleBehavior](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getmaxaudiblebehavior)
 
 <br />
 
@@ -197,7 +197,7 @@ This function retrieves the current max audible behavior.
 
 # fmod_sound_group_set_mute_fade_speed
 
-> **FMOD Function:** [SoundGroup::setMuteFadeSpeed](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_setmutefadespeed)
+> **FMOD Function:** [SoundGroup::setMuteFadeSpeed](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_setmutefadespeed)
 
 <br />
 
@@ -205,7 +205,7 @@ This function sets a mute fade time.
 
 If a mode besides `FMOD_SOUNDGROUP_BEHAVIOR.MUTE` is used, the fade speed is ignored.
 
-When more sounds are playing in a SoundGroup than are specified with [fmod_sound_group_set_max_audible](sound_group#fmod_sound_group_set_max_audible), the least important [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html) (i.e. lowest priority / lowest audible volume due to 3D position, volume, etc.) will fade to silence if `FMOD_SOUNDGROUP_BEHAVIOR.MUTE` is used, and any previous sounds that were silent because of this rule will fade in if they are more important.
+When more sounds are playing in a SoundGroup than are specified with [fmod_sound_group_set_max_audible](sound_group#fmod_sound_group_set_max_audible), the least important [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html) (i.e. lowest priority / lowest audible volume due to 3D position, volume, etc.) will fade to silence if `FMOD_SOUNDGROUP_BEHAVIOR.MUTE` is used, and any previous sounds that were silent because of this rule will fade in if they are more important.
 
 <br>
 
@@ -240,7 +240,7 @@ When more sounds are playing in a SoundGroup than are specified with [fmod_sound
 
 # fmod_sound_group_get_mute_fade_speed
 
-> **FMOD Function:** [SoundGroup::getMuteFadeSpeed](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getmutefadespeed)
+> **FMOD Function:** [SoundGroup::getMuteFadeSpeed](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getmutefadespeed)
 
 <br />
 
@@ -278,7 +278,7 @@ This function retrieves the current mute fade time, in seconds.
 
 # fmod_sound_group_set_volume
 
-> **FMOD Function:** [SoundGroup::setVolume](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_setvolume)
+> **FMOD Function:** [SoundGroup::setVolume](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_setvolume)
 
 <br />
 
@@ -286,7 +286,7 @@ This function sets the volume of the sound group.
 
 > [!NOTE]
 >
->  This scales the volume of all [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) playing [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) in this [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
+>  This scales the volume of all [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html) playing [Sounds](https://www.fmod.com/docs/2.03/api/core-api-sound.html) in this [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html).
 
 <br>
 
@@ -320,7 +320,7 @@ This function sets the volume of the sound group.
 
 # fmod_sound_group_get_volume
 
-> **FMOD Function:** [SoundGroup::getVolume](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getvolume)
+> **FMOD Function:** [SoundGroup::getVolume](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getvolume)
 
 <br />
 
@@ -358,11 +358,11 @@ This function retrieves the volume level of the sound group.
 
 # fmod_sound_group_get_num_sounds
 
-> **FMOD Function:** [SoundGroup::getNumSounds](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getnumsounds)
+> **FMOD Function:** [SoundGroup::getNumSounds](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getnumsounds)
 
 <br />
 
-This function retrieves the current number of [Sounds](https://www.fmod.com/docs/2.02/api/core-api-sound.html) in this SoundGroup.
+This function retrieves the current number of [Sounds](https://www.fmod.com/docs/2.03/api/core-api-sound.html) in this SoundGroup.
 
 <br>
 
@@ -396,7 +396,7 @@ This function retrieves the current number of [Sounds](https://www.fmod.com/docs
 
 # fmod_sound_group_get_sound
 
-> **FMOD Function:** [SoundGroup::getSound](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getsound)
+> **FMOD Function:** [SoundGroup::getSound](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getsound)
 
 <br />
 
@@ -404,7 +404,7 @@ This function retrieves a sound.
 
 > [!NOTE]
 >
->  Use [fmod_sound_group_get_num_sounds](sound_group#fmod_sound_group_get_num_sounds) in conjunction with this function to enumerate all sounds in a [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
+>  Use [fmod_sound_group_get_num_sounds](sound_group#fmod_sound_group_get_num_sounds) in conjunction with this function to enumerate all sounds in a [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html).
 
 <br>
 
@@ -439,13 +439,13 @@ This function retrieves a sound.
 
 # fmod_sound_group_get_num_playing
 
-> **FMOD Function:** [SoundGroup::getNumPlaying](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getnumplaying)
+> **FMOD Function:** [SoundGroup::getNumPlaying](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getnumplaying)
 
 <br />
 
-This function retrieves the number of currently playing [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) for the [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
+This function retrieves the number of currently playing [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html) for the [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html).
 
-The function returns the number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html) playing. If the [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html) only has one [Sound](https://www.fmod.com/docs/2.02/api/core-api-sound.html), and that Sound is playing twice, the figure returned will be two.
+The function returns the number of [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html) playing. If the [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html) only has one [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html), and that Sound is playing twice, the figure returned will be two.
 
 <br>
 
@@ -479,7 +479,7 @@ The function returns the number of [Channels](https://www.fmod.com/docs/2.02/api
 
 # fmod_sound_group_stop
 
-> **FMOD Function:** [SoundGroup::stop](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_stop)
+> **FMOD Function:** [SoundGroup::stop](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_stop)
 
 <br />
 
@@ -517,7 +517,7 @@ This function stops all sounds within this sound group.
 
 # fmod_sound_group_get_name
 
-> **FMOD Function:** [SoundGroup::getName](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getname)
+> **FMOD Function:** [SoundGroup::getName](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getname)
 
 <br />
 
@@ -555,7 +555,7 @@ This function retrieves the name of the sound group.
 
 # fmod_sound_group_release
 
-> **FMOD Function:** [SoundGroup::release](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_release)
+> **FMOD Function:** [SoundGroup::release](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_release)
 
 <br />
 
@@ -563,7 +563,7 @@ This function releases a soundgroup object and returns all sounds back to the ma
 
 > Important
 >
->  You cannot release the master [SoundGroup](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html).
+>  You cannot release the master [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html).
 
 <br>
 
@@ -597,7 +597,7 @@ This function releases a soundgroup object and returns all sounds back to the ma
 
 # fmod_sound_group_get_system_object
 
-> **FMOD Function:** [SoundGroup::getSystemObject](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getsystemobject)
+> **FMOD Function:** [SoundGroup::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getsystemobject)
 
 <br />
 
@@ -635,7 +635,7 @@ This function retrieves the parent System object.
 
 # fmod_sound_group_set_user_data
 
-> **FMOD Function:** [SoundGroup::setUserData](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_setuserdata)
+> **FMOD Function:** [SoundGroup::setUserData](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_setuserdata)
 
 <br />
 
@@ -643,7 +643,7 @@ This function sets a floating-point user value associated with this object.
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -678,7 +678,7 @@ This function sets a floating-point user value associated with this object.
 
 # fmod_sound_group_get_user_data
 
-> **FMOD Function:** [SoundGroup::getUserData](https://www.fmod.com/docs/2.02/api/core-api-soundgroup.html#soundgroup_getuserdata)
+> **FMOD Function:** [SoundGroup::getUserData](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#soundgroup_getuserdata)
 
 <br />
 
@@ -686,7 +686,7 @@ This function retrieves a user value associated with this object, as set with an
 
 > [!NOTE]
 >
->  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -2,7 +2,7 @@
 
 # **Channel Control**
 
-> **FMOD Object:** [ChannelControl](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html)
+> **FMOD Object:** [ChannelControl](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html)
 
 <br />
 
@@ -82,7 +82,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_channel_control_is_playing
 
-> **FMOD Function:** [ChannelControl::isPlaying](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_isplaying)
+> **FMOD Function:** [ChannelControl::isPlaying](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_isplaying)
 
 <br />
 
@@ -128,7 +128,7 @@ This function retrieves the playing state.
 
 # fmod_channel_control_stop
 
-> **FMOD Function:** [ChannelControl::stop](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_stop)
+> **FMOD Function:** [ChannelControl::stop](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_stop)
 
 <br />
 
@@ -172,7 +172,7 @@ This will free up internal resources for reuse by the virtual voice system.
 
 # fmod_channel_control_set_paused
 
-> **FMOD Function:** [ChannelControl::setPaused](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setpaused)
+> **FMOD Function:** [ChannelControl::setPaused](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setpaused)
 
 <br />
 
@@ -217,7 +217,7 @@ Pause halts playback which effectively freezes [fmod_channel_get_position](chann
 
 # fmod_channel_control_get_paused
 
-> **FMOD Function:** [ChannelControl::getPaused](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getpaused)
+> **FMOD Function:** [ChannelControl::getPaused](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getpaused)
 
 <br />
 
@@ -259,7 +259,7 @@ This function retrieves the paused state.
 
 # fmod_channel_control_set_mode
 
-> **FMOD Function:** [ChannelControl::setMode](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setmode)
+> **FMOD Function:** [ChannelControl::setMode](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setmode)
 
 <br />
 
@@ -321,7 +321,7 @@ If `FMOD_MODE.3D_IGNOREGEOMETRY` or `FMOD_MODE.VIRTUAL_PLAYFROMSTART` is not spe
 
 # fmod_channel_control_get_mode
 
-> **FMOD Function:** [ChannelControl::getMode](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getmode)
+> **FMOD Function:** [ChannelControl::getMode](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getmode)
 
 <br />
 
@@ -361,7 +361,7 @@ You can test the playback mode bitfield against a specific [FMOD_MODE](constants
 
 # fmod_channel_control_set_pitch
 
-> **FMOD Function:** [ChannelControl::setPitch](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setpitch)
+> **FMOD Function:** [ChannelControl::setPitch](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setpitch)
 
 <br />
 
@@ -406,7 +406,7 @@ It scales the playback frequency of a Channel or if issued on a ChannelGroup it 
 
 # fmod_channel_control_get_pitch
 
-> **FMOD Function:** [ChannelControl::getPitch](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getpitch)
+> **FMOD Function:** [ChannelControl::getPitch](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getpitch)
 
 <br />
 
@@ -450,7 +450,7 @@ The pitch is a value where 0.5 represents half pitch (one octave down), 1 repres
 
 # fmod_channel_control_get_audibility
 
-> **FMOD Function:** [ChannelControl::getAudibility](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getaudibility)
+> **FMOD Function:** [ChannelControl::getAudibility](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getaudibility)
 
 <br />
 
@@ -462,7 +462,7 @@ While this does not represent the actual waveform, Channels playing FSB files wi
 
 This value is used to determine which Channels should be audible and which Channels to virtualize when resources are limited.
 
-See the FMOD [Virtual Voice System](https://www.fmod.com/docs/2.02/api/white-papers-virtual-voices.html#audibility-calculation) white paper for more details about how audibility is calculated.
+See the FMOD [Virtual Voice System](https://www.fmod.com/docs/2.03/api/white-papers-virtual-voices.html#audibility-calculation) white paper for more details about how audibility is calculated.
 
 <br>
 
@@ -496,7 +496,7 @@ See the FMOD [Virtual Voice System](https://www.fmod.com/docs/2.02/api/white-pap
 
 # fmod_channel_control_set_volume
 
-> **FMOD Function:** [ChannelControl::setVolume](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setvolume)
+> **FMOD Function:** [ChannelControl::setVolume](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setvolume)
 
 <br />
 
@@ -543,7 +543,7 @@ This function sets the volume level.
 
 # fmod_channel_control_get_volume
 
-> **FMOD Function:** [ChannelControl::getVolume](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getvolume)
+> **FMOD Function:** [ChannelControl::getVolume](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getvolume)
 
 <br />
 
@@ -581,7 +581,7 @@ This function retrieves the (linear) volume level.
 
 # fmod_channel_control_set_volume_ramp
 
-> **FMOD Function:** [ChannelControl::setVolumeRamp](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setvolumeramp)
+> **FMOD Function:** [ChannelControl::setVolumeRamp](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setvolumeramp)
 
 <br />
 
@@ -622,7 +622,7 @@ Volume changes when not paused will be ramped to the target value to avoid a pop
 
 # fmod_channel_control_get_volume_ramp
 
-> **FMOD Function:** [ChannelControl::getVolumeRamp](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getvolumeramp)
+> **FMOD Function:** [ChannelControl::getVolumeRamp](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getvolumeramp)
 
 <br />
 
@@ -662,7 +662,7 @@ It returns the ramp state. A value of `true` means volume change is ramped. A va
 
 # fmod_channel_control_set_mute
 
-> **FMOD Function:** [ChannelControl::setMute](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setmute)
+> **FMOD Function:** [ChannelControl::setMute](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setmute)
 
 <br />
 
@@ -707,7 +707,7 @@ Mute is an additional control for volume, the effect of which is equivalent to s
 
 # fmod_channel_control_get_mute
 
-> **FMOD Function:** [ChannelControl::getMute](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getmute)
+> **FMOD Function:** [ChannelControl::getMute](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getmute)
 
 <br />
 
@@ -751,7 +751,7 @@ The mute state is a value where `true` indicates silent and `false` indicates au
 
 # fmod_channel_control_set_3d_attributes
 
-> **FMOD Function:** [ChannelControl::set3DAttributes](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dattributes)
+> **FMOD Function:** [ChannelControl::set3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dattributes)
 
 <br />
 
@@ -763,7 +763,7 @@ This function sets the 3D position and velocity used to apply panning, attenuati
 
 > [!NOTE]
 >
->  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
+>  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
 > [!NOTE]
 >
@@ -780,8 +780,8 @@ This function sets the 3D position and velocity used to apply panning, attenuati
 |Argument|Type|Description|
 |----|----|----|
 |control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|pos|[FmodVector](structs#fmodvector)|The position in 3D space used for panning and attenuation. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
-|vel|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units) per second.|
+|pos|[FmodVector](structs#fmodvector)|The position in 3D space used for panning and attenuation. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units).|
+|vel|[FmodVector](structs#fmodvector)|The velocity in 3D space used for doppler. The values are expressed in FMOD [Distance Units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units) per second.|
 
 <br>
 
@@ -803,7 +803,7 @@ This function sets the 3D position and velocity used to apply panning, attenuati
 
 # fmod_channel_control_get_3d_attributes
 
-> **FMOD Function:** [ChannelControl::get3DAttributes](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dattributes)
+> **FMOD Function:** [ChannelControl::get3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dattributes)
 
 <br />
 
@@ -841,7 +841,7 @@ This function retrieves the 3D position and velocity used to apply panning, atte
 
 # fmod_channel_control_set_3d_cone_orientation
 
-> **FMOD Function:** [ChannelControl::set3DConeOrientation](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dconeorientation)
+> **FMOD Function:** [ChannelControl::set3DConeOrientation](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dconeorientation)
 
 <br />
 
@@ -857,7 +857,7 @@ This function sets the orientation of a 3D cone shape, used for simulated occlus
 
 > [!NOTE]
 >
->  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.02/api/glossary.html#handedness).
+>  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
 <br>
 
@@ -892,7 +892,7 @@ This function sets the orientation of a 3D cone shape, used for simulated occlus
 
 # fmod_channel_control_get_3d_cone_orientation
 
-> **FMOD Function:** [ChannelControl::get3DConeOrientation](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dconeorientation)
+> **FMOD Function:** [ChannelControl::get3DConeOrientation](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dconeorientation)
 
 <br />
 
@@ -932,7 +932,7 @@ The orientation is returned as a normalized orientation vector, which represents
 
 # fmod_channel_control_set_3d_cone_settings
 
-> **FMOD Function:** [ChannelControl::set3DConeSettings](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dconesettings)
+> **FMOD Function:** [ChannelControl::set3DConeSettings](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dconesettings)
 
 <br />
 
@@ -983,7 +983,7 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 # fmod_channel_control_get_3d_cone_settings
 
-> **FMOD Function:** [ChannelControl::get3DConeSettings](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dconesettings)
+> **FMOD Function:** [ChannelControl::get3DConeSettings](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dconesettings)
 
 <br />
 
@@ -1027,7 +1027,7 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 # fmod_channel_control_set_3d_custom_rolloff
 
-> **FMOD Function:** [ChannelControl::set3DCustomRolloff](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dcustomrolloff)
+> **FMOD Function:** [ChannelControl::set3DCustomRolloff](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dcustomrolloff)
 
 <br />
 
@@ -1088,7 +1088,7 @@ curve =
 
 # fmod_channel_control_get_3d_custom_rolloff
 
-> **FMOD Function:** [ChannelControl::get3DCustomRolloff](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dcustomrolloff)
+> **FMOD Function:** [ChannelControl::get3DCustomRolloff](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dcustomrolloff)
 
 <br />
 
@@ -1126,7 +1126,7 @@ This function retrieves the current custom roll-off shape for 3D distance attenu
 
 # fmod_channel_control_set_3d_distance_filter
 
-> **FMOD Function:** [ChannelControl::set3DDistanceFilter](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3ddistancefilter)
+> **FMOD Function:** [ChannelControl::set3DDistanceFilter](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3ddistancefilter)
 
 <br />
 
@@ -1170,7 +1170,7 @@ This function allows the distance filter effect to be set manually, or to be set
 
 # fmod_channel_control_get_3d_distance_filter
 
-> **FMOD Function:** [ChannelControl::get3DDistanceFilter](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3ddistancefilter)
+> **FMOD Function:** [ChannelControl::get3DDistanceFilter](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3ddistancefilter)
 
 <br />
 
@@ -1208,7 +1208,7 @@ This function retrieves the override values for the 3D distance filter.
 
 # fmod_channel_control_set_3d_doppler_level
 
-> **FMOD Function:** [ChannelControl::set3DDopplerLevel](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3ddopplerlevel)
+> **FMOD Function:** [ChannelControl::set3DDopplerLevel](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3ddopplerlevel)
 
 <br />
 
@@ -1253,7 +1253,7 @@ The doppler effect will be disabled if [fmod_system_set_3d_num_listeners](system
 
 # fmod_channel_control_get_3d_doppler_level
 
-> **FMOD Function:** [ChannelControl::get3DDopplerLevel](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3ddopplerlevel)
+> **FMOD Function:** [ChannelControl::get3DDopplerLevel](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3ddopplerlevel)
 
 <br />
 
@@ -1293,7 +1293,7 @@ The value returned is the doppler level, on a scale where 0 represents no dopple
 
 # fmod_channel_control_set_3d_level
 
-> **FMOD Function:** [ChannelControl::set3DLevel](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dlevel)
+> **FMOD Function:** [ChannelControl::set3DLevel](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dlevel)
 
 <br />
 
@@ -1332,7 +1332,7 @@ This function sets the blend between 3D panning and 2D panning.
 
 # fmod_channel_control_get_3d_level
 
-> **FMOD Function:** [ChannelControl::get3DLevel](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dlevel)
+> **FMOD Function:** [ChannelControl::get3DLevel](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dlevel)
 
 <br />
 
@@ -1389,7 +1389,7 @@ The 3D functions include:
 
 # fmod_channel_control_set_3d_min_max_distance
 
-> **FMOD Function:** [ChannelControl::set3DMinMaxDistance](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dminmaxdistance)
+> **FMOD Function:** [ChannelControl::set3DMinMaxDistance](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dminmaxdistance)
 
 <br />
 
@@ -1443,7 +1443,7 @@ If `FMOD_MODE.AS_3D_CUSTOMROLLOFF` has been set on this object these values are 
 
 # fmod_channel_control_get_3d_min_max_distance
 
-> **FMOD Function:** [ChannelControl::get3DMinMaxDistance](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dminmaxdistance)
+> **FMOD Function:** [ChannelControl::get3DMinMaxDistance](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dminmaxdistance)
 
 <br />
 
@@ -1481,7 +1481,7 @@ This function retrieves the minimum and maximum distances used to calculate the 
 
 # fmod_channel_control_set_3d_occlusion
 
-> **FMOD Function:** [ChannelControl::set3DOcclusion](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3docclusion)
+> **FMOD Function:** [ChannelControl::set3DOcclusion](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3docclusion)
 
 <br />
 
@@ -1525,7 +1525,7 @@ If the System has been initialized with `FMOD_INIT.CHANNEL_DISTANCEFILTER` or `F
 
 # fmod_channel_control_get_3d_occlusion
 
-> **FMOD Function:** [ChannelControl::get3DOcclusion](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3docclusion)
+> **FMOD Function:** [ChannelControl::get3DOcclusion](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3docclusion)
 
 <br />
 
@@ -1563,7 +1563,7 @@ This function retrieves the 3D attenuation factors for the direct and reverb pat
 
 # fmod_channel_control_set_3d_spread
 
-> **FMOD Function:** [ChannelControl::set3DSpread](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_set3dspread)
+> **FMOD Function:** [ChannelControl::set3DSpread](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_set3dspread)
 
 <br />
 
@@ -1611,7 +1611,7 @@ For a stereo signal given different spread angles:
 
 # fmod_channel_control_get_3d_spread
 
-> **FMOD Function:** [ChannelControl::get3DSpread](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_get3dspread)
+> **FMOD Function:** [ChannelControl::get3DSpread](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_get3dspread)
 
 <br />
 
@@ -1651,7 +1651,7 @@ It returns the angle (in degrees) over which the sound is spread.
 
 # fmod_channel_control_set_pan
 
-> **FMOD Function:** [ChannelControl::setPan](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setpan)
+> **FMOD Function:** [ChannelControl::setPan](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setpan)
 
 <br />
 
@@ -1698,7 +1698,7 @@ Mono inputs are panned from left to right using constant power panning (non line
 
 # fmod_channel_control_set_mix_levels_input
 
-> **FMOD Function:** [ChannelControl::setMixLevelsInput](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setmixlevelsinput)
+> **FMOD Function:** [ChannelControl::setMixLevelsInput](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setmixlevelsinput)
 
 <br />
 
@@ -1743,7 +1743,7 @@ This is a convenience function to avoid passing a matrix, it will overwrite valu
 
 # fmod_channel_control_set_mix_levels_output
 
-> **FMOD Function:** [ChannelControl::setMixLevelsOutput](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setmixlevelsoutput)
+> **FMOD Function:** [ChannelControl::setMixLevelsOutput](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setmixlevelsoutput)
 
 <br />
 
@@ -1799,7 +1799,7 @@ The output channel count will always match the System speaker mode set via [fmod
 
 # fmod_channel_control_set_mix_matrix
 
-> **FMOD Function:** [ChannelControl::setMixMatrix](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setmixmatrix)
+> **FMOD Function:** [ChannelControl::setMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setmixmatrix)
 
 <br />
 
@@ -1860,7 +1860,7 @@ Example 5.1 unit matrix:
 
 # fmod_channel_control_get_mix_matrix
 
-> **FMOD Function:** [ChannelControl::getMixMatrix](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getmixmatrix)
+> **FMOD Function:** [ChannelControl::getMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getmixmatrix)
 
 <br />
 
@@ -1902,7 +1902,7 @@ This function retrieves a 2 dimensional pan matrix that maps the signal from inp
 
 # fmod_channel_control_set_reverb_properties
 
-> **FMOD Function:** [ChannelControl::setReverbProperties](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setreverbproperties)
+> **FMOD Function:** [ChannelControl::setReverbProperties](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setreverbproperties)
 
 <br />
 
@@ -1948,7 +1948,7 @@ When setting a wet level for a ChannelGroup, any Channels under that ChannelGrou
 
 # fmod_channel_control_get_reverb_properties
 
-> **FMOD Function:** [ChannelControl::getReverbProperties](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getreverbproperties)
+> **FMOD Function:** [ChannelControl::getReverbProperties](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getreverbproperties)
 
 <br />
 
@@ -1989,7 +1989,7 @@ It returns the send level for the signal to the reverb. 0 = none, 1 = full.
 
 # fmod_channel_control_set_low_pass_gain
 
-> **FMOD Function:** [ChannelControl::setLowPassGain](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setlowpassgain)
+> **FMOD Function:** [ChannelControl::setLowPassGain](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setlowpassgain)
 
 <br />
 
@@ -2036,7 +2036,7 @@ This function sets the gain of the dry signal when built-in lowpass / distance f
 
 # fmod_channel_control_get_low_pass_gain
 
-> **FMOD Function:** [ChannelControl::getLowPassGain](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getlowpassgain)
+> **FMOD Function:** [ChannelControl::getLowPassGain](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getlowpassgain)
 
 <br />
 
@@ -2084,7 +2084,7 @@ The function returns the gain level where 0 represents silent (full filtering) a
 
 # fmod_channel_control_add_dsp
 
-> **FMOD Function:** [ChannelControl::addDSP](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_adddsp)
+> **FMOD Function:** [ChannelControl::addDSP](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_adddsp)
 
 <br />
 
@@ -2092,7 +2092,7 @@ This function adds a DSP unit to the specified index in the DSP chain.
 
 If `dsp_ref` is already added to an existing object it will be removed and then added to this object.
 
-For detailed information on FMOD's [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) network, read the [DSP Architecture and Usage](https://www.fmod.com/docs/2.02/api/white-papers-dsp-architecture.html) white paper.
+For detailed information on FMOD's [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) network, read the [DSP Architecture and Usage](https://www.fmod.com/docs/2.03/api/white-papers-dsp-architecture.html) white paper.
 
 <br>
 
@@ -2128,7 +2128,7 @@ For detailed information on FMOD's [DSP](https://www.fmod.com/docs/2.02/api/core
 
 # fmod_channel_control_remove_dsp
 
-> **FMOD Function:** [ChannelControl::removeDSP](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_removedsp)
+> **FMOD Function:** [ChannelControl::removeDSP](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_removedsp)
 
 <br />
 
@@ -2167,13 +2167,13 @@ This function removes the specified DSP unit from the DSP chain.
 
 # fmod_channel_control_get_num_dsps
 
-> **FMOD Function:** [ChannelControl::getNumDSPs](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getnumdsps)
+> **FMOD Function:** [ChannelControl::getNumDSPs](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getnumdsps)
 
 <br />
 
-This function retrieves the number of [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) units in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
+This function retrieves the number of [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) units in the [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).
 
-See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
+See [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).
 
 <br>
 
@@ -2207,7 +2207,7 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 # fmod_channel_control_get_dsp
 
-> **FMOD Function:** [ChannelControl::getDSP](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getdsp)
+> **FMOD Function:** [ChannelControl::getDSP](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getdsp)
 
 <br />
 
@@ -2215,7 +2215,7 @@ This function retrieves the DSP unit at the specified index in the DSP chain.
 
 It returns the DSP unit at the specified `index`.
 
-See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
+See [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).
 
 <br>
 
@@ -2228,7 +2228,7 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 |Argument|Type|Description|
 |----|----|----|
 |channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain), see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
+|index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain), see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets for 'head' and 'tail' and 'fader' units.|
 
 <br>
 
@@ -2250,13 +2250,13 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 # fmod_channel_control_set_dsp_index
 
-> **FMOD Function:** [ChannelControl::setDSPIndex](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setdspindex)
+> **FMOD Function:** [ChannelControl::setDSPIndex](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setdspindex)
 
 <br />
 
 This function sets the index in the DSP chain of the specified DSP.
 
-See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
+See [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).
 
 <br>
 
@@ -2269,7 +2269,7 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 |Argument|Type|Description|
 |----|----|----|
 |channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).|
 |chain_index|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The offset into the DSP chain to move the DSP to, see [FMOD_CHANNELCONTROL_DSP_INDEX](constants#fmod_channelcontrol_dsp_index) for special named offsets.|
 
 <br>
@@ -2292,13 +2292,13 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 # fmod_channel_control_get_dsp_index
 
-> **FMOD Function:** [ChannelControl::getDSPIndex](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getdspindex)
+> **FMOD Function:** [ChannelControl::getDSPIndex](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getdspindex)
 
 <br />
 
 This function retrieves the index of a DSP inside the Channel or ChannelGroup's DSP chain.
 
-See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
+See [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).
 
 <br>
 
@@ -2311,7 +2311,7 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 |Argument|Type|Description|
 |----|----|----|
 |channel_control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a ChannelControl.|
-|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A DSP unit that exists in the [DSP chain](https://www.fmod.com/docs/2.03/api/glossary.html#dsp-chain).|
 
 <br>
 
@@ -2333,7 +2333,7 @@ See [DSP chain](https://www.fmod.com/docs/2.02/api/glossary.html#dsp-chain).
 
 # fmod_channel_control_get_dsp_clock
 
-> **FMOD Function:** [ChannelControl::getDSPClock](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getdspclock)
+> **FMOD Function:** [ChannelControl::getDSPClock](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getdspclock)
 
 <br />
 
@@ -2373,7 +2373,7 @@ To perform sample accurate scheduling in conjunction with [fmod_channel_control_
 
 # fmod_channel_control_set_delay
 
-> **FMOD Function:** [ChannelControl::setDelay](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setdelay)
+> **FMOD Function:** [ChannelControl::setDelay](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setdelay)
 
 <br />
 
@@ -2414,7 +2414,7 @@ This function sets a sample accurate start (and/or stop) time relative to the pa
 
 # fmod_channel_control_get_delay
 
-> **FMOD Function:** [ChannelControl::getDelay](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getdelay)
+> **FMOD Function:** [ChannelControl::getDelay](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getdelay)
 
 <br />
 
@@ -2452,7 +2452,7 @@ This function retrieves a sample accurate start (and/or stop) time relative to t
 
 # fmod_channel_control_add_fade_point
 
-> **FMOD Function:** [ChannelControl::addFadePoint](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_addfadepoint)
+> **FMOD Function:** [ChannelControl::addFadePoint](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_addfadepoint)
 
 <br />
 
@@ -2509,7 +2509,7 @@ The above code shows how to perform sample accurate fading. It ramps from full v
 
 # fmod_channel_control_set_fade_point_ramp
 
-> **FMOD Function:** [ChannelControl::setFadePointRamp](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setfadepointramp)
+> **FMOD Function:** [ChannelControl::setFadePointRamp](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setfadepointramp)
 
 <br />
 
@@ -2532,7 +2532,7 @@ All fade points after `dsp_clock` will be removed.
 |Argument|Type|Description|
 |----|----|----|
 |control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time (in samples) at which the ramp will end, as measured by the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html).|
+|dsp_clock|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The time (in samples) at which the ramp will end, as measured by the [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html).|
 |volume|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The volume level at the given `dsp_clock`. 0 = silent, 1 = full.|
 
 <br>
@@ -2555,7 +2555,7 @@ All fade points after `dsp_clock` will be removed.
 
 # fmod_channel_control_remove_fade_points
 
-> **FMOD Function:** [ChannelControl::removeFadePoints](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_removefadepoints)
+> **FMOD Function:** [ChannelControl::removeFadePoints](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_removefadepoints)
 
 <br />
 
@@ -2572,8 +2572,8 @@ This function removes all fade points between the two specified clock values (in
 |Argument|Type|Description|
 |----|----|----|
 |control_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a channel control.|
-|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to begin removing fade points. Expressed in samples.|
-|dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.02/api/core-api-channelgroup.html) at which to stop removing fade points. Expressed in samples.|
+|dsp_clock_start|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html) at which to begin removing fade points. Expressed in samples.|
+|dsp_clock_end|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock of the parent [ChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html) at which to stop removing fade points. Expressed in samples.|
 
 <br>
 
@@ -2595,7 +2595,7 @@ This function removes all fade points between the two specified clock values (in
 
 # fmod_channel_control_get_fade_points
 
-> **FMOD Function:** [ChannelControl::getFadePoints](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getfadepoints)
+> **FMOD Function:** [ChannelControl::getFadePoints](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getfadepoints)
 
 <br />
 
@@ -2633,7 +2633,7 @@ This function retrieves information about all stored fade points.
 
 # fmod_channel_control_set_callback
 
-> **FMOD Function:** [ChannelControl::setCallback](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setcallback)
+> **FMOD Function:** [ChannelControl::setCallback](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setcallback)
 
 <br />
 
@@ -2706,7 +2706,7 @@ When kind is `FMOD_CHANNELCONTROL_CALLBACK_TYPE.OCCLUSION`:
 
 # fmod_channel_control_get_system_object
 
-> **FMOD Function:** [ChannelControl::getSystemObject](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getsystemobject)
+> **FMOD Function:** [ChannelControl::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getsystemobject)
 
 <br />
 
@@ -2744,7 +2744,7 @@ This function retrieves the System that created this object.
 
 # fmod_channel_control_set_user_data
 
-> **FMOD Function:** [ChannelControl::setUserData](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_setuserdata)
+> **FMOD Function:** [ChannelControl::setUserData](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_setuserdata)
 
 <br />
 
@@ -2752,7 +2752,7 @@ This function sets a floating-point user value associated with this object.
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -2787,7 +2787,7 @@ This function sets a floating-point user value associated with this object.
 
 # fmod_channel_control_get_user_data
 
-> **FMOD Function:** [ChannelControl::getUserData](https://www.fmod.com/docs/2.02/api/core-api-channelcontrol.html#channelcontrol_getuserdata)
+> **FMOD Function:** [ChannelControl::getUserData](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getuserdata)
 
 <br />
 
@@ -2795,7 +2795,7 @@ This function retrieves the user value associated with this object, as set with 
 
 > [!NOTE]
 >
->  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -2,7 +2,7 @@
 
 # **Event Description**
 
-> **FMOD Object:** [Studio::EventDescription](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html)
+> **FMOD Object:** [Studio::EventDescription](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html)
 
 <br />
 
@@ -55,17 +55,17 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_event_description_create_instance
 
-> **FMOD Function:** [Studio::EventDescription::createInstance](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_createinstance)
+> **FMOD Function:** [Studio::EventDescription::createInstance](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_createinstance)
 
 <br />
 
-This function creates a playable instance, returning a handle to the new [EventInstance](https://www.fmod.com/docs/2.02/api/studio-api-eventinstance.html) object.
+This function creates a playable instance, returning a handle to the new [EventInstance](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html) object.
 
 When an event instance is created, any required non-streaming sample data is loaded asynchronously.
 
 Use [fmod_studio_event_description_get_sample_loading_state](event_description#fmod_studio_event_description_get_sample_loading_state) to check the loading status.
 
-Sample data can be loaded ahead of time with [fmod_studio_event_description_load_sample_data](event_description#fmod_studio_event_description_load_sample_data) or [fmod_studio_bank_load_sample_data](bank#fmod_studio_bank_load_sample_data). See [Sample Data Loading](https://www.fmod.com/docs/2.02/api/studio-guide.html#sample-data-loading) for more information.
+Sample data can be loaded ahead of time with [fmod_studio_event_description_load_sample_data](event_description#fmod_studio_event_description_load_sample_data) or [fmod_studio_bank_load_sample_data](bank#fmod_studio_bank_load_sample_data). See [Sample Data Loading](https://www.fmod.com/docs/2.03/api/studio-guide.html#sample-data-loading) for more information.
 
 <br>
 
@@ -99,7 +99,7 @@ Sample data can be loaded ahead of time with [fmod_studio_event_description_load
 
 # fmod_studio_event_description_get_instance_count
 
-> **FMOD Function:** [Studio::EventDescription::getInstanceCount](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getinstancecount)
+> **FMOD Function:** [Studio::EventDescription::getInstanceCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getinstancecount)
 
 <br />
 
@@ -139,7 +139,7 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_list
 
 # fmod_studio_event_description_get_instance_list
 
-> **FMOD Function:** [Studio::EventDescription::getInstanceList](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getinstancelist)
+> **FMOD Function:** [Studio::EventDescription::getInstanceList](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getinstancelist)
 
 <br />
 
@@ -179,7 +179,7 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_coun
 
 # fmod_studio_event_description_release_all_instances
 
-> **FMOD Function:** [Studio::EventDescription::releaseAllInstances](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_releaseallinstances)
+> **FMOD Function:** [Studio::EventDescription::releaseAllInstances](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_releaseallinstances)
 
 <br />
 
@@ -217,7 +217,7 @@ This function immediately stops and releases all instances of the event.
 
 # fmod_studio_event_description_load_sample_data
 
-> **FMOD Function:** [Studio::EventDescription::loadSampleData](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_loadsampledata)
+> **FMOD Function:** [Studio::EventDescription::loadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_loadsampledata)
 
 <br />
 
@@ -257,7 +257,7 @@ Sample data is loaded asynchronously, [fmod_studio_event_description_get_sample_
 
 # fmod_studio_event_description_unload_sample_data
 
-> **FMOD Function:** [Studio::EventDescription::unloadSampleData](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_unloadsampledata)
+> **FMOD Function:** [Studio::EventDescription::unloadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_unloadsampledata)
 
 <br />
 
@@ -297,7 +297,7 @@ Sample data will not be unloaded until all instances of the event are released.
 
 # fmod_studio_event_description_get_sample_loading_state
 
-> **FMOD Function:** [Studio::EventDescription::getSampleLoadingState](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getsampleloadingstate)
+> **FMOD Function:** [Studio::EventDescription::getSampleLoadingState](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getsampleloadingstate)
 
 <br />
 
@@ -337,11 +337,11 @@ If the event is invalid, then the state is set to `FMOD_STUDIO_LOADING_STATE.UNL
 
 # fmod_studio_event_description_is_3d
 
-> **FMOD Function:** [Studio::EventDescription::is3D](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_is3d)
+> **FMOD Function:** [Studio::EventDescription::is3D](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_is3d)
 
 <br />
 
-This function retrieves the event's 3D status. For more info, see [Studio::EventDescription::is3D](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_is3d).
+This function retrieves the event's 3D status. For more info, see [Studio::EventDescription::is3D](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_is3d).
 
 This will return `true` if the event is 3D and `false` if not.
 
@@ -377,7 +377,7 @@ This will return `true` if the event is 3D and `false` if not.
 
 # fmod_studio_event_description_is_doppler_enabled
 
-> **FMOD Function:** [Studio::EventDescription::isDopplerEnabled](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_isdopplerenabled)
+> **FMOD Function:** [Studio::EventDescription::isDopplerEnabled](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isdopplerenabled)
 
 <br />
 
@@ -419,7 +419,7 @@ Note: If the event was built to a bank using versions of FMOD Studio prior to 2.
 
 # fmod_studio_event_description_is_oneshot
 
-> **FMOD Function:** [Studio::EventDescription::isOneshot](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_isoneshot)
+> **FMOD Function:** [Studio::EventDescription::isOneshot](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isoneshot)
 
 <br />
 
@@ -463,7 +463,7 @@ Note: If the event contains nested events built to separate banks and those bank
 
 # fmod_studio_event_description_is_snapshot
 
-> **FMOD Function:** [Studio::EventDescription::isSnapshot](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_issnapshot)
+> **FMOD Function:** [Studio::EventDescription::isSnapshot](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_issnapshot)
 
 <br />
 
@@ -503,7 +503,7 @@ This will return `true` if the event is a snapshot and `false` if not.
 
 # fmod_studio_event_description_is_stream
 
-> **FMOD Function:** [Studio::EventDescription::isStream](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_isstream)
+> **FMOD Function:** [Studio::EventDescription::isStream](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isstream)
 
 <br />
 
@@ -543,7 +543,7 @@ Note: If the event contains nested events built to separate banks and those bank
 
 # fmod_studio_event_description_has_sustain_point
 
-> **FMOD Function:** [Studio::EventDescription::hasSustainPoint](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_hassustainpoint)
+> **FMOD Function:** [Studio::EventDescription::hasSustainPoint](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_hassustainpoint)
 
 <br />
 
@@ -581,7 +581,7 @@ This function retrieves whether the event has any sustain points (`true` or `fal
 
 # fmod_studio_event_description_get_min_max_distance
 
-> **FMOD Function:** [Studio::EventDescription::getMinMaxDistance](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getminmaxdistance)
+> **FMOD Function:** [Studio::EventDescription::getMinMaxDistance](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getminmaxdistance)
 
 <br />
 
@@ -619,7 +619,7 @@ This function retrieves the minimum and maximum distances for 3D attenuation, as
 
 # fmod_studio_event_description_get_sound_size
 
-> **FMOD Function:** [Studio::EventDescription::getSoundSize](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getsoundsize)
+> **FMOD Function:** [Studio::EventDescription::getSoundSize](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getsoundsize)
 
 <br />
 
@@ -659,7 +659,7 @@ Retrieves the largest Sound Size value of all Spatializers and 3D Object Spatial
 
 # fmod_studio_event_description_get_parameter_description_by_name
 
-> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByName](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyname)
+> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByName](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyname)
 
 <br />
 
@@ -698,7 +698,7 @@ This function retrieves an event parameter description by name.
 
 # fmod_studio_event_description_get_parameter_description_by_id
 
-> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByID](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyid)
+> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyid)
 
 <br />
 
@@ -737,7 +737,7 @@ This function retrieves an event parameter description by ID.
 
 # fmod_studio_event_description_get_parameter_description_by_index
 
-> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByIndex](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyindex)
+> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyindex)
 
 <br />
 
@@ -778,7 +778,7 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 # fmod_studio_event_description_get_parameter_description_count
 
-> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionCount](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptioncount)
+> **FMOD Function:** [Studio::EventDescription::getParameterDescriptionCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptioncount)
 
 <br />
 
@@ -818,7 +818,7 @@ May be used in conjunction with [fmod_studio_event_description_get_parameter_des
 
 # fmod_studio_event_description_get_parameter_label_by_name
 
-> **FMOD Function:** [Studio::EventDescription::getParameterLabelByName](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyname)
+> **FMOD Function:** [Studio::EventDescription::getParameterLabelByName](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyname)
 
 <br />
 
@@ -860,7 +860,7 @@ This function retrieves an event parameter label by name or path.
 
 # fmod_studio_event_description_get_parameter_label_by_id
 
-> **FMOD Function:** [Studio::EventDescription::getParameterLabelByID](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyid)
+> **FMOD Function:** [Studio::EventDescription::getParameterLabelByID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyid)
 
 <br />
 
@@ -900,7 +900,7 @@ This function retrieves an event parameter label by ID.
 
 # fmod_studio_event_description_get_parameter_label_by_index
 
-> **FMOD Function:** [Studio::EventDescription::getParameterLabelByIndex](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyindex)
+> **FMOD Function:** [Studio::EventDescription::getParameterLabelByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyindex)
 
 <br />
 
@@ -942,7 +942,7 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 # fmod_studio_event_description_get_user_property
 
-> **FMOD Function:** [Studio::EventDescription::getUserProperty](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getuserproperty)
+> **FMOD Function:** [Studio::EventDescription::getUserProperty](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserproperty)
 
 <br />
 
@@ -981,7 +981,7 @@ This function retrieves a user property by name.
 
 # fmod_studio_event_description_get_user_property_by_index
 
-> **FMOD Function:** [Studio::EventDescription::getUserPropertyByIndex](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertybyindex)
+> **FMOD Function:** [Studio::EventDescription::getUserPropertyByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertybyindex)
 
 <br />
 
@@ -1022,7 +1022,7 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 # fmod_studio_event_description_get_user_property_count
 
-> **FMOD Function:** [Studio::EventDescription::getUserPropertyCount](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertycount)
+> **FMOD Function:** [Studio::EventDescription::getUserPropertyCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertycount)
 
 <br />
 
@@ -1062,7 +1062,7 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 # fmod_studio_event_description_get_id
 
-> **FMOD Function:** [Studio::EventDescription::getID](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getid)
+> **FMOD Function:** [Studio::EventDescription::getID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getid)
 
 <br />
 
@@ -1100,7 +1100,7 @@ This function retrieves the GUID of the EventDescription.
 
 # fmod_studio_event_description_get_length
 
-> **FMOD Function:** [Studio::EventDescription::getLength](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getlength)
+> **FMOD Function:** [Studio::EventDescription::getLength](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getlength)
 
 <br />
 
@@ -1140,7 +1140,7 @@ A timeline's length is the largest of any logic markers, transition leadouts and
 
 # fmod_studio_event_description_get_path
 
-> **FMOD Function:** [Studio::EventDescription::getPath](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getpath)
+> **FMOD Function:** [Studio::EventDescription::getPath](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getpath)
 
 <br />
 
@@ -1180,7 +1180,7 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 # fmod_studio_event_description_set_callback
 
-> **FMOD Function:** [Studio::EventDescription::setCallback](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_setcallback)
+> **FMOD Function:** [Studio::EventDescription::setCallback](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_setcallback)
 
 <br />
 
@@ -1245,11 +1245,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_studio_event_description_set_user_data
 
-> **FMOD Function:** [Studio::EventDescription::setUserData](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_setuserdata)
+> **FMOD Function:** [Studio::EventDescription::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_setuserdata)
 
 <br />
 
-This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data) for an example of how to get and set user data.
+This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data) for an example of how to get and set user data.
 
 <br>
 
@@ -1284,7 +1284,7 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 # fmod_studio_event_description_get_user_data
 
-> **FMOD Function:** [Studio::EventDescription::getUserData](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_getuserdata)
+> **FMOD Function:** [Studio::EventDescription::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserdata)
 
 <br />
 
@@ -1324,7 +1324,7 @@ Returns `NaN` when no attached value is found.
 
 # fmod_studio_event_description_is_valid
 
-> **FMOD Function:** [Studio::EventDescription::isValid](https://www.fmod.com/docs/2.02/api/studio-api-eventdescription.html#studio_eventdescription_isvalid)
+> **FMOD Function:** [Studio::EventDescription::isValid](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isvalid)
 
 <br />
 

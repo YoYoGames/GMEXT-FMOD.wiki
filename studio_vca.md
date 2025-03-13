@@ -2,7 +2,7 @@
 
 # **VCA**
 
-> **FMOD Object:** [Studio::VCA](https://www.fmod.com/docs/2.02/api/studio-api-vca.html)
+> **FMOD Object:** [Studio::VCA](https://www.fmod.com/docs/2.03/api/studio-api-vca.html)
 
 <br />
 
@@ -26,7 +26,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_vca_set_volume
 
-> **FMOD Function:** [Studio::VCA::setVolume](https://www.fmod.com/docs/2.02/api/studio-api-vca.html#studio_vca_setvolume)
+> **FMOD Function:** [Studio::VCA::setVolume](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_setvolume)
 
 <br />
 
@@ -67,7 +67,7 @@ The VCA volume level is used to linearly modulate the levels of the buses and VC
 
 # fmod_studio_vca_get_volume
 
-> **FMOD Function:** [Studio::VCA::getVolume](https://www.fmod.com/docs/2.02/api/studio-api-vca.html#studio_vca_getvolume)
+> **FMOD Function:** [Studio::VCA::getVolume](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getvolume)
 
 <br />
 
@@ -105,7 +105,7 @@ This function retrieves the volume level set by [fmod_studio_vca_set_volume](stu
 
 # fmod_studio_vca_get_id
 
-> **FMOD Function:** [Studio::VCA::getID](https://www.fmod.com/docs/2.02/api/studio-api-vca.html#studio_vca_getid)
+> **FMOD Function:** [Studio::VCA::getID](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getid)
 
 <br />
 
@@ -143,7 +143,7 @@ This function retrieves the GUID of the given VCA.
 
 # fmod_studio_vca_get_path
 
-> **FMOD Function:** [Studio::VCA::getPath](https://www.fmod.com/docs/2.02/api/studio-api-vca.html#studio_vca_getpath)
+> **FMOD Function:** [Studio::VCA::getPath](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getpath)
 
 <br />
 
@@ -183,7 +183,7 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 # fmod_studio_vca_is_valid
 
-> **FMOD Function:** [Studio::VCA::isValid](https://www.fmod.com/docs/2.02/api/studio-api-vca.html#studio_vca_isvalid)
+> **FMOD Function:** [Studio::VCA::isValid](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_isvalid)
 
 <br />
 

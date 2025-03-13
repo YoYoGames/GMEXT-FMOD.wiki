@@ -2,7 +2,7 @@
 
 # **Bank**
 
-> **FMOD Object:** [Studio::Bank](https://www.fmod.com/docs/2.02/api/studio-api-bank.html)
+> **FMOD Object:** [Studio::Bank](https://www.fmod.com/docs/2.03/api/studio-api-bank.html)
 
 <br />
 
@@ -39,7 +39,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_bank_get_loading_state
 
-> **FMOD Function:** [Studio::Bank::getLoadingState](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getloadingstate)
+> **FMOD Function:** [Studio::Bank::getLoadingState](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getloadingstate)
 
 <br />
 
@@ -79,7 +79,7 @@ If an asynchronous load failed due to a file error, state will contain `FMOD_STU
 
 # fmod_studio_bank_load_sample_data
 
-> **FMOD Function:** [Studio::Bank::loadSampleData](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_loadsampledata)
+> **FMOD Function:** [Studio::Bank::loadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_loadsampledata)
 
 <br />
 
@@ -121,13 +121,13 @@ This function is equivalent to calling [fmod_studio_event_description_load_sampl
 
 # fmod_studio_bank_unload_sample_data
 
-> **FMOD Function:** [Studio::Bank::unloadSampleData](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_unloadsampledata)
+> **FMOD Function:** [Studio::Bank::unloadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_unloadsampledata)
 
 <br />
 
 This function unloads non-streaming sample data for all events in the bank.
 
-Sample data loading is reference counted and the sample data will remain loaded until unload requests corresponding to all load requests are made, or until the bank is unloaded. For more details [see Sample Data Loading](https://www.fmod.com/docs/2.02/api/studio-guide.html#sample-data-loading).
+Sample data loading is reference counted and the sample data will remain loaded until unload requests corresponding to all load requests are made, or until the bank is unloaded. For more details [see Sample Data Loading](https://www.fmod.com/docs/2.03/api/studio-guide.html#sample-data-loading).
 
 <br>
 
@@ -161,7 +161,7 @@ Sample data loading is reference counted and the sample data will remain loaded 
 
 # fmod_studio_bank_get_sample_loading_state
 
-> **FMOD Function:** [Studio::Bank::getSampleLoadingState](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getsampleloadingstate)
+> **FMOD Function:** [Studio::Bank::getSampleLoadingState](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getsampleloadingstate)
 
 <br />
 
@@ -203,7 +203,7 @@ If [fmod_studio_bank_load_sample_data](bank#fmod_studio_bank_load_sample_data) h
 
 # fmod_studio_bank_unload
 
-> **FMOD Function:** [Studio::Bank::unload](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_unload)
+> **FMOD Function:** [Studio::Bank::unload](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_unload)
 
 <br />
 
@@ -245,7 +245,7 @@ If the bank was loaded from user-managed memory, e.g. by [fmod_studio_system_loa
 
 # fmod_studio_bank_get_bus_count
 
-> **FMOD Function:** [Studio::Bank::getBusCount](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getbuscount)
+> **FMOD Function:** [Studio::Bank::getBusCount](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getbuscount)
 
 <br />
 
@@ -285,7 +285,7 @@ May be used in conjunction with [fmod_studio_bank_get_bus_list](bank#fmod_studio
 
 # fmod_studio_bank_get_bus_list
 
-> **FMOD Function:** [Studio::Bank::getBusList](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getbuslist)
+> **FMOD Function:** [Studio::Bank::getBusList](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getbuslist)
 
 <br />
 
@@ -325,7 +325,7 @@ May be used in conjunction with [fmod_studio_bank_get_bus_count](bank#fmod_studi
 
 # fmod_studio_bank_get_event_count
 
-> **FMOD Function:** [Studio::Bank::getEventCount](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_geteventcount)
+> **FMOD Function:** [Studio::Bank::getEventCount](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_geteventcount)
 
 <br />
 
@@ -367,7 +367,7 @@ This function counts the events which were added to the bank by the sound design
 
 # fmod_studio_bank_get_event_description_list
 
-> **FMOD Function:** [Studio::Bank::getEventList](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_geteventlist)
+> **FMOD Function:** [Studio::Bank::getEventList](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_geteventlist)
 
 <br />
 
@@ -409,7 +409,7 @@ This function retrieves the events which were added to the bank by the sound des
 
 # fmod_studio_bank_get_string_count
 
-> **FMOD Function:** [Studio::Bank::getStringCount](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getstringcount)
+> **FMOD Function:** [Studio::Bank::getStringCount](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getstringcount)
 
 <br />
 
@@ -449,7 +449,7 @@ May be used in conjunction with [fmod_studio_bank_get_string_info](bank#fmod_stu
 
 # fmod_studio_bank_get_string_info
 
-> **FMOD Function:** [Studio::Bank::getStringInfo](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getstringinfo)
+> **FMOD Function:** [Studio::Bank::getStringInfo](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getstringinfo)
 
 <br />
 
@@ -490,7 +490,7 @@ May be used in conjunction with [fmod_studio_bank_get_string_count](bank#fmod_st
 
 # fmod_studio_bank_get_vca_count
 
-> **FMOD Function:** [Studio::Bank::getVCACount](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getvcacount)
+> **FMOD Function:** [Studio::Bank::getVCACount](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getvcacount)
 
 <br />
 
@@ -530,7 +530,7 @@ May be used in conjunction with [fmod_studio_bank_get_vca_list](bank#fmod_studio
 
 # fmod_studio_bank_get_vca_list
 
-> **FMOD Function:** [Studio::Bank::getVCAList](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getvcalist)
+> **FMOD Function:** [Studio::Bank::getVCAList](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getvcalist)
 
 <br />
 
@@ -570,7 +570,7 @@ May be used in conjunction with [fmod_studio_bank_get_vca_count](bank#fmod_studi
 
 # fmod_studio_bank_get_id
 
-> **FMOD Function:** [Studio::Bank::getID](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getid)
+> **FMOD Function:** [Studio::Bank::getID](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getid)
 
 <br />
 
@@ -608,7 +608,7 @@ This function retrieves the GUID of the given bank.
 
 # fmod_studio_bank_get_path
 
-> **FMOD Function:** [Studio::Bank::getPath](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getpath)
+> **FMOD Function:** [Studio::Bank::getPath](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getpath)
 
 <br />
 
@@ -648,7 +648,7 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 
 # fmod_studio_bank_is_valid
 
-> **FMOD Function:** [Studio::Bank::isValid](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_isvalid)
+> **FMOD Function:** [Studio::Bank::isValid](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_isvalid)
 
 <br />
 
@@ -686,11 +686,11 @@ This function checks whether the given Bank reference is valid, returning `true`
 
 # fmod_studio_bank_set_user_data
 
-> **FMOD Function:** [Studio::Bank::setUserData](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_setuserdata)
+> **FMOD Function:** [Studio::Bank::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_setuserdata)
 
 <br />
 
-This function allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data) for an example of how to get and set user data.
+This function allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data) for an example of how to get and set user data.
 
 <br>
 
@@ -725,11 +725,11 @@ This function allows a real value to be attached to this object. See [User Data]
 
 # fmod_studio_bank_get_user_data
 
-> **FMOD Function:** [Studio::Bank::getUserData](https://www.fmod.com/docs/2.02/api/studio-api-bank.html#studio_bank_getuserdata)
+> **FMOD Function:** [Studio::Bank::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-bank.html#studio_bank_getuserdata)
 
 <br />
 
-This function allows arbitrary user data to be retrieved from this object. See [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data) for an example of how to get and set user data.
+This function allows arbitrary user data to be retrieved from this object. See [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data) for an example of how to get and set user data.
 
 The function returns `NaN` if there is no user data attached to the bank.
 

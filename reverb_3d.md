@@ -2,11 +2,11 @@
 
 # **Reverb3D**
 
-> **FMOD Object:** [Reverb3D](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html)
+> **FMOD Object:** [Reverb3D](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html)
 
 <br />
 
-This module holds functionality related to virtual 3D reverb spheres. See the FMOD [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+This module holds functionality related to virtual 3D reverb spheres. See the FMOD [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 ## Functions
 
@@ -30,7 +30,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_reverb_3d_set_3d_attributes
 
-> **FMOD Function:** [Reverb3D::set3DAttributes](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_set3dattributes)
+> **FMOD Function:** [Reverb3D::set3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_set3dattributes)
 
 <br />
 
@@ -38,7 +38,7 @@ This function sets the 3D attributes of a reverb sphere.
 
 When the position of the listener is less than `max_distance` away from the position of one or more reverb objects, the listener's 3D reverb properties are a weighted combination of those reverb objects. Otherwise, the reverb DSP will use the global reverb settings.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 <br>
 
@@ -51,9 +51,9 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 |Argument|Type|Description|
 |----|----|----|
 |reverb_3d_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a Reverb3D.|
-|position|[FmodVector](structs#fmodvector)|The position in 3D space representing the center of the reverb. Expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
-|min_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint within which the reverb will have full effect. Expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
-|max_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint beyond which the reverb will have no effect. Expressed in [Distance units](https://www.fmod.com/docs/2.02/api/glossary.html#distance-units).|
+|position|[FmodVector](structs#fmodvector)|The position in 3D space representing the center of the reverb. Expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units).|
+|min_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint within which the reverb will have full effect. Expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units).|
+|max_distance|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The distance from the centerpoint beyond which the reverb will have no effect. Expressed in [Distance units](https://www.fmod.com/docs/2.03/api/glossary.html#distance-units).|
 
 <br>
 
@@ -75,13 +75,13 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_get_3d_attributes
 
-> **FMOD Function:** [Reverb3D::get3DAttributes](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_get3dattributes)
+> **FMOD Function:** [Reverb3D::get3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_get3dattributes)
 
 <br />
 
 This function retrieves the 3D attributes of a reverb sphere.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 <br>
 
@@ -115,7 +115,7 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_set_properties
 
-> **FMOD Function:** [Reverb3D::setProperties](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_setproperties)
+> **FMOD Function:** [Reverb3D::setProperties](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setproperties)
 
 <br />
 
@@ -169,13 +169,13 @@ This function sets the environmental properties of a reverb sphere.
 
 # fmod_reverb_3d_get_properties
 
-> **FMOD Function:** [Reverb3D::getProperties](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_getproperties)
+> **FMOD Function:** [Reverb3D::getProperties](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getproperties)
 
 <br />
 
 This function retrieves the environmental properties of a reverb sphere.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 <br>
 
@@ -209,13 +209,13 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_set_active
 
-> **FMOD Function:** [Reverb3D::setActive](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_setactive)
+> **FMOD Function:** [Reverb3D::setActive](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setactive)
 
 <br />
 
 This function sets the active state.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 <br>
 
@@ -250,13 +250,13 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_get_active
 
-> **FMOD Function:** [Reverb3D::getActive](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_getactive)
+> **FMOD Function:** [Reverb3D::getActive](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getactive)
 
 <br />
 
 This function retrieves the active state of a reverb sphere.
 
-See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.html) guide for more information.
+See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.html) guide for more information.
 
 <br>
 
@@ -290,7 +290,7 @@ See the [3D Reverb](https://www.fmod.com/docs/2.02/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_release
 
-> **FMOD Function:** [Reverb3D::release](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_release)
+> **FMOD Function:** [Reverb3D::release](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_release)
 
 <br />
 
@@ -332,7 +332,7 @@ This function releases the memory for a reverb object and makes it inactive.
 
 # fmod_reverb_3d_set_user_data
 
-> **FMOD Function:** [Reverb3D::setUserData](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_setuserdata)
+> **FMOD Function:** [Reverb3D::setUserData](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setuserdata)
 
 <br />
 
@@ -340,7 +340,7 @@ This function sets a single floating-point user value associated with this objec
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -375,7 +375,7 @@ This function sets a single floating-point user value associated with this objec
 
 # fmod_reverb_3d_get_user_data
 
-> **FMOD Function:** [Reverb3D::getUserData](https://www.fmod.com/docs/2.02/api/core-api-reverb3d.html#reverb3d_getuserdata)
+> **FMOD Function:** [Reverb3D::getUserData](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getuserdata)
 
 <br />
 
@@ -383,7 +383,7 @@ This function retrieves a floating-point user value associated with this object,
 
 > [!NOTE]
 >
->  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
+>  While FMOD allows arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 

@@ -2,7 +2,7 @@
 
 # **Command Replay**
 
-> **FMOD Object:** [Studio::CommandReplay](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html)
+> **FMOD Object:** [Studio::CommandReplay](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html)
 
 <br />
 
@@ -43,7 +43,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_command_replay_set_bank_path
 
-> **FMOD Function:** [Studio::CommandReplay::setBankPath](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setbankpath)
+> **FMOD Function:** [Studio::CommandReplay::setBankPath](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setbankpath)
 
 <br />
 
@@ -84,7 +84,7 @@ This function sets a path substition that will be used when loading banks with t
 
 # fmod_studio_command_replay_set_create_instance_callback
 
-> **FMOD Function:** [Studio::CommandReplay::setCreateInstanceCallback](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setcreateinstancecallback)
+> **FMOD Function:** [Studio::CommandReplay::setCreateInstanceCallback](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setcreateinstancecallback)
 
 <br />
 
@@ -145,7 +145,7 @@ The Social Async event executed for the create event instance callback
 
 # fmod_studio_command_replay_set_frame_callback
 
-> **FMOD Function:** [Studio::CommandReplay::setFrameCallback](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setframecallback)
+> **FMOD Function:** [Studio::CommandReplay::setFrameCallback](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setframecallback)
 
 <br />
 
@@ -200,7 +200,7 @@ The Social Async event executed for the create event instance callback
 
 # fmod_studio_command_replay_set_load_bank_callback
 
-> **FMOD Function:** [Studio::CommandReplay::setLoadBankCallback](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setloadbankcallback)
+> **FMOD Function:** [Studio::CommandReplay::setLoadBankCallback](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setloadbankcallback)
 
 <br />
 
@@ -265,7 +265,7 @@ The Social Async event executed for the create event instance callback
 
 # fmod_studio_command_replay_start
 
-> **FMOD Function:** [Studio::CommandReplay::start](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_start)
+> **FMOD Function:** [Studio::CommandReplay::start](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_start)
 
 <br />
 
@@ -305,7 +305,7 @@ If the replay is already running then calling this function will restart replay 
 
 # fmod_studio_command_replay_stop
 
-> **FMOD Function:** [Studio::CommandReplay::stop](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_stop)
+> **FMOD Function:** [Studio::CommandReplay::stop](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_stop)
 
 <br />
 
@@ -345,7 +345,7 @@ If the `FMOD_STUDIO_COMMANDREPLAY.SKIP_CLEANUP` flag has been used then the syst
 
 # fmod_studio_command_replay_get_current_command
 
-> **FMOD Function:** [Studio::CommandReplay::getCurrentCommand](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getcurrentcommand)
+> **FMOD Function:** [Studio::CommandReplay::getCurrentCommand](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getcurrentcommand)
 
 <br />
 
@@ -385,7 +385,7 @@ If this function is called before [fmod_studio_command_replay_start](command_rep
 
 # fmod_studio_command_replay_get_playback_state
 
-> **FMOD Function:** [Studio::CommandReplay::getPlaybackState](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getplaybackstate)
+> **FMOD Function:** [Studio::CommandReplay::getPlaybackState](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getplaybackstate)
 
 <br />
 
@@ -423,7 +423,7 @@ This function retrieves the playback state of the given CommandReplay.
 
 # fmod_studio_command_replay_set_paused
 
-> **FMOD Function:** [Studio::CommandReplay::setPaused](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setpaused)
+> **FMOD Function:** [Studio::CommandReplay::setPaused](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setpaused)
 
 <br />
 
@@ -462,7 +462,7 @@ This function sets the paused state of the given CommandReplay.
 
 # fmod_studio_command_replay_get_paused
 
-> **FMOD Function:** [Studio::CommandReplay::getPaused](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getpaused)
+> **FMOD Function:** [Studio::CommandReplay::getPaused](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getpaused)
 
 <br />
 
@@ -500,7 +500,7 @@ This function retrieves the paused state of the given CommandReplay (`true` if p
 
 # fmod_studio_command_replay_seek_to_command
 
-> **FMOD Function:** [Studio::CommandReplay::seekToCommand](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_seektocommand)
+> **FMOD Function:** [Studio::CommandReplay::seekToCommand](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_seektocommand)
 
 <br />
 
@@ -539,7 +539,7 @@ This function seeks the playback position to a command.
 
 # fmod_studio_command_replay_seek_to_time
 
-> **FMOD Function:** [Studio::CommandReplay::seekToTime](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_seektotime)
+> **FMOD Function:** [Studio::CommandReplay::seekToTime](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_seektotime)
 
 <br />
 
@@ -578,7 +578,7 @@ This function moves the playback position to the the first command at or after `
 
 # fmod_studio_command_replay_get_command_at_time
 
-> **FMOD Function:** [Studio::CommandReplay::getCommandAtTime](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getcommandattime)
+> **FMOD Function:** [Studio::CommandReplay::getCommandAtTime](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getcommandattime)
 
 <br />
 
@@ -619,7 +619,7 @@ This will return an index for the first command at or after `time`. If `time` is
 
 # fmod_studio_command_replay_get_command_count
 
-> **FMOD Function:** [Studio::CommandReplay::getCommandCount](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getcommandcount)
+> **FMOD Function:** [Studio::CommandReplay::getCommandCount](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getcommandcount)
 
 <br />
 
@@ -659,7 +659,7 @@ May be used in conjunction with [fmod_studio_command_replay_get_command_info](co
 
 # fmod_studio_command_replay_get_command_info
 
-> **FMOD Function:** [Studio::CommandReplay::getCommandInfo](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getcommandinfo)
+> **FMOD Function:** [Studio::CommandReplay::getCommandInfo](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getcommandinfo)
 
 <br />
 
@@ -700,7 +700,7 @@ May be used in conjunction with [fmod_studio_command_replay_get_command_count](c
 
 # fmod_studio_command_replay_get_command_string
 
-> **FMOD Function:** [Studio::CommandReplay::getCommandString](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getcommandstring)
+> **FMOD Function:** [Studio::CommandReplay::getCommandString](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getcommandstring)
 
 <br />
 
@@ -741,7 +741,7 @@ If the string representation of the command is too long to fit in the buffer it 
 
 # fmod_studio_command_replay_get_length
 
-> **FMOD Function:** [Studio::CommandReplay::getLength](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getlength)
+> **FMOD Function:** [Studio::CommandReplay::getLength](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getlength)
 
 <br />
 
@@ -779,7 +779,7 @@ This function retrieves the total playback time.
 
 # fmod_studio_command_replay_get_system_object
 
-> **FMOD Function:** [Studio::CommandReplay::getSystem](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getsystem)
+> **FMOD Function:** [Studio::CommandReplay::getSystem](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getsystem)
 
 <br />
 
@@ -817,7 +817,7 @@ This function retrieves the Studio System object associated with this replay obj
 
 # fmod_studio_command_replay_is_valid
 
-> **FMOD Function:** [Studio::CommandReplay::isValid](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_isvalid)
+> **FMOD Function:** [Studio::CommandReplay::isValid](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_isvalid)
 
 <br />
 
@@ -855,13 +855,13 @@ This function checks that the CommandReplay reference is valid.
 
 # fmod_studio_command_replay_set_user_data
 
-> **FMOD Function:** [Studio::CommandReplay::setUserData](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_setuserdata)
+> **FMOD Function:** [Studio::CommandReplay::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_setuserdata)
 
 <br />
 
 This function sets user data.
 
-This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data) for an example of how to get and set user data.
+This allows a real value to be attached to this object. See [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data) for an example of how to get and set user data.
 
 <br>
 
@@ -896,7 +896,7 @@ This allows a real value to be attached to this object. See [User Data](https://
 
 # fmod_studio_command_replay_get_user_data
 
-> **FMOD Function:** [Studio::CommandReplay::getUserData](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_getuserdata)
+> **FMOD Function:** [Studio::CommandReplay::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_getuserdata)
 
 <br />
 
@@ -936,7 +936,7 @@ The function returns `NaN` if there is no user data attached to the bank.
 
 # fmod_studio_command_replay_release
 
-> **FMOD Function:** [Studio::CommandReplay::release](https://www.fmod.com/docs/2.02/api/studio-api-commandreplay.html#studio_commandreplay_release)
+> **FMOD Function:** [Studio::CommandReplay::release](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#studio_commandreplay_release)
 
 <br />
 

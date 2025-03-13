@@ -2,7 +2,7 @@
 
 # **FMOD Studio System**
 
-> **FMOD Object:** [Studio::System](https://www.fmod.com/docs/2.02/api/studio-api-system.html)
+> **FMOD Object:** [Studio::System](https://www.fmod.com/docs/2.03/api/studio-api-system.html)
 
 <br />
 
@@ -82,7 +82,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_system_create
 
-> **FMOD Function:** [Studio::System::create](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_create)
+> **FMOD Function:** [Studio::System::create](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_create)
 
 <br />
 
@@ -118,7 +118,7 @@ Call [fmod_studio_system_release](studio_system#fmod_studio_system_release) to f
 
 # fmod_studio_system_init
 
-> **FMOD Function:** [Studio::System::initialize](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_initialize)
+> **FMOD Function:** [Studio::System::initialize](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_initialize)
 
 <br />
 
@@ -140,7 +140,7 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 |Argument|Type|Description|
 |----|----|----|
-|max_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.02/api/core-api-channel.html), including both virtual and real, to be used in FMOD.|
+|max_channels|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The maximum number of [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html), including both virtual and real, to be used in FMOD.|
 |studio_flags|[FMOD_STUDIO_INIT](constants#fmod_studio_init)|Studio system initialization flags.|
 |core_flags|[FMOD_INIT](constants#fmod_init)|Core system initialization flags.|
 
@@ -164,7 +164,7 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_studio_system_release
 
-> **FMOD Function:** [Studio::System::release](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_release)
+> **FMOD Function:** [Studio::System::release](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_release)
 
 <br />
 
@@ -200,7 +200,7 @@ This will free the memory used by the Studio System object and everything create
 
 # fmod_studio_system_update
 
-> **FMOD Function:** [Studio::System::update](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_update)
+> **FMOD Function:** [Studio::System::update](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_update)
 
 <br />
 
@@ -236,7 +236,7 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_studio_system_flush_commands
 
-> **FMOD Function:** [Studio::System::flushCommands](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_flushcommands)
+> **FMOD Function:** [Studio::System::flushCommands](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_flushcommands)
 
 <br />
 
@@ -270,7 +270,7 @@ This function blocks the calling thread until all pending commands have been exe
 
 # fmod_studio_system_flush_sample_loading
 
-> **FMOD Function:** [Studio::System::flushSampleLoading](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_flushsampleloading)
+> **FMOD Function:** [Studio::System::flushSampleLoading](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_flushsampleloading)
 
 <br />
 
@@ -304,13 +304,13 @@ This function blocks until all sample loading and unloading has completed.
 
 # fmod_studio_system_load_bank_custom
 
-> **FMOD Function:** [Studio::System::loadBankCustom](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_loadbankcustom)
+> **FMOD Function:** [Studio::System::loadBankCustom](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankcustom)
 
 <br />
 
 This function loads the metadata of a Studio bank and returns a handle to the Bank.
 
-Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.02/api/studio-guide.html#sample-data-loading) for details.
+Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.03/api/studio-guide.html#sample-data-loading) for details.
 
 If you use `FMOD_STUDIO_LOAD_BANK.NONBLOCKING`, this function will return a Bank handle which will be usable once it has been loaded asynchronously. This is indicated by the [fmod_last_result](misc#fmod_last_result) value after a function call that uses the Bank handle.
 
@@ -348,13 +348,13 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 # fmod_studio_system_load_bank_file
 
-> **FMOD Function:** [Studio::System::loadBankFile](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_loadbankfile)
+> **FMOD Function:** [Studio::System::loadBankFile](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankfile)
 
 <br />
 
 This function loads the metadata of a Studio bank from file, returning a handle to the Bank.
 
-Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.02/api/studio-guide.html#sample-data-loading) for details.
+Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.03/api/studio-guide.html#sample-data-loading) for details.
 
 If you use `FMOD_STUDIO_LOAD_BANK.NONBLOCKING`, this function will return a Bank handle which will be usable once it has been loaded asynchronously. This is indicated by the [fmod_last_result](misc#fmod_last_result) value after a function call that uses the Bank handle.
 
@@ -393,13 +393,13 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 # fmod_studio_system_load_bank_memory
 
-> **FMOD Function:** [Studio::System::loadBankMemory](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_loadbankmemory)
+> **FMOD Function:** [Studio::System::loadBankMemory](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankmemory)
 
 <br />
 
 This function loads the metadata of a Studio bank from memory, returning a handle to the Bank object.
 
-Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.02/api/studio-guide.html#sample-data-loading) for details.
+Sample data must be loaded separately; see [Sample Data Loading](https://www.fmod.com/docs/2.03/api/studio-guide.html#sample-data-loading) for details.
 
 When mode is `FMOD_STUDIO_LOAD_MEMORY_MODE.MEMORY`, FMOD will allocate an internal buffer and copy the data from the passed in buffer before using it. When used in this mode there are no alignment restrictions on buffer and the memory pointed to by buffer may be cleaned up at any time after this function returns.
 
@@ -444,7 +444,7 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 # fmod_studio_system_unload_all
 
-> **FMOD Function:** [Studio::System::unloadAll](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_unloadall)
+> **FMOD Function:** [Studio::System::unloadAll](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_unloadall)
 
 <br />
 
@@ -478,7 +478,7 @@ This function unloads all currently loaded banks.
 
 # fmod_studio_system_get_bank
 
-> **FMOD Function:** [Studio::System::getBank](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbank)
+> **FMOD Function:** [Studio::System::getBank](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbank)
 
 <br />
 
@@ -486,7 +486,7 @@ This function retrieves a loaded bank.
 
 `path` may be a path, such as `bank:/Weapons` or an ID string such as `{793cddb6-7fa1-4e06-b805-4c74c0fd625b}`.
 
-Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) has been loaded.
+Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) has been loaded.
 
 <br>
 
@@ -498,7 +498,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bank. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) that identifies the bank. (UTF-8 string)|
 
 <br>
 
@@ -520,7 +520,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_bank_by_id
 
-> **FMOD Function:** [Studio::System::getBankByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbankbyid)
+> **FMOD Function:** [Studio::System::getBankByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbankbyid)
 
 <br />
 
@@ -536,7 +536,7 @@ This function retrieves a loaded bank by its GUID.
 
 |Argument|Type|Description|
 |----|----|----|
-|guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bank [GUID](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths).|
+|guid_str|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Bank [GUID](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths).|
 
 <br>
 
@@ -558,7 +558,7 @@ This function retrieves a loaded bank by its GUID.
 
 # fmod_studio_system_get_bank_count
 
-> **FMOD Function:** [Studio::System::getBankCount](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbankcount)
+> **FMOD Function:** [Studio::System::getBankCount](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbankcount)
 
 <br />
 
@@ -594,7 +594,7 @@ May be used in conjunction with [fmod_studio_system_get_bank_list](studio_system
 
 # fmod_studio_system_get_bank_list
 
-> **FMOD Function:** [Studio::System::getBankList](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbanklist)
+> **FMOD Function:** [Studio::System::getBankList](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbanklist)
 
 <br />
 
@@ -630,7 +630,7 @@ May be used in conjunction with [fmod_studio_system_get_bank_count](studio_syste
 
 # fmod_studio_system_set_listener_attributes
 
-> **FMOD Function:** [Studio::System::setListenerAttributes](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setlistenerattributes)
+> **FMOD Function:** [Studio::System::setListenerAttributes](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setlistenerattributes)
 
 <br />
 
@@ -672,7 +672,7 @@ If you don't pass a value for `attenuation`, the listener only uses the position
 
 # fmod_studio_system_get_listener_attributes
 
-> **FMOD Function:** [Studio::System::getListenerAttributes](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getlistenerattributes)
+> **FMOD Function:** [Studio::System::getListenerAttributes](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getlistenerattributes)
 
 <br />
 
@@ -710,7 +710,7 @@ This function retrieves listener 3D attributes, containing a struct for the attr
 
 # fmod_studio_system_set_listener_weight
 
-> **FMOD Function:** [Studio::System::setListenerWeight](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setlistenerweight)
+> **FMOD Function:** [Studio::System::setListenerWeight](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setlistenerweight)
 
 <br />
 
@@ -755,7 +755,7 @@ The sum of all the listener weights should add up to at least 1. It is a user er
 
 # fmod_studio_system_get_listener_weight
 
-> **FMOD Function:** [Studio::System::getListenerWeight](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getlistenerweight)
+> **FMOD Function:** [Studio::System::getListenerWeight](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getlistenerweight)
 
 <br />
 
@@ -793,7 +793,7 @@ This function retrieves the weighting value of the listener.
 
 # fmod_studio_system_set_num_listeners
 
-> **FMOD Function:** [Studio::System::setNumListeners](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setnumlisteners)
+> **FMOD Function:** [Studio::System::setNumListeners](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setnumlisteners)
 
 <br />
 
@@ -801,7 +801,7 @@ This function sets the number of listeners in the 3D sound scene.
 
 If the number of listeners is set to more than 1 then FMOD uses a 'closest sound to the listener' method to determine what should be heard.
 
-See the [Studio 3D Events](https://www.fmod.com/docs/2.02/api/white-papers-studio-3d-events.html#multiple-listeners) white paper for more information.
+See the [Studio 3D Events](https://www.fmod.com/docs/2.03/api/white-papers-studio-3d-events.html#multiple-listeners) white paper for more information.
 
 <br>
 
@@ -835,7 +835,7 @@ See the [Studio 3D Events](https://www.fmod.com/docs/2.02/api/white-papers-studi
 
 # fmod_studio_system_get_num_listeners
 
-> **FMOD Function:** [Studio::System::getNumListeners](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getnumlisteners)
+> **FMOD Function:** [Studio::System::getNumListeners](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getnumlisteners)
 
 <br />
 
@@ -869,7 +869,7 @@ This function retrieves the number of listeners.
 
 # fmod_studio_system_get_bus
 
-> **FMOD Function:** [Studio::System::getBus](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbus)
+> **FMOD Function:** [Studio::System::getBus](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbus)
 
 <br />
 
@@ -877,7 +877,7 @@ This function allows you to retrieve a handle for any bus in the global mixer.
 
 `path` may be a path, such as `bus:/SFX/Ambience` or an ID string such as `{793cddb6-7fa1-4e06-b805-4c74c0fd625b}`.
 
-Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) has been loaded.
+Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) has been loaded.
 
 <br>
 
@@ -889,7 +889,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the bus. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The bank [path](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) or the [ID string](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) that identifies the bus. (UTF-8 string)|
 
 <br>
 
@@ -911,7 +911,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_bus_by_id
 
-> **FMOD Function:** [Studio::System::getBusByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbusbyid)
+> **FMOD Function:** [Studio::System::getBusByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbusbyid)
 
 <br />
 
@@ -949,7 +949,7 @@ This function allows you to retrieve a handle for any bus in the global mixer us
 
 # fmod_studio_system_get_event
 
-> **FMOD Function:** [Studio::System::getEvent](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getevent)
+> **FMOD Function:** [Studio::System::getEvent](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getevent)
 
 <br />
 
@@ -957,7 +957,7 @@ This function allows you to retrieve a handle to any loaded event description.
 
 `path` may be a path, such as `event:/UI/Cancel` or an ID string such as `{793cddb6-7fa1-4e06-b805-4c74c0fd625b}`.
 
-Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) has been loaded.
+Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) has been loaded.
 
 <br>
 
@@ -969,7 +969,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 |Argument|Type|Description|
 |----|----|----|
-|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [path or the ID string](https://www.fmod.com/docs/2.02/api/glossary.html#studio-guids-and-paths) that identifies the event or snapshot. (UTF-8 string)|
+|path|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The [path or the ID string](https://www.fmod.com/docs/2.03/api/glossary.html#studio-guids-and-paths) that identifies the event or snapshot. (UTF-8 string)|
 
 <br>
 
@@ -991,7 +991,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_event_by_id
 
-> **FMOD Function:** [Studio::System::getEventByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_geteventbyid)
+> **FMOD Function:** [Studio::System::getEventByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_geteventbyid)
 
 <br />
 
@@ -1029,7 +1029,7 @@ This function allows you to retrieve a handle to any loaded event description by
 
 # fmod_studio_system_get_parameter_by_id
 
-> **FMOD Function:** [Studio::System::getParameterByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterbyid)
+> **FMOD Function:** [Studio::System::getParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterbyid)
 
 <br />
 
@@ -1067,7 +1067,7 @@ This function retrieves a global parameter value struct by its unique identifier
 
 # fmod_studio_system_set_parameter_by_id
 
-> **FMOD Function:** [Studio::System::setParameterByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setparameterbyid)
+> **FMOD Function:** [Studio::System::setParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyid)
 
 <br />
 
@@ -1107,7 +1107,7 @@ This function sets a global parameter value by unique identifier.
 
 # fmod_studio_system_set_parameter_by_id_with_label
 
-> **FMOD Function:** [Studio::System::setParameterByIDWithLabel](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setparameterbyidwithlabel)
+> **FMOD Function:** [Studio::System::setParameterByIDWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyidwithlabel)
 
 <br />
 
@@ -1149,7 +1149,7 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 # fmod_studio_system_get_parameter_by_name
 
-> **FMOD Function:** [Studio::System::getParameterByName](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterbyname)
+> **FMOD Function:** [Studio::System::getParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterbyname)
 
 <br />
 
@@ -1187,7 +1187,7 @@ This function retrieves a global parameter value struct by name.
 
 # fmod_studio_system_set_parameter_by_name
 
-> **FMOD Function:** [Studio::System::setParameterByName](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setparameterbyname)
+> **FMOD Function:** [Studio::System::setParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyname)
 
 <br />
 
@@ -1227,7 +1227,7 @@ This function sets a global parameter value by name.
 
 # fmod_studio_system_set_parameter_by_name_with_label
 
-> **FMOD Function:** [Studio::System::setParameterByNameWithLabel](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setparameterbynamewithlabel)
+> **FMOD Function:** [Studio::System::setParameterByNameWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbynamewithlabel)
 
 <br />
 
@@ -1267,7 +1267,7 @@ This function sets a global parameter value by name, looking up the value label.
 
 # fmod_studio_system_get_parameter_description_by_name
 
-> **FMOD Function:** [Studio::System::getParameterDescriptionByName](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterdescriptionbyname)
+> **FMOD Function:** [Studio::System::getParameterDescriptionByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionbyname)
 
 <br />
 
@@ -1307,7 +1307,7 @@ This function retrieves a global parameter by name or path.
 
 # fmod_studio_system_get_parameter_description_by_id
 
-> **FMOD Function:** [Studio::System::getParameterDescriptionByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterdescriptionbyid)
+> **FMOD Function:** [Studio::System::getParameterDescriptionByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionbyid)
 
 <br />
 
@@ -1345,7 +1345,7 @@ This function retrieves a global parameter by ID.
 
 # fmod_studio_system_get_parameter_description_count
 
-> **FMOD Function:** [Studio::System::getParameterDescriptionCount](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterdescriptioncount)
+> **FMOD Function:** [Studio::System::getParameterDescriptionCount](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptioncount)
 
 <br />
 
@@ -1379,7 +1379,7 @@ This function retrieves the number of global parameters.
 
 # fmod_studio_system_get_parameter_description_list
 
-> **FMOD Function:** [Studio::System::getParameterDescriptionList](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterdescriptionlist)
+> **FMOD Function:** [Studio::System::getParameterDescriptionList](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionlist)
 
 <br />
 
@@ -1413,7 +1413,7 @@ This function retrieves an array of global parameters.
 
 # fmod_studio_system_get_parameter_label_by_name
 
-> **FMOD Function:** [Studio::System::getParameterLabelByName](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterlabelbyname)
+> **FMOD Function:** [Studio::System::getParameterLabelByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterlabelbyname)
 
 <br />
 
@@ -1454,7 +1454,7 @@ This function retrieves a global parameter label by name or path.
 
 # fmod_studio_system_get_parameter_label_by_id
 
-> **FMOD Function:** [Studio::System::getParameterLabelByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getparameterlabelbyid)
+> **FMOD Function:** [Studio::System::getParameterLabelByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterlabelbyid)
 
 <br />
 
@@ -1493,7 +1493,7 @@ This function retrieves a global parameter label by ID.
 
 # fmod_studio_system_get_vca
 
-> **FMOD Function:** [Studio::System::getVCA](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getvca)
+> **FMOD Function:** [Studio::System::getVCA](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getvca)
 
 <br />
 
@@ -1501,7 +1501,7 @@ This function allows you to retrieve a handle for any VCA in the global mixer.
 
 `path` may be a path, such as `vca:/MyVCA`, or an ID string, such as `{d9982c58-a056-4e6c-b8e3-883854b4bffb}`.
 
-Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) has been loaded.
+Note that path lookups will only succeed if the [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) has been loaded.
 
 <br>
 
@@ -1535,7 +1535,7 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_vca_by_id
 
-> **FMOD Function:** [Studio::System::getVCAByID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getvcabyid)
+> **FMOD Function:** [Studio::System::getVCAByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getvcabyid)
 
 <br />
 
@@ -1573,7 +1573,7 @@ This function allows you to retrieve a handle for any VCA in the global mixer by
 
 # fmod_studio_system_set_advanced_settings
 
-> **FMOD Function:** [Studio::System::setAdvancedSettings](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setadvancedsettings)
+> **FMOD Function:** [Studio::System::setAdvancedSettings](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setadvancedsettings)
 
 <br />
 
@@ -1622,7 +1622,7 @@ fmod_studio_system_set_advanced_settings(_adv_settings);
 
 # fmod_studio_system_get_advanced_settings
 
-> **FMOD Function:** [Studio::System::getAdvancedSettings](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getadvancedsettings)
+> **FMOD Function:** [Studio::System::getAdvancedSettings](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getadvancedsettings)
 
 <br />
 
@@ -1656,7 +1656,7 @@ This function retrieves advanced settings.
 
 # fmod_studio_system_start_command_capture
 
-> **FMOD Function:** [Studio::System::startCommandCapture](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_startcommandcapture)
+> **FMOD Function:** [Studio::System::startCommandCapture](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_startcommandcapture)
 
 <br />
 
@@ -1699,7 +1699,7 @@ Unless the `FMOD_STUDIO_COMMANDCAPTURE.SKIP_INITIAL_STATE` flag is specified, th
 
 # fmod_studio_system_stop_command_capture
 
-> **FMOD Function:** [Studio::System::stopCommandCapture](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_stopcommandcapture)
+> **FMOD Function:** [Studio::System::stopCommandCapture](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_stopcommandcapture)
 
 <br />
 
@@ -1733,7 +1733,7 @@ This function stops recording Studio commands.
 
 # fmod_studio_system_load_command_replay
 
-> **FMOD Function:** [Studio::System::loadCommandReplay](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_loadcommandreplay)
+> **FMOD Function:** [Studio::System::loadCommandReplay](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadcommandreplay)
 
 <br />
 
@@ -1772,7 +1772,7 @@ This function loads a command replay and returns its handle.
 
 # fmod_studio_system_get_buffer_usage
 
-> **FMOD Function:** [Studio::System::getBufferUsage](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getbufferusage)
+> **FMOD Function:** [Studio::System::getBufferUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbufferusage)
 
 <br />
 
@@ -1810,7 +1810,7 @@ Stalls due to the studio command queue overflowing can be avoided by setting a l
 
 # fmod_studio_system_reset_buffer_usage
 
-> **FMOD Function:** [Studio::System::resetBufferUsage](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_resetbufferusage)
+> **FMOD Function:** [Studio::System::resetBufferUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_resetbufferusage)
 
 <br />
 
@@ -1844,7 +1844,7 @@ This function resets the memory buffer usage statistics tracked by the FMOD Stud
 
 # fmod_studio_system_get_cpu_usage
 
-> **FMOD Function:** [Studio::System::getCPUUsage](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getcpuusage)
+> **FMOD Function:** [Studio::System::getCPUUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getcpuusage)
 
 <br />
 
@@ -1880,7 +1880,7 @@ For readability, the percentage values are smoothed to provide a more stable out
 
 # fmod_studio_system_get_memory_usage
 
-> **FMOD Function:** [Studio::System::getMemoryUsage](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getmemoryusage)
+> **FMOD Function:** [Studio::System::getMemoryUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getmemoryusage)
 
 <br />
 
@@ -1918,7 +1918,7 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 # fmod_studio_system_set_callback
 
-> **FMOD Function:** [Studio::System::setCallback](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setcallback)
+> **FMOD Function:** [Studio::System::setCallback](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setcallback)
 
 <br />
 
@@ -1970,7 +1970,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_studio_system_set_user_data
 
-> **FMOD Function:** [Studio::System::setUserData](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_setuserdata)
+> **FMOD Function:** [Studio::System::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setuserdata)
 
 <br />
 
@@ -2008,7 +2008,7 @@ This function allows you to attach a real value to this object.
 
 # fmod_studio_system_get_user_data
 
-> **FMOD Function:** [Studio::System::getUserData](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getuserdata)
+> **FMOD Function:** [Studio::System::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getuserdata)
 
 <br />
 
@@ -2042,7 +2042,7 @@ This function retrieves the real value attached to this object. Returns `NaN` if
 
 # fmod_studio_system_get_sound_info
 
-> **FMOD Function:** [Studio::System::getSoundInfo](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getsoundinfo)
+> **FMOD Function:** [Studio::System::getSoundInfo](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getsoundinfo)
 
 <br />
 
@@ -2086,7 +2086,7 @@ When the banks have been loaded via [fmod_studio_system_load_bank_memory](studio
 
 # fmod_studio_system_get_core_system
 
-> **FMOD Function:** [Studio::System::getCoreSystem](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_getcoresystem)
+> **FMOD Function:** [Studio::System::getCoreSystem](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getcoresystem)
 
 <br />
 
@@ -2122,13 +2122,13 @@ The Core System object can be retrieved before initializing the Studio System ob
 
 # fmod_studio_system_lookup_id
 
-> **FMOD Function:** [Studio::System::lookupID](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_lookupid)
+> **FMOD Function:** [Studio::System::lookupID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_lookupid)
 
 <br />
 
 This function retrieves the GUID for a bank, event, snapshot, bus or VCA.
 
-The [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned in the next [fmod_last_result](misc#fmod_last_result) call.
+The [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned in the next [fmod_last_result](misc#fmod_last_result) call.
 
 The path can be copied to the system clipboard from FMOD Studio using the "Copy Path" context menu command.
 
@@ -2164,13 +2164,13 @@ The path can be copied to the system clipboard from FMOD Studio using the "Copy 
 
 # fmod_studio_system_lookup_path
 
-> **FMOD Function:** [Studio::System::lookupPath](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_lookuppath)
+> **FMOD Function:** [Studio::System::lookupPath](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_lookuppath)
 
 <br />
 
 This function retrieves the path for a bank, event, snapshot, bus or VCA.
 
-The [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strings-bank) must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned in the next [fmod_last_result](misc#fmod_last_result) call.
+The [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strings-bank) must be loaded prior to calling this function, otherwise `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returned in the next [fmod_last_result](misc#fmod_last_result) call.
 
 <br>
 
@@ -2204,7 +2204,7 @@ The [strings bank](https://www.fmod.com/docs/2.02/api/glossary.html#studio-strin
 
 # fmod_studio_system_is_valid
 
-> **FMOD Function:** [Studio::System::isValid](https://www.fmod.com/docs/2.02/api/studio-api-system.html#studio_system_isvalid)
+> **FMOD Function:** [Studio::System::isValid](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_isvalid)
 
 <br />
 

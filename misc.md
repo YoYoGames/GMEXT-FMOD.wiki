@@ -27,7 +27,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_memory_get_stats
 
-> **FMOD Function:** [Memory_GetStats](https://www.fmod.com/docs/2.02/api/core-api-common.html#memory_getstats)
+> **FMOD Function:** [Memory_GetStats](https://www.fmod.com/docs/2.03/api/core-api-common.html#memory_getstats)
 
 <br />
 
@@ -45,7 +45,7 @@ This information is byte accurate and counts all allocs and frees internally. Th
 
 |Argument|Type|Description|
 |----|----|----|
-|blocking|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a flag to indicate whether to favour speed or accuracy. Specifying `true` for this parameter will flush the [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) network to make sure all queued allocations happen immediately, which can be costly.|
+|blocking|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|This is a flag to indicate whether to favour speed or accuracy. Specifying `true` for this parameter will flush the [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) network to make sure all queued allocations happen immediately, which can be costly.|
 
 <br>
 
@@ -67,7 +67,7 @@ This information is byte accurate and counts all allocs and frees internally. Th
 
 # fmod_debug_initialize
 
-> **FMOD Function:** [Debug_Initialize](https://www.fmod.com/docs/2.02/api/core-api-common.html#debug_initialize)
+> **FMOD Function:** [Debug_Initialize](https://www.fmod.com/docs/2.03/api/core-api-common.html#debug_initialize)
 
 <br />
 
@@ -81,7 +81,7 @@ Note that:
 * `FMOD_DEBUG_FLAGS.LEVEL_WARNING` produces warnings and error messages.
 * `FMOD_DEBUG_FLAGS.LEVEL_ERROR` produces error messages only.
 
-See Also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#callback-behavior)
+See Also: [Callback Behavior](https://www.fmod.com/docs/2.03/api/glossary.html#callback-behavior)
 
 <br>
 
@@ -117,7 +117,7 @@ See Also: [Callback Behavior](https://www.fmod.com/docs/2.02/api/glossary.html#c
 
 # fmod_thread_set_attributes
 
-> **FMOD Function:** [Thread_SetAttributes](https://www.fmod.com/docs/2.02/api/core-api-common.html#thread_setattributes)
+> **FMOD Function:** [Thread_SetAttributes](https://www.fmod.com/docs/2.03/api/core-api-common.html#thread_setattributes)
 
 <br />
 

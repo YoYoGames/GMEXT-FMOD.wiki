@@ -2,13 +2,13 @@
 
 # **DSP**
 
-> **FMOD Object:** [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html)
+> **FMOD Object:** [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html)
 
 <br />
 
 This module contains functionality related to DSPs (Digital Signal Processors), which are nodes within a graph that transforms input audio signals to an output stream.
 
-See the [DSP Architecture Guide](https://www.fmod.com/docs/2.02/api/white-papers-dsp-architecture.html) for more information.
+See the [DSP Architecture Guide](https://www.fmod.com/docs/2.03/api/white-papers-dsp-architecture.html) for more information.
 
 ## Functions
 
@@ -63,11 +63,11 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_dsp_add_input
 
-> **FMOD Function:** [DSP::addInput](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_addinput)
+> **FMOD Function:** [DSP::addInput](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_addinput)
 
 <br />
 
-This function adds a [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html) unit as an input to this object and returns the new [DSPConnection](https://www.fmod.com/docs/2.02/api/core-api-dspconnection.html) between the two units.
+This function adds a [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) unit as an input to this object and returns the new [DSPConnection](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html) between the two units.
 
 The returned connection will remain valid until the units are disconnected.
 
@@ -85,7 +85,7 @@ The returned connection will remain valid until the units are disconnected.
 
 |Argument|Type|Description|
 |----|----|----|
-|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a [DSP](https://www.fmod.com/docs/2.02/api/core-api-dsp.html).|
+|dsp_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to a [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html).|
 |dsp_input_ref|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|A reference to the DSP unit to be added to `dsp_ref`.|
 |dsp_connection_type|[FMOD_DSPCONNECTION_TYPE](constants#fmod_dspconnection_type)|The type of connection between the two units. Optional. Default is `FMOD_DSPCONNECTION_TYPE.STANDARD`.|
 
@@ -109,7 +109,7 @@ The returned connection will remain valid until the units are disconnected.
 
 # fmod_dsp_get_input
 
-> **FMOD Function:** [DSP::getInput](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getinput)
+> **FMOD Function:** [DSP::getInput](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getinput)
 
 <br />
 
@@ -154,7 +154,7 @@ The returned connection will remain valid until the units are disconnected.
 
 # fmod_dsp_get_output
 
-> **FMOD Function:** [DSP::getOutput](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getoutput)
+> **FMOD Function:** [DSP::getOutput](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getoutput)
 
 <br />
 
@@ -199,7 +199,7 @@ The returned connection will remain valid until the units are disconnected.
 
 # fmod_dsp_get_num_inputs
 
-> **FMOD Function:** [DSP::getNumInputs](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getnuminputs)
+> **FMOD Function:** [DSP::getNumInputs](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getnuminputs)
 
 <br />
 
@@ -241,7 +241,7 @@ This function retrieves the number of DSP units in the given DSP's input list.
 
 # fmod_dsp_get_num_outputs
 
-> **FMOD Function:** [DSP::getNumOutputs](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getnumoutputs)
+> **FMOD Function:** [DSP::getNumOutputs](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getnumoutputs)
 
 <br />
 
@@ -283,7 +283,7 @@ This function retrieves the number of DSP units in the given DSP's output list.
 
 # fmod_dsp_disconnect_all
 
-> **FMOD Function:** [DSP::disconnectAll](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_disconnectall)
+> **FMOD Function:** [DSP::disconnectAll](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_disconnectall)
 
 <br />
 
@@ -325,7 +325,7 @@ This is a convenience function that is faster than disconnecting all inputs and 
 
 # fmod_dsp_disconnect_from
 
-> **FMOD Function:** [DSP::disconnectFrom](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_disconnectfrom)
+> **FMOD Function:** [DSP::disconnectFrom](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_disconnectfrom)
 
 <br />
 
@@ -369,7 +369,7 @@ After this operation `dsp_connection_ref` is no longer valid.
 
 # fmod_dsp_get_data_parameter_index
 
-> **FMOD Function:** [DSP::getDataParameterIndex](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getdataparameterindex)
+> **FMOD Function:** [DSP::getDataParameterIndex](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getdataparameterindex)
 
 <br />
 
@@ -412,7 +412,7 @@ The function returns the index of the first data parameter of type `data_type` a
 
 # fmod_dsp_get_num_parameters
 
-> **FMOD Function:** [DSP::getNumParameters](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getnumparameters)
+> **FMOD Function:** [DSP::getNumParameters](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getnumparameters)
 
 <br />
 
@@ -452,7 +452,7 @@ You can use this value to enumerate all parameters of a DSP unit with [fmod_dsp_
 
 # fmod_dsp_set_parameter_bool
 
-> **FMOD Function:** [DSP::setParameterBool](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setparameterbool)
+> **FMOD Function:** [DSP::setParameterBool](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setparameterbool)
 
 <br />
 
@@ -492,7 +492,7 @@ This function sets a boolean parameter by index.
 
 # fmod_dsp_get_parameter_bool
 
-> **FMOD Function:** [DSP::getParameterBool](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getparameterbool)
+> **FMOD Function:** [DSP::getParameterBool](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getparameterbool)
 
 <br />
 
@@ -531,7 +531,7 @@ This function retrieves a boolean parameter by index.
 
 # fmod_dsp_set_parameter_data
 
-> **FMOD Function:** [DSP::setParameterData](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setparameterdata)
+> **FMOD Function:** [DSP::setParameterData](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setparameterdata)
 
 <br />
 
@@ -578,7 +578,7 @@ You write the binary data for the parameter to a buffer using the [Buffer functi
 
 # fmod_dsp_get_parameter_data
 
-> **FMOD Function:** [DSP::getParameterData](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getparameterdata)
+> **FMOD Function:** [DSP::getParameterData](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getparameterdata)
 
 <br />
 
@@ -647,7 +647,7 @@ Note that no new call to the function is made since this code executes in the St
 
 # fmod_dsp_set_parameter_float
 
-> **FMOD Function:** [DSP::setParameterFloat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setparameterfloat)
+> **FMOD Function:** [DSP::setParameterFloat](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setparameterfloat)
 
 <br />
 
@@ -687,7 +687,7 @@ This function sets a floating point parameter by index.
 
 # fmod_dsp_get_parameter_float
 
-> **FMOD Function:** [DSP::getParameterFloat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getparameterfloat)
+> **FMOD Function:** [DSP::getParameterFloat](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getparameterfloat)
 
 <br />
 
@@ -726,7 +726,7 @@ This function retrieves a floating point parameter by index.
 
 # fmod_dsp_set_parameter_int
 
-> **FMOD Function:** [DSP::setParameterInt](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setparameterint)
+> **FMOD Function:** [DSP::setParameterInt](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setparameterint)
 
 <br />
 
@@ -766,7 +766,7 @@ This function sets an integer parameter by index.
 
 # fmod_dsp_get_parameter_int
 
-> **FMOD Function:** [DSP::getParameterInt](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getparameterint)
+> **FMOD Function:** [DSP::getParameterInt](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getparameterint)
 
 <br />
 
@@ -805,7 +805,7 @@ This function retrieves an integer parameter by index.
 
 # fmod_dsp_get_parameter_info
 
-> **FMOD Function:** [DSP::getParameterInfo](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getparameterinfo)
+> **FMOD Function:** [DSP::getParameterInfo](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getparameterinfo)
 
 <br />
 
@@ -843,7 +843,7 @@ This function retrieves information about a specified parameter.
 
 # fmod_dsp_set_channel_format
 
-> **FMOD Function:** [DSP::setChannelFormat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setchannelformat)
+> **FMOD Function:** [DSP::setChannelFormat](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setchannelformat)
 
 <br />
 
@@ -888,7 +888,7 @@ This function sets the PCM input format this DSP will receive when processing.
 
 # fmod_dsp_get_channel_format
 
-> **FMOD Function:** [DSP::getChannelFormat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getchannelformat)
+> **FMOD Function:** [DSP::getChannelFormat](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getchannelformat)
 
 <br />
 
@@ -926,7 +926,7 @@ This function retrieves the PCM input format this DSP will receive when processi
 
 # fmod_dsp_get_output_channel_format
 
-> **FMOD Function:** [DSP::getOutputChannelFormat](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getoutputchannelformat)
+> **FMOD Function:** [DSP::getOutputChannelFormat](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getoutputchannelformat)
 
 <br />
 
@@ -967,7 +967,7 @@ This function retrieves the output format this DSP will produce when processing 
 
 # fmod_dsp_get_metering_info
 
-> **FMOD Function:** [DSP::getMeteringInfo](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getmeteringinfo)
+> **FMOD Function:** [DSP::getMeteringInfo](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getmeteringinfo)
 
 <br />
 
@@ -1013,7 +1013,7 @@ This function retrieves the signal metering information.
 
 # fmod_dsp_set_metering_enabled
 
-> **FMOD Function:** [DSP::setMeteringEnabled](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setmeteringenabled)
+> **FMOD Function:** [DSP::setMeteringEnabled](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setmeteringenabled)
 
 <br />
 
@@ -1061,7 +1061,7 @@ Enabled metering allows [fmod_dsp_get_metering_info](DSP#fmod_dsp_get_metering_i
 
 # fmod_dsp_get_metering_enabled
 
-> **FMOD Function:** [DSP::getMeteringEnabled](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getmeteringenabled)
+> **FMOD Function:** [DSP::getMeteringEnabled](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getmeteringenabled)
 
 <br />
 
@@ -1099,7 +1099,7 @@ This function retrieves the input and output signal metering enabled states.
 
 # fmod_dsp_set_active
 
-> **FMOD Function:** [DSP::setActive](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setactive)
+> **FMOD Function:** [DSP::setActive](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setactive)
 
 <br />
 
@@ -1144,7 +1144,7 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 # fmod_dsp_get_active
 
-> **FMOD Function:** [DSP::getActive](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getactive)
+> **FMOD Function:** [DSP::getActive](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getactive)
 
 <br />
 
@@ -1188,7 +1188,7 @@ If `active` is false, processing of this unit and its inputs are stopped.
 
 # fmod_dsp_set_bypass
 
-> **FMOD Function:** [DSP::setBypass](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setbypass)
+> **FMOD Function:** [DSP::setBypass](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setbypass)
 
 <br />
 
@@ -1229,7 +1229,7 @@ If `bypass` is `true`, processing of this unit is skipped but it continues to pr
 
 # fmod_dsp_get_bypass
 
-> **FMOD Function:** [DSP::getBypass](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getbypass)
+> **FMOD Function:** [DSP::getBypass](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getbypass)
 
 <br />
 
@@ -1269,7 +1269,7 @@ If the returned value is `true`, processing of this unit is skipped but it conti
 
 # fmod_dsp_set_wet_dry_mix
 
-> **FMOD Function:** [DSP::setWetDryMix](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setwetdrymix)
+> **FMOD Function:** [DSP::setWetDryMix](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setwetdrymix)
 
 <br />
 
@@ -1310,7 +1310,7 @@ This function sets the scale of the wet and dry signal components.
 
 # fmod_dsp_get_wet_dry_mix
 
-> **FMOD Function:** [DSP::getWetDryMix](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getwetdrymix)
+> **FMOD Function:** [DSP::getWetDryMix](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getwetdrymix)
 
 <br />
 
@@ -1348,7 +1348,7 @@ This function retrieves the scale of the wet and dry signal components.
 
 # fmod_dsp_get_idle
 
-> **FMOD Function:** [DSP::getIdle](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getidle)
+> **FMOD Function:** [DSP::getIdle](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getidle)
 
 <br />
 
@@ -1390,7 +1390,7 @@ Each DSP type has the potential to have differing idle behaviour based on the ty
 
 # fmod_dsp_reset
 
-> **FMOD Function:** [DSP::reset](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_reset)
+> **FMOD Function:** [DSP::reset](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_reset)
 
 <br />
 
@@ -1430,7 +1430,7 @@ This will clear all internal state derived from input signal while retaining any
 
 # fmod_dsp_release
 
-> **FMOD Function:** [DSP::release](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_release)
+> **FMOD Function:** [DSP::release](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_release)
 
 <br />
 
@@ -1470,7 +1470,7 @@ If the DSP is not removed from the network with [fmod_channel_control_remove_dsp
 
 # fmod_dsp_get_type
 
-> **FMOD Function:** [DSP::getType](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_gettype)
+> **FMOD Function:** [DSP::getType](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_gettype)
 
 <br />
 
@@ -1510,7 +1510,7 @@ This is only valid for built-in FMOD effects. Any user plugins will simply retur
 
 # fmod_dsp_get_info
 
-> **FMOD Function:** [DSP::getInfo](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getinfo)
+> **FMOD Function:** [DSP::getInfo](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getinfo)
 
 <br />
 
@@ -1548,7 +1548,7 @@ This function retrieves information about this DSP unit.
 
 # fmod_dsp_get_cpu_usage
 
-> **FMOD Function:** [DSP::getCPUUsage](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getcpuusage)
+> **FMOD Function:** [DSP::getCPUUsage](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getcpuusage)
 
 <br />
 
@@ -1590,7 +1590,7 @@ This function retrieves statistics on the mixer thread CPU usage for this unit.
 
 # fmod_dsp_set_user_data
 
-> **FMOD Function:** [DSP::setUserData](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setuserdata)
+> **FMOD Function:** [DSP::setUserData](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setuserdata)
 
 <br />
 
@@ -1598,7 +1598,7 @@ This function sets a floating-point user value associated with this object.
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to set a real value (a double-precision floating-point value).
 
 <br>
 
@@ -1633,7 +1633,7 @@ This function sets a floating-point user value associated with this object.
 
 # fmod_dsp_get_user_data
 
-> **FMOD Function:** [DSP::getUserData](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getuserdata)
+> **FMOD Function:** [DSP::getUserData](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getuserdata)
 
 <br />
 
@@ -1641,7 +1641,7 @@ This function retrieves a floating point user value associated with this object.
 
 > [!NOTE]
 >
->  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.02/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
+>  While FMOD supports arbitrary [User Data](https://www.fmod.com/docs/2.03/api/glossary.html#user-data), this function only allows you to get a real value (a double-precision floating-point value).
 
 <br>
 
@@ -1675,7 +1675,7 @@ This function retrieves a floating point user value associated with this object.
 
 # fmod_dsp_set_callback
 
-> **FMOD Function:** [DSP::setCallback](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_setcallback)
+> **FMOD Function:** [DSP::setCallback](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_setcallback)
 
 <br />
 
@@ -1730,7 +1730,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_dsp_get_system_object
 
-> **FMOD Function:** [DSP::getSystemObject](https://www.fmod.com/docs/2.02/api/core-api-dsp.html#dsp_getsystemobject)
+> **FMOD Function:** [DSP::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#dsp_getsystemobject)
 
 <br />
 
