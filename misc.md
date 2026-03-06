@@ -27,6 +27,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_memory_get_stats
 
+> **:link: External:** False
+
 > **FMOD Function:** [Memory_GetStats](https://www.fmod.com/docs/2.03/api/core-api-common.html#memory_getstats)
 
 <br />
@@ -66,6 +68,8 @@ This information is byte accurate and counts all allocs and frees internally. Th
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_debug_initialize
+
+> **:link: External:** False
 
 > **FMOD Function:** [Debug_Initialize](https://www.fmod.com/docs/2.03/api/core-api-common.html#debug_initialize)
 
@@ -117,6 +121,8 @@ See Also: [Callback Behavior](https://www.fmod.com/docs/2.03/api/glossary.html#c
 
 # fmod_thread_set_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Thread_SetAttributes](https://www.fmod.com/docs/2.03/api/core-api-common.html#thread_setattributes)
 
 <br />
@@ -166,6 +172,8 @@ The stack size can be specified explicitly, however for each thread you should p
 
 # fmod_last_result
 
+> **:link: External:** False
+
 This function returns the result of the last call to any of FMOD's functions.
 
 The extension functions themselves don't return a value indicating if a function call was succesful or not.
@@ -199,6 +207,8 @@ You should therefore use this function if you want to get the result of the last
 
 # fmod_path_bundle
 
+> **:link: External:** False
+
 Since FMOD uses direct C++ access to the file system, it doesn't know anything about the user path automatically. This function returns the full bundle path to an [Included File](https://manual.gamemaker.io/monthly/en/Settings/Included_Files.htm) in the `datafiles` folder.
 
 <br>
@@ -228,6 +238,8 @@ Since FMOD uses direct C++ access to the file system, it doesn't know anything a
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_path_user
+
+> **:link: External:** False
 
 Since FMOD uses direct C++ access to the file system, it doesn't know anything about the bundle path automatically. This function returns the full path to a file stored in the save path.
 

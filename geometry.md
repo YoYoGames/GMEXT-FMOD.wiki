@@ -41,6 +41,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_geometry_set_polygon_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::setPolygonAttributes](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setpolygonattributes)
 
 <br />
@@ -83,6 +85,8 @@ This function sets individual attributes for a polygon inside a geometry object.
 
 # fmod_geometry_get_polygon_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getPolygonAttributes](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getpolygonattributes)
 
 <br />
@@ -122,6 +126,8 @@ This function retrieves the attributes for a polygon.
 
 # fmod_geometry_get_polygon_num_vertices
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getPolygonNumVertices](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getpolygonnumvertices)
 
 <br />
@@ -160,6 +166,8 @@ This function gets the number of vertices in a polygon.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_set_polygon_vertex
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::setPolygonVertex](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setpolygonvertex)
 
@@ -208,6 +216,8 @@ You may get better results if you want to modify your object by using [fmod_geom
 
 # fmod_geometry_get_polygon_vertex
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getPolygonVertex](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getpolygonvertex)
 
 <br />
@@ -247,6 +257,8 @@ This function retrieves the position of a vertex.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_set_position
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::setPosition](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setposition)
 
@@ -291,6 +303,8 @@ This function sets the 3D position of the object.
 
 # fmod_geometry_get_position
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getPosition](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getposition)
 
 <br />
@@ -332,6 +346,8 @@ This function retrieves the 3D position of the object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_set_rotation
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::setRotation](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setrotation)
 
@@ -375,6 +391,8 @@ See remarks in [fmod_system_set_3d_listener_attributes](system#fmod_system_set_3
 
 # fmod_geometry_get_rotation
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getRotation](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getrotation)
 
 <br />
@@ -412,6 +430,8 @@ This function retrieves the 3D orientation of the object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_set_scale
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::setScale](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setscale)
 
@@ -452,6 +472,8 @@ This function sets the 3D scale of the object.
 
 # fmod_geometry_get_scale
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getScale](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getscale)
 
 <br />
@@ -489,6 +511,8 @@ This function retrieves the 3D scale of the object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_add_polygon
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::addPolygon](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_addpolygon)
 
@@ -546,6 +570,8 @@ It returns the polygon index that you can use with other per polygon based funct
 
 # fmod_geometry_set_active
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::setActive](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setactive)
 
 <br />
@@ -585,6 +611,8 @@ This function sets whether an object is processed by the geometry engine.
 
 # fmod_geometry_get_active
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getActive](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getactive)
 
 <br />
@@ -622,6 +650,8 @@ This function retrieves whether an object is processed by the geometry engine.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_get_max_polygons
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::getMaxPolygons](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getmaxpolygons)
 
@@ -665,6 +695,8 @@ This function retrieves the maximum number of polygons and vertices allocatable 
 
 # fmod_geometry_get_num_polygons
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getNumPolygons](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getnumpolygons)
 
 <br />
@@ -702,6 +734,8 @@ This function retrieves the number of polygons in this object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_set_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::setUserData](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_setuserdata)
 
@@ -746,6 +780,8 @@ This function sets a floating-point user value associated with this object.
 
 # fmod_geometry_get_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::getUserData](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_getuserdata)
 
 <br />
@@ -788,6 +824,8 @@ This function retrieves a user value associated with this object, as set with an
 
 # fmod_geometry_release
 
+> **:link: External:** False
+
 > **FMOD Function:** [Geometry::release](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_release)
 
 <br />
@@ -825,6 +863,8 @@ This function frees a geometry object and releases its memory.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_geometry_save
+
+> **:link: External:** False
 
 > **FMOD Function:** [Geometry::save](https://www.fmod.com/docs/2.03/api/core-api-geometry.html#geometry_save)
 

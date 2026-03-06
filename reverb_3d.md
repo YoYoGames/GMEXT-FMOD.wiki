@@ -30,6 +30,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_reverb_3d_set_3d_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Reverb3D::set3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_set3dattributes)
 
 <br />
@@ -75,6 +77,8 @@ See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_get_3d_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Reverb3D::get3DAttributes](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_get3dattributes)
 
 <br />
@@ -114,6 +118,8 @@ See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.ht
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_reverb_3d_set_properties
+
+> **:link: External:** False
 
 > **FMOD Function:** [Reverb3D::setProperties](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setproperties)
 
@@ -169,6 +175,8 @@ This function sets the environmental properties of a reverb sphere.
 
 # fmod_reverb_3d_get_properties
 
+> **:link: External:** False
+
 > **FMOD Function:** [Reverb3D::getProperties](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getproperties)
 
 <br />
@@ -208,6 +216,8 @@ See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.ht
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_reverb_3d_set_active
+
+> **:link: External:** False
 
 > **FMOD Function:** [Reverb3D::setActive](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setactive)
 
@@ -250,6 +260,8 @@ See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.ht
 
 # fmod_reverb_3d_get_active
 
+> **:link: External:** False
+
 > **FMOD Function:** [Reverb3D::getActive](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getactive)
 
 <br />
@@ -289,6 +301,8 @@ See the [3D Reverb](https://www.fmod.com/docs/2.03/api/white-papers-3d-reverb.ht
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_reverb_3d_release
+
+> **:link: External:** False
 
 > **FMOD Function:** [Reverb3D::release](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_release)
 
@@ -332,6 +346,8 @@ This function releases the memory for a reverb object and makes it inactive.
 
 # fmod_reverb_3d_set_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Reverb3D::setUserData](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_setuserdata)
 
 <br />
@@ -374,6 +390,8 @@ This function sets a single floating-point user value associated with this objec
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_reverb_3d_get_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Reverb3D::getUserData](https://www.fmod.com/docs/2.03/api/core-api-reverb3d.html#reverb3d_getuserdata)
 

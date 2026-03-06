@@ -82,6 +82,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_system_create
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::create](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_create)
 
 <br />
@@ -117,6 +119,8 @@ Call [fmod_studio_system_release](studio_system#fmod_studio_system_release) to f
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_init
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::initialize](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_initialize)
 
@@ -164,6 +168,8 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_studio_system_release
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::release](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_release)
 
 <br />
@@ -199,6 +205,8 @@ This will free the memory used by the Studio System object and everything create
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_update
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::update](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_update)
 
@@ -236,6 +244,8 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_studio_system_flush_commands
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::flushCommands](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_flushcommands)
 
 <br />
@@ -270,6 +280,8 @@ This function blocks the calling thread until all pending commands have been exe
 
 # fmod_studio_system_flush_sample_loading
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::flushSampleLoading](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_flushsampleloading)
 
 <br />
@@ -303,6 +315,8 @@ This function blocks until all sample loading and unloading has completed.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_load_bank_custom
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::loadBankCustom](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankcustom)
 
@@ -348,6 +362,8 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 # fmod_studio_system_load_bank_file
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::loadBankFile](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankfile)
 
 <br />
@@ -392,6 +408,8 @@ If a bank has been split, separating out assets and optionally streams from the 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_load_bank_memory
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::loadBankMemory](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadbankmemory)
 
@@ -444,6 +462,8 @@ If a bank has been split, separating out assets and optionally streams from the 
 
 # fmod_studio_system_unload_all
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::unloadAll](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_unloadall)
 
 <br />
@@ -477,6 +497,8 @@ This function unloads all currently loaded banks.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_bank
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getBank](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbank)
 
@@ -520,6 +542,8 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_bank_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getBankByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbankbyid)
 
 <br />
@@ -558,6 +582,8 @@ This function retrieves a loaded bank by its GUID.
 
 # fmod_studio_system_get_bank_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getBankCount](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbankcount)
 
 <br />
@@ -594,6 +620,8 @@ May be used in conjunction with [fmod_studio_system_get_bank_list](studio_system
 
 # fmod_studio_system_get_bank_list
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getBankList](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbanklist)
 
 <br />
@@ -629,6 +657,8 @@ May be used in conjunction with [fmod_studio_system_get_bank_count](studio_syste
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_listener_attributes
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setListenerAttributes](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setlistenerattributes)
 
@@ -672,6 +702,8 @@ If you don't pass a value for `attenuation`, the listener only uses the position
 
 # fmod_studio_system_get_listener_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getListenerAttributes](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getlistenerattributes)
 
 <br />
@@ -709,6 +741,8 @@ This function retrieves listener 3D attributes, containing a struct for the attr
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_listener_weight
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setListenerWeight](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setlistenerweight)
 
@@ -755,6 +789,8 @@ The sum of all the listener weights should add up to at least 1. It is a user er
 
 # fmod_studio_system_get_listener_weight
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getListenerWeight](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getlistenerweight)
 
 <br />
@@ -792,6 +828,8 @@ This function retrieves the weighting value of the listener.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_num_listeners
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setNumListeners](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setnumlisteners)
 
@@ -835,6 +873,8 @@ See the [Studio 3D Events](https://www.fmod.com/docs/2.03/api/white-papers-studi
 
 # fmod_studio_system_get_num_listeners
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getNumListeners](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getnumlisteners)
 
 <br />
@@ -868,6 +908,8 @@ This function retrieves the number of listeners.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_bus
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getBus](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbus)
 
@@ -911,6 +953,8 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_bus_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getBusByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbusbyid)
 
 <br />
@@ -948,6 +992,8 @@ This function allows you to retrieve a handle for any bus in the global mixer us
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_event
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getEvent](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getevent)
 
@@ -991,6 +1037,8 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_event_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getEventByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_geteventbyid)
 
 <br />
@@ -1029,6 +1077,8 @@ This function allows you to retrieve a handle to any loaded event description by
 
 # fmod_studio_system_get_parameter_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterbyid)
 
 <br />
@@ -1066,6 +1116,8 @@ This function retrieves a global parameter value struct by its unique identifier
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_parameter_by_id
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setParameterByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyid)
 
@@ -1106,6 +1158,8 @@ This function sets a global parameter value by unique identifier.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_parameter_by_id_with_label
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setParameterByIDWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyidwithlabel)
 
@@ -1149,6 +1203,8 @@ If the specified label is not found, `FMOD_RESULT.ERR_EVENT_NOTFOUND` is returne
 
 # fmod_studio_system_get_parameter_by_name
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterbyname)
 
 <br />
@@ -1186,6 +1242,8 @@ This function retrieves a global parameter value struct by name.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_parameter_by_name
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setParameterByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbyname)
 
@@ -1227,6 +1285,8 @@ This function sets a global parameter value by name.
 
 # fmod_studio_system_set_parameter_by_name_with_label
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::setParameterByNameWithLabel](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setparameterbynamewithlabel)
 
 <br />
@@ -1266,6 +1326,8 @@ This function sets a global parameter value by name, looking up the value label.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_parameter_description_by_name
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getParameterDescriptionByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionbyname)
 
@@ -1307,6 +1369,8 @@ This function retrieves a global parameter by name or path.
 
 # fmod_studio_system_get_parameter_description_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterDescriptionByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionbyid)
 
 <br />
@@ -1345,6 +1409,8 @@ This function retrieves a global parameter by ID.
 
 # fmod_studio_system_get_parameter_description_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterDescriptionCount](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptioncount)
 
 <br />
@@ -1379,6 +1445,8 @@ This function retrieves the number of global parameters.
 
 # fmod_studio_system_get_parameter_description_list
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterDescriptionList](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterdescriptionlist)
 
 <br />
@@ -1412,6 +1480,8 @@ This function retrieves an array of global parameters.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_parameter_label_by_name
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getParameterLabelByName](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterlabelbyname)
 
@@ -1454,6 +1524,8 @@ This function retrieves a global parameter label by name or path.
 
 # fmod_studio_system_get_parameter_label_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getParameterLabelByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getparameterlabelbyid)
 
 <br />
@@ -1492,6 +1564,8 @@ This function retrieves a global parameter label by ID.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_vca
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getVCA](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getvca)
 
@@ -1535,6 +1609,8 @@ Note that path lookups will only succeed if the [strings bank](https://www.fmod.
 
 # fmod_studio_system_get_vca_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getVCAByID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getvcabyid)
 
 <br />
@@ -1572,6 +1648,8 @@ This function allows you to retrieve a handle for any VCA in the global mixer by
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_advanced_settings
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setAdvancedSettings](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setadvancedsettings)
 
@@ -1622,6 +1700,8 @@ fmod_studio_system_set_advanced_settings(_adv_settings);
 
 # fmod_studio_system_get_advanced_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getAdvancedSettings](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getadvancedsettings)
 
 <br />
@@ -1655,6 +1735,8 @@ This function retrieves advanced settings.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_start_command_capture
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::startCommandCapture](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_startcommandcapture)
 
@@ -1699,6 +1781,8 @@ Unless the `FMOD_STUDIO_COMMANDCAPTURE.SKIP_INITIAL_STATE` flag is specified, th
 
 # fmod_studio_system_stop_command_capture
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::stopCommandCapture](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_stopcommandcapture)
 
 <br />
@@ -1732,6 +1816,8 @@ This function stops recording Studio commands.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_load_command_replay
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::loadCommandReplay](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_loadcommandreplay)
 
@@ -1772,6 +1858,8 @@ This function loads a command replay and returns its handle.
 
 # fmod_studio_system_get_buffer_usage
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getBufferUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getbufferusage)
 
 <br />
@@ -1810,6 +1898,8 @@ Stalls due to the studio command queue overflowing can be avoided by setting a l
 
 # fmod_studio_system_reset_buffer_usage
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::resetBufferUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_resetbufferusage)
 
 <br />
@@ -1843,6 +1933,8 @@ This function resets the memory buffer usage statistics tracked by the FMOD Stud
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_cpu_usage
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getCPUUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getcpuusage)
 
@@ -1879,6 +1971,8 @@ For readability, the percentage values are smoothed to provide a more stable out
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_memory_usage
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getMemoryUsage](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getmemoryusage)
 
@@ -1917,6 +2011,8 @@ Memory usage statistics are only available in logging builds, in release builds 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_set_callback
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::setCallback](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setcallback)
 
@@ -1970,6 +2066,8 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_studio_system_set_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_setuserdata)
 
 <br />
@@ -2008,6 +2106,8 @@ This function allows you to attach a real value to this object.
 
 # fmod_studio_system_get_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getuserdata)
 
 <br />
@@ -2041,6 +2141,8 @@ This function retrieves the real value attached to this object. Returns `NaN` if
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_get_sound_info
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::getSoundInfo](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getsoundinfo)
 
@@ -2086,6 +2188,8 @@ When the banks have been loaded via [fmod_studio_system_load_bank_memory](studio
 
 # fmod_studio_system_get_core_system
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::getCoreSystem](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_getcoresystem)
 
 <br />
@@ -2121,6 +2225,8 @@ The Core System object can be retrieved before initializing the Studio System ob
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_lookup_id
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::lookupID](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_lookupid)
 
@@ -2164,6 +2270,8 @@ The path can be copied to the system clipboard from FMOD Studio using the "Copy 
 
 # fmod_studio_system_lookup_path
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::System::lookupPath](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_lookuppath)
 
 <br />
@@ -2203,6 +2311,8 @@ The [strings bank](https://www.fmod.com/docs/2.03/api/glossary.html#studio-strin
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_system_is_valid
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::System::isValid](https://www.fmod.com/docs/2.03/api/studio-api-system.html#studio_system_isvalid)
 

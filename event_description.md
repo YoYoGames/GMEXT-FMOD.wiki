@@ -55,6 +55,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_event_description_create_instance
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::createInstance](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_createinstance)
 
 <br />
@@ -99,6 +101,8 @@ Sample data can be loaded ahead of time with [fmod_studio_event_description_load
 
 # fmod_studio_event_description_get_instance_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getInstanceCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getinstancecount)
 
 <br />
@@ -138,6 +142,8 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_list
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_instance_list
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getInstanceList](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getinstancelist)
 
@@ -179,6 +185,8 @@ May be used in conjunction with [fmod_studio_event_description_get_instance_coun
 
 # fmod_studio_event_description_release_all_instances
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::releaseAllInstances](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_releaseallinstances)
 
 <br />
@@ -216,6 +224,8 @@ This function immediately stops and releases all instances of the event.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_load_sample_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::loadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_loadsampledata)
 
@@ -257,6 +267,8 @@ Sample data is loaded asynchronously, [fmod_studio_event_description_get_sample_
 
 # fmod_studio_event_description_unload_sample_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::unloadSampleData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_unloadsampledata)
 
 <br />
@@ -296,6 +308,8 @@ Sample data will not be unloaded until all instances of the event are released.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_sample_loading_state
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getSampleLoadingState](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getsampleloadingstate)
 
@@ -337,6 +351,8 @@ If the event is invalid, then the state is set to `FMOD_STUDIO_LOADING_STATE.UNL
 
 # fmod_studio_event_description_is_3d
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::is3D](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_is3d)
 
 <br />
@@ -376,6 +392,8 @@ This will return `true` if the event is 3D and `false` if not.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_is_doppler_enabled
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::isDopplerEnabled](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isdopplerenabled)
 
@@ -418,6 +436,8 @@ Note: If the event was built to a bank using versions of FMOD Studio prior to 2.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_is_oneshot
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::isOneshot](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isoneshot)
 
@@ -463,6 +483,8 @@ Note: If the event contains nested events built to separate banks and those bank
 
 # fmod_studio_event_description_is_snapshot
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::isSnapshot](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_issnapshot)
 
 <br />
@@ -502,6 +524,8 @@ This will return `true` if the event is a snapshot and `false` if not.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_is_stream
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::isStream](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isstream)
 
@@ -543,6 +567,8 @@ Note: If the event contains nested events built to separate banks and those bank
 
 # fmod_studio_event_description_has_sustain_point
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::hasSustainPoint](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_hassustainpoint)
 
 <br />
@@ -581,6 +607,8 @@ This function retrieves whether the event has any sustain points (`true` or `fal
 
 # fmod_studio_event_description_get_min_max_distance
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getMinMaxDistance](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getminmaxdistance)
 
 <br />
@@ -618,6 +646,8 @@ This function retrieves the minimum and maximum distances for 3D attenuation, as
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_sound_size
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getSoundSize](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getsoundsize)
 
@@ -659,6 +689,8 @@ Retrieves the largest Sound Size value of all Spatializers and 3D Object Spatial
 
 # fmod_studio_event_description_get_parameter_description_by_name
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByName](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyname)
 
 <br />
@@ -698,6 +730,8 @@ This function retrieves an event parameter description by name.
 
 # fmod_studio_event_description_get_parameter_description_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyid)
 
 <br />
@@ -736,6 +770,8 @@ This function retrieves an event parameter description by ID.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_parameter_description_by_index
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getParameterDescriptionByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptionbyindex)
 
@@ -778,6 +814,8 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 # fmod_studio_event_description_get_parameter_description_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getParameterDescriptionCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterdescriptioncount)
 
 <br />
@@ -817,6 +855,8 @@ May be used in conjunction with [fmod_studio_event_description_get_parameter_des
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_parameter_label_by_name
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getParameterLabelByName](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyname)
 
@@ -860,6 +900,8 @@ This function retrieves an event parameter label by name or path.
 
 # fmod_studio_event_description_get_parameter_label_by_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getParameterLabelByID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyid)
 
 <br />
@@ -899,6 +941,8 @@ This function retrieves an event parameter label by ID.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_parameter_label_by_index
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getParameterLabelByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getparameterlabelbyindex)
 
@@ -942,6 +986,8 @@ May be used in combination with [fmod_studio_event_description_get_parameter_des
 
 # fmod_studio_event_description_get_user_property
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getUserProperty](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserproperty)
 
 <br />
@@ -980,6 +1026,8 @@ This function retrieves a user property by name.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_user_property_by_index
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getUserPropertyByIndex](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertybyindex)
 
@@ -1022,6 +1070,8 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 # fmod_studio_event_description_get_user_property_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getUserPropertyCount](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserpropertycount)
 
 <br />
@@ -1062,6 +1112,8 @@ May be used in combination with [fmod_studio_event_description_get_user_property
 
 # fmod_studio_event_description_get_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getID](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getid)
 
 <br />
@@ -1099,6 +1151,8 @@ This function retrieves the GUID of the EventDescription.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_length
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getLength](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getlength)
 
@@ -1140,6 +1194,8 @@ A timeline's length is the largest of any logic markers, transition leadouts and
 
 # fmod_studio_event_description_get_path
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::getPath](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getpath)
 
 <br />
@@ -1179,6 +1235,8 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_set_callback
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::setCallback](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_setcallback)
 
@@ -1245,6 +1303,8 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_studio_event_description_set_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::EventDescription::setUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_setuserdata)
 
 <br />
@@ -1283,6 +1343,8 @@ This allows a real value to be attached to this object. See [User Data](https://
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_get_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::getUserData](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_getuserdata)
 
@@ -1323,6 +1385,8 @@ Returns `NaN` when no attached value is found.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_event_description_is_valid
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::EventDescription::isValid](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#studio_eventdescription_isvalid)
 

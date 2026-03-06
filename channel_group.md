@@ -32,6 +32,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_channel_set_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::setChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setchannelgroup)
 
 <br />
@@ -79,6 +81,8 @@ This function sets the channelgroup this object outputs to.
 
 # fmod_channel_get_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getchannelgroup)
 
 <br />
@@ -117,6 +121,8 @@ This function retrieves the ChannelGroup this object outputs to.
 
 # fmod_channel_group_get_num_channels
 
+> **:link: External:** False
+
 > **FMOD Function:** [ChannelGroup::getNumChannels](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getnumchannels)
 
 <br />
@@ -154,6 +160,8 @@ This function retrieves the number of Channels that feed into this group.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_group_get_channel
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelGroup::getChannel](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getchannel)
 
@@ -195,6 +203,8 @@ The function returns a reference to the Channel.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_group_add_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelGroup::addGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_addgroup)
 
@@ -238,6 +248,8 @@ The function returns a reference to the [DSPConnection](https://www.fmod.com/doc
 
 # fmod_channel_group_get_num_groups
 
+> **:link: External:** False
+
 > **FMOD Function:** [ChannelGroup::getNumGroups](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getnumgroups)
 
 <br />
@@ -275,6 +287,8 @@ This function retrieves the number of ChannelGroups that feed into to this group
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_group_get_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelGroup::getGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getgroup)
 
@@ -315,6 +329,8 @@ This function retrieves the ChannelGroup at the specified index in the list of g
 
 # fmod_channel_group_get_parent_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [ChannelGroup::getParentGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getparentgroup)
 
 <br />
@@ -353,6 +369,8 @@ This function retrieves the ChannelGroup this object outputs to.
 
 # fmod_channel_group_get_name
 
+> **:link: External:** False
+
 > **FMOD Function:** [ChannelGroup::getName](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_getname)
 
 <br />
@@ -390,6 +408,8 @@ This function retrieves the name set when the group was created.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_group_release
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelGroup::release](https://www.fmod.com/docs/2.03/api/core-api-channelgroup.html#channelgroup_release)
 
@@ -432,6 +452,8 @@ This function frees the memory for the group.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_group_get_system_object
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelControl::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getsystemobject)
 

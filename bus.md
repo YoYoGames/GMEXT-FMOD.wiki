@@ -38,6 +38,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_bus_set_paused
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::setPaused](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setpaused)
 
 <br />
@@ -79,6 +81,8 @@ An individual pause state is kept for each bus. Pausing a bus will override the 
 
 # fmod_studio_bus_get_paused
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getPaused](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getpaused)
 
 <br />
@@ -116,6 +120,8 @@ This function retrieves the pause state of the given bus, returning `true` if pa
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_stop_all_events
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::stopAllEvents](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_stopallevents)
 
@@ -155,6 +161,8 @@ This function stops all event instances that are routed into the bus. You pass i
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_set_volume
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::setVolume](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setvolume)
 
@@ -197,6 +205,8 @@ This volume is applied as a scaling factor to the volume level set in FMOD Studi
 
 # fmod_studio_bus_get_volume
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getVolume](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getvolume)
 
 <br />
@@ -234,6 +244,8 @@ This function retrieves the volume level of the bus.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_set_mute
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::setMute](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setmute)
 
@@ -278,6 +290,8 @@ An individual mute state is kept for each bus. Muting a bus will override the mu
 
 # fmod_studio_bus_get_mute
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getMute](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getmute)
 
 <br />
@@ -315,6 +329,8 @@ This function retrieves the mute state. This will be `true` if muted and `false`
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_set_port_index
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::setPortIndex](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_setportindex)
 
@@ -361,6 +377,8 @@ This function may be called at any time after a bank containing the bus has been
 
 # fmod_studio_bus_get_port_index
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getPortIndex](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getportindex)
 
 <br />
@@ -389,6 +407,8 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 
 > [FMOD_PORT_INDEX](constants#fmod_port_index)
 
+port_index
+
 <br>
 
 <br>
@@ -398,6 +418,8 @@ This function retrieves the port index assigned to the bus, as a [FMOD_PORT_INDE
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_get_channel_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::getChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getchannelgroup)
 
@@ -438,6 +460,8 @@ By default the ChannelGroup will only exist when it is needed; see [Signal Paths
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_lock_channel_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::lockChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_lockchannelgroup)
 
@@ -483,6 +507,8 @@ You can call [fmod_studio_system_flush_commands](studio_system#fmod_studio_syste
 
 # fmod_studio_bus_unlock_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::unlockChannelGroup](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_unlockchannelgroup)
 
 <br />
@@ -522,6 +548,8 @@ This allows the system to destroy the ChannelGroup when it is not needed. See [S
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_get_cpu_usage
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::getCPUUsage](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getcpuusage)
 
@@ -563,6 +591,8 @@ This function retrieves the bus CPU usage data.
 
 # fmod_studio_bus_get_memory_usage
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getMemoryUsage](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getmemoryusage)
 
 <br />
@@ -603,6 +633,8 @@ Memory usage statistics are only available in logging builds, in release builds 
 
 # fmod_studio_bus_get_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::Bus::getID](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getid)
 
 <br />
@@ -640,6 +672,8 @@ This function retrieves the GUID of the given bus.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_get_path
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::getPath](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_getpath)
 
@@ -680,6 +714,8 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_bus_is_valid
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::Bus::isValid](https://www.fmod.com/docs/2.03/api/studio-api-bus.html#studio_bus_isvalid)
 

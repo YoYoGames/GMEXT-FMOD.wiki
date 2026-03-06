@@ -122,6 +122,8 @@ This module includes a set of predefined constants that can be utilized for vari
 
 # FMOD_VERSION
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_VERSION](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_version)
 
 <br />
@@ -139,6 +141,8 @@ The version is a 32 bit hexadecimal value formatted as `16:8:8`, with the upper 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DEBUG_FLAGS
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DEBUG_FLAGS](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_debug_flags)
 
@@ -174,6 +178,8 @@ These constants are referenced by the following functions:
 
 # FMOD_MEMORY_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_MEMORY_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_memory_type)
 
 <br />
@@ -200,6 +206,8 @@ This enum specifies the bitfields for the memory allocation type being passed in
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_INIT
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_INITFLAGS](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_initflags)
 
@@ -239,6 +247,8 @@ These constants are referenced by the following functions:
 
 # FMOD_DRIVER_STATE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DRIVER_STATE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_driver_state)
 
 <br />
@@ -263,6 +273,8 @@ These constants are referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_TIMEUNIT
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_TIMEUNIT](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_timeunit)
 
@@ -309,6 +321,8 @@ These constants are referenced by the following structs:
 
 # FMOD_SYSTEM_CALLBACK
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_SYSTEM_CALLBACK_TYPE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_system_callback_type)
 
 <br />
@@ -349,6 +363,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_MODE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_MODE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_mode)
 
@@ -410,6 +426,8 @@ These constants are referenced by the following structs:
 
 # FMOD_CHANNELMASK
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_CHANNELMASK](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_channelmask)
 
 <br />
@@ -456,6 +474,8 @@ These constants are referenced by the following structs:
 
 # FMOD_PORT_INDEX
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_PORT_INDEX](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_port_index)
 
 <br />
@@ -482,6 +502,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_THREAD_PRIORITY
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_THREAD_PRIORITY](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_thread_priority)
 
@@ -528,6 +550,8 @@ These constants are referenced by the following functions:
 
 # FMOD_THREAD_STACK_SIZE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_THREAD_STACK_SIZE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_thread_stack_size)
 
 <br />
@@ -564,6 +588,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_THREAD_AFFINITY
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_THREAD_AFFINITY](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_thread_affinity)
 
@@ -622,6 +648,8 @@ These constants are referenced by the following functions:
 
 # FMOD_REVERB_PRESETS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_REVERB_PRESETS](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_reverb_presets)
 
 <br />
@@ -667,6 +695,8 @@ The macros define default values for the [FmodReverbProperties](structs#fmodreve
 
 # FMOD_MAX_CHANNEL_WIDTH
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_MAX_CHANNEL_WIDTH](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_max_channel_width)
 
 <br />
@@ -682,6 +712,8 @@ This macro holds the maximum number of channels per frame of audio supported by 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_MAX_SYSTEMS
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_MAX_SYSTEMS](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_max_systems)
 
@@ -699,6 +731,8 @@ This macro holds the maximum number of System objects allowed.
 
 # FMOD_MAX_LISTENERS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_MAX_LISTENERS](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_max_listeners)
 
 <br />
@@ -714,6 +748,8 @@ This macro holds the maximum number of listeners supported.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_REVERB_MAXINSTANCES
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_REVERB_MAXINSTANCES](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_reverb_maxinstances)
 
@@ -732,6 +768,8 @@ Each instance of a reverb is an instance of a [FMOD_DSP_SFXREVERB](constants#fmo
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_THREAD_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_THREAD_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_thread_type)
 
@@ -768,6 +806,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_RESULT
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_RESULT](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_result)
 
@@ -874,6 +914,8 @@ These constants are referenced by the following functions:
 
 # FMOD_CHANNELCONTROL_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_CHANNELCONTROL_TYPE](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#fmod_channelcontrol_type)
 
 <br />
@@ -894,6 +936,8 @@ This enum specifies built-in output types that can be used to run the mixer.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_OUTPUTTYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_OUTPUTTYPE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_outputtype)
 
@@ -941,6 +985,8 @@ These constants are referenced by the following functions:
 
 # FMOD_DEBUG_MODE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DEBUG_MODE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_debug_mode)
 
 <br />
@@ -966,6 +1012,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_SPEAKERMODE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_SPEAKERMODE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_speakermode)
 
@@ -1010,6 +1058,8 @@ These constants are referenced by the following structs:
 
 # FMOD_SPEAKER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_SPEAKER](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_speaker)
 
 <br />
@@ -1047,6 +1097,8 @@ These constants are referenced by the following functions:
 
 # FMOD_CHANNELORDER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_CHANNELORDER](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_channelorder)
 
 <br />
@@ -1076,6 +1128,8 @@ These constants are referenced by the following structs:
 
 # FMOD_PLUGINTYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_PLUGINTYPE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_plugintype)
 
 <br />
@@ -1097,6 +1151,8 @@ This enum specifies the types of plugin used to extend functionality.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_SOUND_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_SOUND_TYPE](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_sound_type)
 
@@ -1147,6 +1203,8 @@ These constants are referenced by the following structs:
 
 # FMOD_SOUND_FORMAT
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_SOUND_FORMAT](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_sound_format)
 
 <br />
@@ -1177,6 +1235,8 @@ These constants are referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_OPENSTATE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_OPENSTATE](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_openstate)
 
@@ -1209,6 +1269,8 @@ These constants are referenced by the following structs:
 
 # FMOD_SOUNDGROUP_BEHAVIOR
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_SOUNDGROUP_BEHAVIOR](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html#fmod_soundgroup_behavior)
 
 <br />
@@ -1235,6 +1297,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_CHANNELCONTROL_CALLBACK_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_CHANNELCONTROL_CALLBACK_TYPE](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#fmod_channelcontrol_callback_type)
 
@@ -1263,6 +1327,8 @@ These constants are referenced by the following functions:
 
 # FMOD_CHANNELCONTROL_DSP_INDEX
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_CHANNELCONTROL_DSP_INDEX](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#fmod_channelcontrol_dsp_index)
 
 <br />
@@ -1284,6 +1350,8 @@ This enum specifies references to built-in DSP positions that reside in a Channe
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_ERRORCALLBACK_INSTANCETYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_ERRORCALLBACK_INSTANCETYPE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_errorcallback_instancetype)
 
@@ -1323,6 +1391,8 @@ This enum specifies identifiers used to represent the different types of instanc
 
 # FMOD_DSP_RESAMPLER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_RESAMPLER](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_dsp_resampler)
 
 <br />
@@ -1351,6 +1421,8 @@ These constants are referenced by the following structs:
 
 # FMOD_DSP_CALLBACK_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_CALLBACK_TYPE](https://www.fmod.com/docs/2.03/api/core-api-dsp.html#fmod_dsp_callback_type)
 
 <br />
@@ -1376,6 +1448,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSPCONNECTION_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSPCONNECTION_TYPE](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#fmod_dspconnection_type)
 
@@ -1404,6 +1478,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_TAGTYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_TAGTYPE](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_tagtype)
 
@@ -1439,6 +1515,8 @@ These constants are referenced by the following structs:
 
 # FMOD_TAGDATATYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_TAGDATATYPE](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_tagdatatype)
 
 <br />
@@ -1468,6 +1546,8 @@ These constants are referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_PORT_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_PORT_TYPE](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_port_type)
 
@@ -1499,6 +1579,8 @@ These constants are referenced by the following functions:
 
 # FMOD_CODEC_SEEK_METHOD
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_CODEC_SEEK_METHOD](https://www.fmod.com/docs/2.03/api/plugin-api-codec.html#fmod_codec_seek_method)
 
 <br />
@@ -1520,6 +1602,8 @@ This enum specifies file seek methods.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_type)
 
@@ -1582,6 +1666,8 @@ These constants are referenced by the following functions:
 
 # FMOD_DSP_OSCILLATOR
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_OSCILLATOR](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_oscillator)
 
 <br />
@@ -1602,6 +1688,8 @@ This enum specifies oscillator DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_LOWPASS
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_LOWPASS](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_lowpass)
 
@@ -1626,6 +1714,8 @@ Deprecated and will be removed in a future release, emulate with `FMOD_DSP_TYPE.
 
 # FMOD_DSP_ITLOWPASS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_ITLOWPASS](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_itlowpass)
 
 <br />
@@ -1647,6 +1737,8 @@ This enum specifies lowpass DSP parameter types.
 
 # FMOD_DSP_HIGHPASS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_HIGHPASS](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_highpass)
 
 <br />
@@ -1667,6 +1759,8 @@ This enum specifies highpass DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_ECHO
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_ECHO](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_echo)
 
@@ -1691,6 +1785,8 @@ This enum specifies echo DSP parameter types.
 
 # FMOD_DSP_FADER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_FADER](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_fader)
 
 <br />
@@ -1711,6 +1807,8 @@ This enum specifies fader DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_FLANGE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_FLANGE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_flange)
 
@@ -1734,6 +1832,8 @@ This enum specifies flange DSP parameter types.
 
 # FMOD_DSP_DISTORTION
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_DISTORTION](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_distortion)
 
 <br />
@@ -1753,6 +1853,8 @@ This enum specifies distortion DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_NORMALIZE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_NORMALIZE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_normalize)
 
@@ -1784,6 +1886,8 @@ To avoid very sudden changes in volume level based on small samples of new data,
 
 # FMOD_DSP_LIMITER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_LIMITER](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_limiter)
 
 <br />
@@ -1806,6 +1910,8 @@ This enum specifies limited DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_PARAMEQ
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_PARAMEQ](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_parameq)
 
@@ -1834,6 +1940,8 @@ When the gain is set to zero decibels the sound will be unaffected and represent
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_MULTIBAND_EQ
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_MULTIBAND_EQ](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_multiband_eq)
 
@@ -1876,6 +1984,8 @@ Flexible five band parametric equalizer.
 
 # FMOD_DSP_MULTIBAND_EQ_FILTER_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_MULTIBAND_EQ_FILTER_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_multiband_eq_filter_type)
 
 <br />
@@ -1908,6 +2018,8 @@ This enum specifies multiband EQ Filter types.
 
 # FMOD_DSP_PITCHSHIFT
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_PITCHSHIFT](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pitchshift)
 
 <br />
@@ -1939,6 +2051,8 @@ If a [Channel](https://www.fmod.com/docs/2.03/api/core-api-channel.html) pitch s
 
 # FMOD_DSP_CHORUS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_CHORUS](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_chorus)
 
 <br />
@@ -1962,6 +2076,8 @@ Chorus is an effect where the sound is more 'spacious' due a copy of the signal 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_ITECHO
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_ITECHO](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_itecho)
 
@@ -1995,6 +2111,8 @@ As this is a stereo filter made mainly for IT playback, it is targeted for stere
 
 # FMOD_DSP_COMPRESSOR
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_COMPRESSOR](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_compressor)
 
 <br />
@@ -2023,6 +2141,8 @@ The limiter is not guaranteed to catch every peak above the threshold level, bec
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_SFXREVERB
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_SFXREVERB](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_sfxreverb)
 
@@ -2058,6 +2178,8 @@ This is a high quality I3DL2 based reverb. On top of the I3DL2 property set, "Dr
 
 # FMOD_DSP_LOWPASS_SIMPLE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_LOWPASS_SIMPLE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_lowpass_simple)
 
 <br />
@@ -2083,6 +2205,8 @@ The emphasis is on speed rather than accuracy, so this should not be used for ta
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_DELAY
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_DELAY](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_delay)
 
@@ -2118,6 +2242,8 @@ This enum specifies delay DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_TREMOLO
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_TREMOLO](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_tremolo)
 
@@ -2156,6 +2282,8 @@ The LFO can be synchronized using the `FMOD_DSP_TREMOLO.PHASE` parameter which s
 
 # FMOD_DSP_SEND
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_SEND](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_send)
 
 <br />
@@ -2176,6 +2304,8 @@ This enum specifies send DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_RETURN
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_RETURN](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_return)
 
@@ -2198,6 +2328,8 @@ This enum specifies return DSP parameter types.
 
 # FMOD_DSP_HIGHPASS_SIMPLE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_HIGHPASS_SIMPLE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_highpass_simple)
 
 <br />
@@ -2217,6 +2349,8 @@ This enum specifies simple Highpass DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_PAN_2D_STEREO_MODE_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_PAN_2D_STEREO_MODE_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pan_2d_stereo_mode_type)
 
@@ -2239,6 +2373,8 @@ This enum specifies 2D Stereo Mode values for Pan DSP.
 
 # FMOD_DSP_PAN_MODE_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_PAN_MODE_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pan_mode_type)
 
 <br />
@@ -2260,6 +2396,8 @@ This enum specifies pan Mode values for Pan DSP.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_PAN_3D_ROLLOFF_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_PAN_3D_ROLLOFF_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pan_3d_rolloff_type)
 
@@ -2289,6 +2427,8 @@ Custom roll-off can be defined by the programmer setting volume manually. Attenu
 
 # FMOD_DSP_PAN_3D_EXTENT_MODE_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_PAN_3D_EXTENT_MODE_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pan_3d_extent_mode_type)
 
 <br />
@@ -2310,6 +2450,8 @@ This enum specifies 3D Extent Mode values for Pan DSP.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_PAN
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_PAN](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_pan)
 
@@ -2366,6 +2508,8 @@ When it is set to `FMOD_DSP_PAN_2D_STEREO_MODE_TYPE.DISTRIBUTED`, then standard 
 
 # FMOD_DSP_THREE_EQ_CROSSOVERSLOPE_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_THREE_EQ_CROSSOVERSLOPE_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_three_eq_crossoverslope_type)
 
 <br />
@@ -2387,6 +2531,8 @@ This enum specifies crossover values for Three EQ DSP.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_THREE_EQ
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_THREE_EQ](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_three_eq)
 
@@ -2412,6 +2558,8 @@ This enum specifies three EQ DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_FFT_WINDOW
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_FFT_WINDOW](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_fft_window)
 
@@ -2444,6 +2592,8 @@ Not windowing is the same as `FMOD_DSP_FFT_WINDOW.RECT`, which is the default. I
 
 # FMOD_DSP_FFT
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_FFT](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_fft)
 
 <br />
@@ -2470,6 +2620,8 @@ Set the attributes for the spectrum analysis with `FMOD_DSP_FFT.WINDOWSIZE` and 
 
 # FMOD_DSP_LOUDNESS_METER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_LOUDNESS_METER](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_loudness_meter)
 
 <br />
@@ -2491,6 +2643,8 @@ This enum specifies loudness meter DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_LOUDNESS_METER_STATE_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_LOUDNESS_METER_STATE_TYPE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_loudness_meter_state_type)
 
@@ -2516,6 +2670,8 @@ This enum specifies loudness meter state indicating update behavior.
 
 # FMOD_DSP_ENVELOPEFOLLOWER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_ENVELOPEFOLLOWER](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_envelopefollower)
 
 <br />
@@ -2538,6 +2694,8 @@ This enum specifies parameter types for the `FMOD_DSP_TYPE.ENVELOPEFOLLOWER` uni
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_CONVOLUTION_REVERB_PARAM
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_CONVOLUTION_REVERB](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_convolution_reverb)
 
@@ -2563,6 +2721,8 @@ Convolution reverb is a reverberation effect that uses a recording of a physical
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_CHANNELMIX_OUTPUT
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_CHANNELMIX_OUTPUT](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_channelmix_output)
 
@@ -2590,6 +2750,8 @@ This enum specifies channel Mix DSP outgrouping parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_CHANNELMIX
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_CHANNELMIX](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_channelmix)
 
@@ -2679,6 +2841,8 @@ For input channels mapped to an output channel in excess of the number of output
 
 # FMOD_DSP_TRANSCEIVER_SPEAKERMODE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_TRANSCEIVER_SPEAKERMODE](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_transceiver_speakermode)
 
 <br />
@@ -2708,6 +2872,8 @@ If the system's speaker mode is stereo or mono, it will not create a 3rd buffer,
 
 # FMOD_DSP_TRANSCEIVER
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_DSP_TRANSCEIVER](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_transceiver)
 
 <br />
@@ -2730,6 +2896,8 @@ This enum specifies transceiver DSP parameter types.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_DSP_OBJECTPAN
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_DSP_OBJECTPAN](https://www.fmod.com/docs/2.03/api/core-api-common-dsp-effects.html#fmod_dsp_objectpan)
 
@@ -2767,6 +2935,8 @@ For best results this DSP should be used with `FMOD_OUTPUTTYPE.WINSONIC` or `FMO
 
 # FMOD_OUTPUT_METHOD
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_OUTPUT_METHOD](https://www.fmod.com/docs/2.03/api/plugin-api-output.html#fmod_output_method)
 
 <br />
@@ -2790,6 +2960,8 @@ For hardware that presents a callback that must be filled immediately `FMOD_OUTP
 
 # FMOD_STUDIO_LOAD_MEMORY_ALIGNMENT
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_LOAD_MEMORY_ALIGNMENT](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_load_memory_alignment)
 
 <br />
@@ -2805,6 +2977,8 @@ This macro holds the required memory alignment of banks in user memory.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_INIT
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_INITFLAGS](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_initflags)
 
@@ -2836,6 +3010,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_PARAMETER_FLAGS
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_PARAMETER_FLAGS](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_flags)
 
 <br />
@@ -2863,6 +3039,8 @@ These constants are referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_SYSTEM_CALLBACK
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_SYSTEM_CALLBACK_TYPE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_system_callback_type)
 
@@ -2894,6 +3072,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_EVENT_CALLBACK
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_EVENT_CALLBACK_TYPE](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#fmod_studio_event_callback_type)
 
@@ -2942,6 +3122,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_LOAD_BANK
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_LOAD_BANK](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_load_bank_flags)
 
 <br />
@@ -2971,6 +3153,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_COMMANDCAPTURE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_COMMANDCAPTURE_FLAGS](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_commandcapture_flags)
 
 <br />
@@ -2998,6 +3182,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_COMMANDREPLAY
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_COMMANDREPLAY_FLAGS](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_commandreplay_flags)
 
 <br />
@@ -3020,6 +3206,8 @@ This enum specifies flags controlling command replay.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_LOADING_STATE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_LOADING_STATE](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_loading_state)
 
@@ -3051,6 +3239,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_LOAD_MEMORY_MODE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_LOAD_MEMORY_MODE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_load_memory_mode)
 
 <br />
@@ -3075,6 +3265,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_PARAMETER_TYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_PARAMETER_TYPE](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_type)
 
@@ -3113,6 +3305,8 @@ These constants are referenced by the following structs:
 
 # FMOD_STUDIO_USER_PROPERTY_TYPE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_USER_PROPERTY_TYPE](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#fmod_studio_user_property_type)
 
 <br />
@@ -3139,6 +3333,8 @@ These constants are referenced by the following structs:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_EVENT_PROPERTY
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_EVENT_PROPERTY](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#fmod_studio_event_property)
 
@@ -3172,6 +3368,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_PLAYBACK_STATE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_PLAYBACK_STATE](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_playback_state)
 
 <br />
@@ -3201,6 +3399,8 @@ These constants are referenced by the following functions:
 
 # FMOD_STUDIO_STOP_MODE
 
+> **:link: External:** False
+
 > **FMOD Constant:** [FMOD_STUDIO_STOP_MODE](https://www.fmod.com/docs/2.03/api/studio-api-eventinstance.html#fmod_studio_stop_mode)
 
 <br />
@@ -3226,6 +3426,8 @@ These constants are referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FMOD_STUDIO_INSTANCETYPE
+
+> **:link: External:** False
 
 > **FMOD Constant:** [FMOD_STUDIO_INSTANCETYPE](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#fmod_studio_instancetype)
 

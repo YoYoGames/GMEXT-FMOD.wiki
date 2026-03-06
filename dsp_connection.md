@@ -32,6 +32,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_dsp_connection_set_mix
 
+> **:link: External:** False
+
 > **FMOD Function:** [DSPConnection::setMix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setmix)
 
 <br />
@@ -70,6 +72,8 @@ This function sets the connection's volume scale.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_dsp_connection_get_mix
+
+> **:link: External:** False
 
 > **FMOD Function:** [DSPConnection::getMix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getmix)
 
@@ -110,6 +114,8 @@ The function returns the volume scale applied to the input before being passed t
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_dsp_connection_set_mix_matrix
+
+> **:link: External:** False
 
 > **FMOD Function:** [DSPConnection::setMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setmixmatrix)
 
@@ -172,6 +178,8 @@ Example 5.1 unit matrix:
 
 # fmod_dsp_connection_get_mix_matrix
 
+> **:link: External:** False
+
 > **FMOD Function:** [DSPConnection::getMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getmixmatrix)
 
 <br />
@@ -213,6 +221,8 @@ A matrix element is referenced from the incoming matrix data as `out_channel * i
 
 # fmod_dsp_connection_get_input
 
+> **:link: External:** False
+
 > **FMOD Function:** [DSPConnection::getInput](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getinput)
 
 <br />
@@ -252,6 +262,8 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_dsp_connection_get_output
+
+> **:link: External:** False
 
 > **FMOD Function:** [DSPConnection::getOutput](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getoutput)
 
@@ -293,6 +305,8 @@ If [fmod_dsp_add_input](DSP#fmod_dsp_add_input) was just called, the connection 
 
 # fmod_dsp_connection_get_type
 
+> **:link: External:** False
+
 > **FMOD Function:** [DSPConnection::getType](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_gettype)
 
 <br />
@@ -330,6 +344,8 @@ This function retrieves the type of DSP connection between 2 DSP units.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_dsp_connection_set_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [DSPConnection::setUserData](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_setuserdata)
 
@@ -373,6 +389,8 @@ This function sets a floating-point user value associated with this object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_dsp_connection_get_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [DSPConnection::getUserData](https://www.fmod.com/docs/2.03/api/core-api-dspconnection.html#dspconnection_getuserdata)
 

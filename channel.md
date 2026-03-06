@@ -39,6 +39,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_channel_set_frequency
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::setFrequency](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setfrequency)
 
 <br />
@@ -86,6 +88,8 @@ This function sets the frequency or playback rate.
 
 # fmod_channel_get_frequency
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getFrequency](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getfrequency)
 
 <br />
@@ -123,6 +127,8 @@ This function retrieves the playback frequency or playback rate.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_set_priority
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::setPriority](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setpriority)
 
@@ -169,6 +175,8 @@ See the FMOD [Virtual Voices](https://www.fmod.com/docs/2.03/api/white-papers-vi
 
 # fmod_channel_get_priority
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getPriority](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getpriority)
 
 <br />
@@ -203,6 +211,8 @@ The function returns the priority value where 0 represents most important and 25
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
+priority
+
 <br>
 
 <br>
@@ -212,6 +222,8 @@ The function returns the priority value where 0 represents most important and 25
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_set_position
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::setPosition](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setposition)
 
@@ -265,6 +277,8 @@ This function sets the current playback position.
 
 # fmod_channel_get_position
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getPosition](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getposition)
 
 <br />
@@ -311,6 +325,8 @@ This function retrieves the current playback position.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_set_channel_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::setChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setchannelgroup)
 
@@ -359,6 +375,8 @@ This function sets the channelgroup this object outputs to.
 
 # fmod_channel_get_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getchannelgroup)
 
 <br />
@@ -396,6 +414,8 @@ This function retrieves the ChannelGroup this object outputs to.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_set_loop_count
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::setLoopCount](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setloopcount)
 
@@ -440,6 +460,8 @@ This function sets the number of times to loop before stopping.
 
 # fmod_channel_get_loop_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getLoopCount](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getloopcount)
 
 <br />
@@ -483,6 +505,8 @@ The returned value is the times to loop before stopping where 0 represents "ones
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_set_loop_points
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::setLoopPoints](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_setlooppoints)
 
@@ -537,6 +561,8 @@ See also: [Streaming Issues](https://www.fmod.com/docs/2.03/api/glossary.html#st
 
 # fmod_channel_get_loop_points
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getLoopPoints](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getlooppoints)
 
 <br />
@@ -582,6 +608,8 @@ This function retrieves the loop start and end points.
 
 # fmod_channel_is_virtual
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::isVirtual](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_isvirtual)
 
 <br />
@@ -623,6 +651,8 @@ See the FMOD [Virtual Voices](https://www.fmod.com/docs/2.03/api/white-papers-vi
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_get_current_sound
+
+> **:link: External:** False
 
 > **FMOD Function:** [Channel::getCurrentSound](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getcurrentsound)
 
@@ -666,6 +696,8 @@ This function retrieves the currently playing sound.
 
 # fmod_channel_get_index
 
+> **:link: External:** False
+
 > **FMOD Function:** [Channel::getIndex](https://www.fmod.com/docs/2.03/api/core-api-channel.html#channel_getindex)
 
 <br />
@@ -707,6 +739,8 @@ This function retrieves the index of this object in the system channel pool.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_channel_get_system_object
+
+> **:link: External:** False
 
 > **FMOD Function:** [ChannelControl::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-channelcontrol.html#channelcontrol_getsystemobject)
 

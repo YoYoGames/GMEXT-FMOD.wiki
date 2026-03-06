@@ -95,11 +95,13 @@ This module offers a collection of structs, which serve as custom data models fo
 
 # FmodVector
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_VECTOR](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_vector)
 
 This struct describes a vector in 3D space.
 
-> Important
+> [!IMPORTANT]
 >
 >  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
@@ -149,6 +151,8 @@ This struct is referenced by the following structs:
 
 # FmodCPUUsage
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_CPU_USAGE](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_cpu_usage)
 
 This struct stores performance information for FMOD's Core API functionality.
@@ -182,6 +186,8 @@ This struct is referenced by the following structs:
 
 # FmodCPUTimeUsage
 
+> **:link: External:** False
+
 This struct stores information about CPU time spent.
 
 This struct is referenced by the following functions:
@@ -202,6 +208,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodLoopPoints
+
+> **:link: External:** False
 
 This struct stores a loop start and end point.
 
@@ -225,6 +233,8 @@ This struct is referenced by the following functions:
 
 # FmodMinMaxDistance
 
+> **:link: External:** False
+
 This struct stores a minimum and maximum volume distance.
 
 This struct is referenced by the following functions:
@@ -247,6 +257,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodReverbProperties
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_REVERB_PROPERTIES](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_reverb_properties)
 
@@ -291,6 +303,8 @@ This struct is referenced by the following functions:
 
 # Fmod3DConeSettings
 
+> **:link: External:** False
+
 This struct stores the angles and attenuation levels of a 3D cone shape, for simulated occlusion which is based on direction.
 
 This struct is referenced by the following functions:
@@ -314,11 +328,13 @@ This struct is referenced by the following functions:
 
 # Fmod3DAttributes
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_3D_ATTRIBUTES](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_3d_attributes)
 
 This structure describes a position, velocity and orientation.
 
-> Important
+> [!IMPORTANT]
 >
 >  Vectors must be provided in the correct [handedness](https://www.fmod.com/docs/2.03/api/glossary.html#handedness).
 
@@ -350,6 +366,8 @@ This struct is referenced by the following structs:
 
 # FmodMemoryStats
 
+> **:link: External:** False
+
 This struct stores on the memory usage of FMOD.
 
 This struct is referenced by the following functions:
@@ -370,6 +388,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSystemCreateSoundExInfo
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_CREATESOUNDEXINFO](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_createsoundexinfo)
 
@@ -418,6 +438,8 @@ This struct is referenced by the following structs:
 
 # FmodSystemAdvancedSettings
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.03/api/core-api-system.html#fmod_advancedsettings)
 
 This struct stores advanced configuration settings.
@@ -465,6 +487,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemDriverInfo
 
+> **:link: External:** False
+
 This struct holds identification information about a sound device specified by its index, and specific to a given output mode.
 
 This struct is referenced by the following functions:
@@ -490,6 +514,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemSoftwareFormat
 
+> **:link: External:** False
+
 This struct stores the output format for the software mixer.
 
 This struct is referenced by the following functions:
@@ -512,6 +538,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemDSPBufferSize
 
+> **:link: External:** False
+
 This struct stores the buffer size settings for the FMOD software mixing engine.
 
 This struct is referenced by the following functions:
@@ -533,6 +561,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemStreamBufferSize
 
+> **:link: External:** False
+
 This struct stores the default file buffer size for newly opened streams.
 
 This struct is referenced by the following functions:
@@ -553,6 +583,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSystemSpeakerPosition
+
+> **:link: External:** False
 
 This struct stores the position of a speaker and its active state.
 
@@ -576,6 +608,8 @@ This struct is referenced by the following functions:
 
 # FmodSystem3DSettings
 
+> **:link: External:** False
+
 This struct stores the global doppler scale, distance factor and roll-off scale for all 3D sounds.
 
 This struct is referenced by the following functions:
@@ -597,6 +631,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSystemChannelsPlaying
+
+> **:link: External:** False
 
 This struct holds information on the number of playing [Channels](https://www.fmod.com/docs/2.03/api/core-api-channel.html).
 
@@ -621,6 +657,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemFileUsage
 
+> **:link: External:** False
+
 This struct holds information about file reads.
 
 This struct is referenced by the following functions:
@@ -643,6 +681,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemRecordNumDrivers
 
+> **:link: External:** False
+
 This struct holds the number of recording devices available in a certain output mode.
 
 This struct is referenced by the following functions:
@@ -663,6 +703,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSystemRecordDriverInfo
+
+> **:link: External:** False
 
 This struct holds identification information about an audio device, specific to an output mode.
 
@@ -689,6 +731,8 @@ This struct is referenced by the following functions:
 
 # FmodSystemGeometryOcclusion
 
+> **:link: External:** False
+
 This struct stores geometry occlusion values between a listener and a sound source.
 
 This struct is referenced by the following functions:
@@ -712,6 +756,8 @@ This struct is referenced by the following functions:
 
 # FmodControl3DAttributes
 
+> **:link: External:** False
+
 This struct stores the 3D position and velocity used to apply panning, attenuation and doppler.
 
 This struct is referenced by the following functions:
@@ -732,6 +778,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodControl3DDistanceFilter
+
+> **:link: External:** False
 
 This struct holds override values for the 3D distance filter.
 
@@ -755,6 +803,8 @@ This struct is referenced by the following functions:
 
 # FmodControl3DMinMaxDistance
 
+> **:link: External:** False
+
 This struct holds the minimum and maximum distances used to calculate the 3D roll-off attenuation.
 
 This struct is referenced by the following functions:
@@ -776,6 +826,8 @@ This struct is referenced by the following functions:
 
 # FmodControl3DOcclusion
 
+> **:link: External:** False
+
 This struct stores 3D attenuation factors for the direct and reverb paths.
 
 This struct is referenced by the following functions:
@@ -796,6 +848,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodControlMixMatrix
+
+> **:link: External:** False
 
 This struct stores a 2 dimensional pan matrix that maps the signal from input channels (columns) to output speakers (rows).
 
@@ -823,6 +877,8 @@ This struct is referenced by the following functions:
 
 # FmodControlDSPClock
 
+> **:link: External:** False
+
 This struct holds the [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html) clock values at a point in time.
 
 This struct is referenced by the following functions:
@@ -843,6 +899,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodControlDelay
+
+> **:link: External:** False
 
 This struct holds a sample accurate start (and/or stop) time relative to the parent ChannelGroup DSP clock.
 
@@ -866,6 +924,8 @@ This struct is referenced by the following functions:
 
 # FmodControlFadePoints
 
+> **:link: External:** False
+
 This struct holds information about stored fade points.
 
 This struct is referenced by the following functions:
@@ -887,6 +947,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodDSPConnectionData
+
+> **:link: External:** False
 
 This struct holds the DSP unit at a specified index in a DSP's input list and the DSPConnection to it.
 
@@ -910,6 +972,8 @@ This struct is referenced by the following functions:
 
 # FmodDSPChannelFormat
 
+> **:link: External:** False
+
 This struct holds the PCM input format a DSP will receive when processing.
 
 This struct is referenced by the following functions:
@@ -932,6 +996,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodDSPMeteringInfo
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_DSP_METERING_INFO](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_metering_info)
 
@@ -958,6 +1024,8 @@ This struct is referenced by the following structs:
 
 # FmodDSPInOutMeteringInfo
 
+> **:link: External:** False
+
 This struct stores input and output signal metering information.
 
 This struct is referenced by the following functions:
@@ -978,6 +1046,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodDSPMeteringEnableInfo
+
+> **:link: External:** False
 
 This struct holds information on whether input/output signal metering is enabled for a given [DSP](https://www.fmod.com/docs/2.03/api/core-api-dsp.html).
 
@@ -1000,6 +1070,8 @@ This struct is referenced by the following functions:
 
 # FmodDSPWetDryMixInfo
 
+> **:link: External:** False
+
 This struct stores the scale of the wet and dry signal components.
 
 This struct is referenced by the following functions:
@@ -1021,6 +1093,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodDSPInfo
+
+> **:link: External:** False
 
 This struct stores information about a DSP unit.
 
@@ -1046,6 +1120,8 @@ This struct is referenced by the following functions:
 
 # FmodDSPConnectionMixMatrix
 
+> **:link: External:** False
+
 This struct stores a 2 dimensional pan matrix that maps the signal from input channels (columns) to output speakers (rows).
 
 A matrix element is referenced from the incoming matrix data as `outchannel * inchannel_hop + inchannel`.
@@ -1069,6 +1145,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodDspParameterDesc
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_parameter_desc)
 
@@ -1098,6 +1176,8 @@ This struct is referenced by the following functions:
 
 # FmodDspParameterDescValue
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_DSP_PARAMETER_DESC_*](https://www.fmod.com/docs/2.03/api/plugin-api-dsp.html#fmod_dsp_parameter_desc_bool)
 
 This struct stores a parameter description.
@@ -1122,6 +1202,8 @@ This struct is referenced by the following structs:
 
 # FmodGeometryPolygonAttributes
 
+> **:link: External:** False
+
 This struct stores the attributes for a polygon.
 
 This struct is referenced by the following functions:
@@ -1144,6 +1226,8 @@ This struct is referenced by the following functions:
 
 # FmodGeometryRotation
 
+> **:link: External:** False
+
 This struct stores the 3D orientation of and FMOD object, as a forward and up vector.
 
 This struct is referenced by the following functions:
@@ -1164,6 +1248,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodReverb3DAttributes
+
+> **:link: External:** False
 
 This struct stores the 3D attributes of a reverb sphere.
 
@@ -1189,6 +1275,8 @@ This struct is referenced by the following functions:
 
 # FmodSoundFormat
 
+> **:link: External:** False
+
 This struct stores format information about a [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html).
 
 This struct is referenced by the following functions:
@@ -1211,6 +1299,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSoundNumTags
+
+> **:link: External:** False
 
 This struct stores the number of metadata tags of a particular [Sound](https://www.fmod.com/docs/2.03/api/core-api-sound.html).
 
@@ -1236,6 +1326,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSoundTag
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_TAG](https://www.fmod.com/docs/2.03/api/core-api-sound.html#fmod_tag)
 
@@ -1263,6 +1355,8 @@ This struct is referenced by the following functions:
 
 # FmodSoundDefaults
 
+> **:link: External:** False
+
 This struct stores a sound's default playback attributes.
 
 This struct is referenced by the following functions:
@@ -1283,6 +1377,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSoundOpenState
+
+> **:link: External:** False
 
 This struct holds the state a sound is in after being opened with the non blocking flag, or the current state of the streaming buffer.
 
@@ -1307,6 +1403,8 @@ This struct is referenced by the following functions:
 
 # FmodSoundLockChunck
 
+> **:link: External:** False
+
 This struct holds information about a data chunck in an FMOD sound.
 
 This struct is referenced by the following structs:
@@ -1328,6 +1426,8 @@ This struct is referenced by the following structs:
 
 # FmodSoundLock
 
+> **:link: External:** False
+
 This struct holds information about a sound lock.
 
 This struct is referenced by the following functions:
@@ -1348,6 +1448,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodSyncPoint
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_SYNCPOINT](https://www.fmod.com/docs/2.03/api/core-api-common.html#fmod_syncpoint)
 
@@ -1372,6 +1474,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioMemoryUsage
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_MEMORY_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_memory_usage)
 
@@ -1402,6 +1506,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioParameter
+
+> **:link: External:** False
 
 This struct stores an FMOD Studio parameter value.
 
@@ -1434,6 +1540,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioParameterId
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_PARAMETER_ID](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_id)
 
@@ -1471,6 +1579,8 @@ This struct is referenced by the following structs:
 
 # FmodCommandReplayCurrentCommand
 
+> **:link: External:** False
+
 This struct stores the progress through a command replay.
 
 This struct is referenced by the following functions:
@@ -1491,6 +1601,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodCommandReplayCommandInfo
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_COMMAND_INFO](https://www.fmod.com/docs/2.03/api/studio-api-commandreplay.html#fmod_studio_command_info)
 
@@ -1524,6 +1636,8 @@ This struct is referenced by the following functions:
 
 # FmodStudioEventInstanceVolume
 
+> **:link: External:** False
+
 This struct stores a volume level.
 
 > [!NOTE]
@@ -1549,6 +1663,8 @@ This struct is referenced by the following functions:
 
 # FmodStudioListenerAttributes
 
+> **:link: External:** False
+
 This struct stores listener 3D attributes.
 
 This struct is referenced by the following functions:
@@ -1569,6 +1685,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioBufferInfo
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_BUFFER_INFO](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_buffer_info)
 
@@ -1596,6 +1714,8 @@ This struct is referenced by the following structs:
 
 # FmodStudioBufferUsage
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_STUDIO_BUFFER_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_buffer_usage)
 
 This struct stores information for FMOD Studio buffer usage.
@@ -1619,6 +1739,8 @@ This struct is referenced by the following functions:
 
 # FmodStudioCPUUsage
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_STUDIO_CPU_USAGE](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_cpu_usage)
 
 This struct stores performance information for Studio API functionality.
@@ -1641,6 +1763,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioSoundInfo
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_SOUND_INFO](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_sound_info)
 
@@ -1667,6 +1791,8 @@ This struct is referenced by the following functions:
 
 # FmodStudioStringInfo
 
+> **:link: External:** False
+
 This struct stores a string table entry.
 
 This struct is referenced by the following functions:
@@ -1687,6 +1813,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioParameterDescription
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_PARAMETER_DESCRIPTION](https://www.fmod.com/docs/2.03/api/studio-api-common.html#fmod_studio_parameter_description)
 
@@ -1722,6 +1850,8 @@ This struct is referenced by the following functions:
 
 # FmodStudioUserProperty
 
+> **:link: External:** False
+
 > **FMOD Struct:** [FMOD_STUDIO_USER_PROPERTY](https://www.fmod.com/docs/2.03/api/studio-api-eventdescription.html#fmod_studio_user_property)
 
 This struct describes a user property object.
@@ -1749,6 +1879,8 @@ This struct is referenced by the following functions:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # FmodStudioAdvancedSettings
+
+> **:link: External:** False
 
 > **FMOD Struct:** [FMOD_STUDIO_ADVANCEDSETTINGS](https://www.fmod.com/docs/2.03/api/studio-api-system.html#fmod_studio_advancedsettings)
 

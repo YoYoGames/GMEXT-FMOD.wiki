@@ -65,6 +65,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_sound_get_name
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getName](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getname)
 
 <br />
@@ -103,6 +105,8 @@ This function retrieves the name of a sound.
 
 # fmod_sound_get_format
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getFormat](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getformat)
 
 <br />
@@ -140,6 +144,8 @@ This function returns format information about the sound.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_length
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getLength](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getlength)
 
@@ -188,6 +194,8 @@ A length of 0xFFFFFFFF means the sound is of unlimited length, such as an intern
 
 # fmod_sound_get_num_tags
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getNumTags](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getnumtags)
 
 <br />
@@ -231,6 +239,8 @@ This function retrieves the number of metadata tags.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_tag
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getTag](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_gettag)
 
@@ -327,6 +337,8 @@ while (fmod_last_result() == FMOD_RESULT.OK)
 
 # fmod_sound_set_3d_cone_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::set3DConeSettings](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_set3dconesettings)
 
 <br />
@@ -373,6 +385,8 @@ When [fmod_channel_control_set_3d_cone_orientation](channel_control#fmod_channel
 
 # fmod_sound_get_3d_cone_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::get3DConeSettings](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_get3dconesettings)
 
 <br />
@@ -410,6 +424,8 @@ This function retrieves the inside and outside angles of the 3D projection cone 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_3d_custom_rolloff
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::set3DCustomRolloff](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_set3dcustomrolloff)
 
@@ -474,6 +490,8 @@ curve =
 
 # fmod_sound_get_3d_custom_rolloff
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::get3DCustomRolloff](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_get3dcustomrolloff)
 
 <br />
@@ -511,6 +529,8 @@ This function retrieves the current custom roll-off shape for 3D distance attenu
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_3d_min_max_distance
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::set3DMinMaxDistance](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_set3dminmaxdistance)
 
@@ -571,6 +591,8 @@ For this mode the `max` distance is ignored:
 
 # fmod_sound_get_3d_min_max_distance
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::get3DMinMaxDistance](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_get3dminmaxdistance)
 
 <br />
@@ -608,6 +630,8 @@ This function retrieves the minimum and maximum audible distance for a 3D sound.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_defaults
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setDefaults](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setdefaults)
 
@@ -651,6 +675,8 @@ When the Sound is played it will use these values without having to specify them
 
 # fmod_sound_get_defaults
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getDefaults](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getdefaults)
 
 <br />
@@ -688,6 +714,8 @@ This function retrieves a sound's default playback attributes.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_mode
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setMode](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setmode)
 
@@ -754,6 +782,8 @@ If `FMOD_MODE.AS_3D_IGNOREGEOMETRY` is not specified, the flag will be cleared i
 
 # fmod_sound_get_mode
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getMode](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getmode)
 
 <br />
@@ -795,6 +825,8 @@ This function retrieves the mode of a sound.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_loop_count
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setLoopCount](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setloopcount)
 
@@ -839,6 +871,8 @@ This function sets the sound to loop a specified number of times before stopping
 
 # fmod_sound_get_loop_count
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getLoopCount](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getloopcount)
 
 <br />
@@ -882,6 +916,8 @@ The value -1 is returned when the sound loops infinitely. The value 0 means don'
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_loop_points
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setLoopPoints](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setlooppoints)
 
@@ -937,6 +973,8 @@ If a `loop_end` is smaller or equal to `loop_start` an error will be returned. T
 
 # fmod_sound_get_loop_points
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getLoopPoints](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getlooppoints)
 
 <br />
@@ -979,6 +1017,8 @@ The values from `loop_start` and `loop_end` are inclusive, which means these pos
 
 # fmod_sound_set_sound_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::setSoundGroup](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setsoundgroup)
 
 <br />
@@ -1020,6 +1060,8 @@ By default, a sound is located in the 'master sound group'. This can be retrieve
 
 # fmod_sound_get_sound_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getSoundGroup](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getsoundgroup)
 
 <br />
@@ -1057,6 +1099,8 @@ This function retrieves the sound's current [sound group](https://www.fmod.com/d
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_num_sub_sounds
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getNumSubSounds](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getnumsubsounds)
 
@@ -1097,6 +1141,8 @@ A format that has subsounds is a container format, such as FSB, DLS, MOD, S3M, X
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_sub_sound
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getSubSound](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getsubsound)
 
@@ -1143,6 +1189,8 @@ The sound won't be ready to be used when `FMOD_MODE.NONBLOCKING` is used, until 
 
 # fmod_sound_get_sub_sound_parent
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getSubSoundParent](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getsubsoundparent)
 
 <br />
@@ -1182,6 +1230,8 @@ If the sound is not a subsound, the value returned will be 0.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_open_state
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getOpenState](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getopenstate)
 
@@ -1232,6 +1282,8 @@ See also: [FMOD_MODE](constants#fmod_mode)
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_read_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::readData](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_readdata)
 
@@ -1288,6 +1340,8 @@ If you are calling [fmod_sound_read_data](sound#fmod_sound_read_data) and [fmod_
 
 # fmod_sound_seek_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::seekData](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_seekdata)
 
 <br />
@@ -1335,6 +1389,8 @@ A stream can reset its stream buffer and position synchronization by calling [fm
 
 # fmod_sound_lock
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::lock](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_lock)
 
 <br />
@@ -1350,7 +1406,7 @@ If the range of data you want to copy doesn't exceed the length of the sound the
 You can lock multiple regions of data of a sound at the same time, but you should make sure the regions don't overlap.
 If some bytes are locked by multiple calls to this function, they will remain locked after you make all corresponding calls to [fmod_sound_unlock](sound#fmod_sound_unlock).
 
-> Important
+> [!IMPORTANT]
 >
 >  You must always unlock the data again after you have finished with it, using [fmod_sound_unlock](sound#fmod_sound_unlock).
 
@@ -1396,6 +1452,8 @@ It is not possible to lock the following:
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_unlock
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::unlock](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_unlock)
 
@@ -1447,6 +1505,8 @@ The data being 'unlocked' must first have been locked with [fmod_sound_lock](sou
 
 # fmod_sound_get_music_num_channels
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getMusicNumChannels](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getmusicnumchannels)
 
 <br />
@@ -1484,6 +1544,8 @@ This function gets the number of music channels inside a MOD/S3M/XM/IT/MIDI file
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_music_channel_volume
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setMusicChannelVolume](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setmusicchannelvolume)
 
@@ -1525,6 +1587,8 @@ This function sets the volume of a MOD/S3M/XM/IT/MIDI music channel volume.
 
 # fmod_sound_get_music_channel_volume
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getMusicChannelVolume](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getmusicchannelvolume)
 
 <br />
@@ -1563,6 +1627,8 @@ This function retrieves the volume of a MOD/S3M/XM/IT/MIDI music channel volume.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_music_speed
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setMusicSpeed](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setmusicspeed)
 
@@ -1603,6 +1669,8 @@ This function sets the relative speed of MOD/S3M/XM/IT/MIDI music.
 
 # fmod_sound_get_music_speed
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getMusicSpeed](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getmusicspeed)
 
 <br />
@@ -1640,6 +1708,8 @@ This function gets the relative speed of MOD/S3M/XM/IT/MIDI music.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_sync_point
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getSyncPoint](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getsyncpoint)
 
@@ -1683,6 +1753,8 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 # fmod_sound_get_num_sync_points
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getNumSyncPoints](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getnumsyncpoints)
 
 <br />
@@ -1722,6 +1794,8 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_add_sync_point
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::addSyncPoint](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_addsyncpoint)
 
@@ -1766,6 +1840,8 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 
 # fmod_sound_delete_sync_point
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::deleteSyncPoint](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_deletesyncpoint)
 
 <br />
@@ -1806,6 +1882,8 @@ For more information on sync points see [Sync Points](https://www.fmod.com/docs/
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_release
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::release](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_release)
 
@@ -1849,6 +1927,8 @@ If the sound was opened with `FMOD_MODE.NONBLOCKING` and hasn't finished opening
 
 # fmod_sound_get_system_object
 
+> **:link: External:** False
+
 > **FMOD Function:** [Sound::getSystemObject](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getsystemobject)
 
 <br />
@@ -1886,6 +1966,8 @@ This function retrieves the parent System object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_set_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::setUserData](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_setuserdata)
 
@@ -1929,6 +2011,8 @@ This function sets a floating-point user value associated with this object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_sound_get_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [Sound::getUserData](https://www.fmod.com/docs/2.03/api/core-api-sound.html#sound_getuserdata)
 

@@ -99,6 +99,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_system_create
 
+> **:link: External:** False
+
 > **FMOD Function:** [System_Create](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_create)
 
 <br />
@@ -143,6 +145,8 @@ Use [fmod_system_release](system#fmod_system_release) to free the system object.
 
 # fmod_system_select
 
+> **:link: External:** False
+
 This function selects the FMOD system the `fmod_system_*` functions work on.
 
 <br>
@@ -176,6 +180,8 @@ This function selects the FMOD system the `fmod_system_*` functions work on.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_count
+
+> **:link: External:** False
 
 This function returns the number of FMOD [Systems](https://www.fmod.com/docs/2.03/api/core-api-system.html).
 
@@ -211,13 +217,15 @@ This function returns the number of FMOD [Systems](https://www.fmod.com/docs/2.0
 
 # fmod_system_init
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::init](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_init)
 
 <br />
 
 This function initializes the system object and prepares FMOD for playback.
 
-> Important
+> [!IMPORTANT]
 >
 >  A system object must first be created with [fmod_system_create](system#fmod_system_create).
 
@@ -266,6 +274,8 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_system_release
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::release](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_release)
 
 <br />
@@ -303,6 +313,8 @@ This function closes and frees the given FMOD [System](https://www.fmod.com/docs
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_close
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::close](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_close)
 
@@ -346,13 +358,15 @@ All pre-initialize configuration settings will remain and the System can be rein
 
 # fmod_system_update
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::update](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_update)
 
 <br />
 
 This function updates the FMOD system.
 
-> Important
+> [!IMPORTANT]
 >
 >  This function updates the *selected* system. To update another FMOD system instance use [fmod_system_select](system#fmod_system_select) to select it and call [fmod_system_update](system#fmod_system_update) again.
 
@@ -401,6 +415,8 @@ See [Getting Started](https://github.com/YoYoGames/GMEXT-FMOD/wiki/GettingStarte
 
 # fmod_system_mixer_suspend
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::mixerSuspend](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_mixersuspend)
 
 <br />
@@ -438,6 +454,8 @@ All internal state will be maintained, i.e. created [Sounds](https://www.fmod.co
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_mixer_resume
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::mixerResume](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_mixerresume)
 
@@ -480,6 +498,8 @@ All internal state will resume, i.e. created [Sounds](https://www.fmod.com/docs/
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_output
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setOutput](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setoutput)
 
@@ -531,6 +551,8 @@ It is only necessary to call this function if you want to specifically switch aw
 
 # fmod_system_get_output
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getOutput](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getoutput)
 
 <br />
@@ -564,6 +586,8 @@ This function retrieves the type of output interface used to run the mixer.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_num_drivers
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getNumDrivers](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getnumdrivers)
 
@@ -602,6 +626,8 @@ A possible use for this function is to iterate through available sound devices f
 
 # fmod_system_get_driver_info
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getDriverInfo](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getdriverinfo)
 
 <br />
@@ -639,6 +665,8 @@ This function retrieves identification information about a sound device specifie
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_driver
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setDriver](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setdriver)
 
@@ -682,6 +710,8 @@ If this function is called after [fmod_system_init](system#fmod_system_init), th
 
 # fmod_system_get_driver
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getDriver](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getdriver)
 
 <br />
@@ -717,6 +747,8 @@ It returns the driver index where 0 represents the default for the output type.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_software_channels
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setSoftwareChannels](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setsoftwarechannels)
 
@@ -759,6 +791,8 @@ This function cannot be called after FMOD is already activated, it must be calle
 
 # fmod_system_get_software_channels
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getSoftwareChannels](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getsoftwarechannels)
 
 <br />
@@ -794,6 +828,8 @@ This function retrieves the maximum number of software mixed Channels possible.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_software_format
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setSoftwareFormat](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setsoftwareformat)
 
@@ -847,6 +883,8 @@ On lower power platforms such as mobile `sample_rate` will default to 24kHz to r
 
 # fmod_system_get_software_format
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getSoftwareFormat](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getsoftwareformat)
 
 <br />
@@ -880,6 +918,8 @@ This function retrieves the output format for the software mixer.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_dsp_buffer_size
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setDSPBufferSize](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setdspbuffersize)
 
@@ -957,6 +997,8 @@ show_debug_message("Mixer Average Latency   = {0}", _ms * (_num_buffers - 1.5));
 
 # fmod_system_get_dsp_buffer_size
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getDSPBufferSize](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getdspbuffersize)
 
 <br />
@@ -996,6 +1038,8 @@ To convert from milliseconds back to 'samples', simply multiply the value in mil
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_stream_buffer_size
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setStreamBufferSize](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setstreambuffersize)
 
@@ -1059,6 +1103,8 @@ The stream may still stutter if the codec uses a large amount of cpu time, which
 
 # fmod_system_get_stream_buffer_size
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getStreamBufferSize](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getstreambuffersize)
 
 <br />
@@ -1100,6 +1146,8 @@ Valid units for the [FMOD_TIMEUNIT](constants#fmod_timeunit) of `file_buffer_siz
 
 # fmod_system_set_advanced_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::setAdvancedSettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setadvancedsettings)
 
 <br />
@@ -1138,6 +1186,8 @@ This function sets advanced settings for the system object, typically to allow a
 
 # fmod_system_get_advanced_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getAdvancedSettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getadvancedsettings)
 
 <br />
@@ -1171,6 +1221,8 @@ This function retrieves the advanced settings for the system object.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_speaker_position
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setSpeakerPosition](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setspeakerposition)
 
@@ -1243,6 +1295,8 @@ Users of the Studio API should be aware this function does not affect the speake
 
 # fmod_system_get_speaker_position
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getSpeakerPosition](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getspeakerposition)
 
 <br />
@@ -1280,6 +1334,8 @@ This function retrieves the position of the specified speaker for the current sp
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_3d_settings
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::set3DSettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_set3dsettings)
 
@@ -1328,6 +1384,8 @@ The `rolloff_scale` is a global factor applied to the roll-off of sounds using r
 
 # fmod_system_get_3d_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::get3DSettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_get3dsettings)
 
 <br />
@@ -1361,6 +1419,8 @@ This function retrieves the global doppler scale, distance factor and roll-off s
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_3d_num_listeners
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::set3DNumListeners](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_set3dnumlisteners)
 
@@ -1408,6 +1468,8 @@ If the number of listeners is set to more than 1, then panning and doppler are t
 
 # fmod_system_get_3d_num_listeners
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::get3DNumListeners](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_get3dnumlisteners)
 
 <br />
@@ -1445,6 +1507,8 @@ This function retrieves the number of 3D listeners.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_3d_rolloff_callback
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::set3DRolloffCallback](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_set3drolloffcallback)
 
@@ -1498,6 +1562,8 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_system_set_network_proxy
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::setNetworkProxy](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setnetworkproxy)
 
 <br />
@@ -1540,6 +1606,8 @@ Basic authentication is supported using `user:password@host:port` format e.g. `b
 
 # fmod_system_get_network_proxy
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getNetworkProxy](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getnetworkproxy)
 
 <br />
@@ -1573,6 +1641,8 @@ This function retrieves the URL of the proxy server used in internet streaming.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_network_timeout
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setNetworkTimeout](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setnetworktimeout)
 
@@ -1612,6 +1682,8 @@ This function sets the timeout for network streams.
 
 # fmod_system_get_network_timeout
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getNetworkTimeout](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getnetworktimeout)
 
 <br />
@@ -1645,6 +1717,8 @@ This function retrieves the timeout value (in milliseconds) for network streams.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_version
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getVersion](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getversion)
 
@@ -1686,6 +1760,8 @@ The FMOD version is a 32 bit hexadecimal value formatted as 16:8:8, with the upp
 
 # fmod_system_get_channels_playing
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getChannelsPlaying](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getchannelsplaying)
 
 <br />
@@ -1722,6 +1798,8 @@ For differences between real and virtual voices see the [Virtual Voices](https:/
 
 # fmod_system_get_cpu_usage
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getCPUUsage](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getcpuusage)
 
 <br />
@@ -1757,6 +1835,8 @@ For readability, the percentage values are smoothed to provide a more stable out
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_file_usage
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getFileUsage](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getfileusage)
 
@@ -1795,6 +1875,8 @@ This function retrieves information about file reads.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_default_mix_matrix
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getDefaultMixMatrix](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getdefaultmixmatrix)
 
@@ -1842,6 +1924,8 @@ If `source_speaker_mode` or `target_speaker_mode` is `FMOD_SPEAKERMODE.RAW`, thi
 
 # fmod_system_get_speaker_mode_channels
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getSpeakerModeChannels](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getspeakermodechannels)
 
 <br />
@@ -1879,6 +1963,8 @@ This function retrieves the channel count for a given speaker mode.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_create_sound
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::createSound](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createsound)
 
@@ -1947,6 +2033,8 @@ With `FMOD_MODE.OPENMEMORY_POINT`, only PCM formats and compressed formats using
 
 # fmod_system_create_stream
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::createStream](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createstream)
 
 <br />
@@ -1993,6 +2081,8 @@ A stream only has one decode buffer and file handle, and therefore can only be p
 
 # fmod_system_create_dsp
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::createDSP](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createdsp)
 
 <br />
@@ -2032,6 +2122,8 @@ DSPs must be attached to the DSP graph before they become active, either via [fm
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_create_dsp_by_type
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::createDSPByType](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createdspbytype)
 
@@ -2083,6 +2175,8 @@ Using `FMOD_DSP_TYPE.VSTPLUGIN` or `FMOD_DSP_TYPE.WINAMPPLUGIN` will return the 
 
 # fmod_system_create_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::createChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createchannelgroup)
 
 <br />
@@ -2128,6 +2222,8 @@ All ChannelGroups will initially output directly to the master ChannelGroup (See
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_create_sound_group
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::createSoundGroup](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createsoundgroup)
 
@@ -2176,6 +2272,8 @@ Once a SoundGroup is created, [fmod_sound_set_sound_group](sound#fmod_sound_set_
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_create_reverb_3d
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::createReverb3D](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_createreverb3d)
 
@@ -2239,6 +2337,8 @@ If a 3D reverb is still present, and [fmod_system_set_reverb_properties](system#
 
 # fmod_system_play_sound
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::playSound](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_playsound)
 
 <br />
@@ -2291,6 +2391,8 @@ Playing more [Sounds](https://www.fmod.com/docs/2.03/api/core-api-sound.html) th
 
 # fmod_system_play_dsp
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::playDSP](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_playdsp)
 
 <br />
@@ -2339,6 +2441,8 @@ Playing more [Sounds](https://www.fmod.com/docs/2.03/api/core-api-sound.html) or
 
 # fmod_system_get_channel
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getChannel](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getchannel)
 
 <br />
@@ -2379,6 +2483,8 @@ This function is mainly for getting handles to existing (playing) Channels and s
 
 # fmod_system_get_master_channel_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getMasterChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getmasterchannelgroup)
 
 <br />
@@ -2416,6 +2522,8 @@ A master ChannelGroup can be used to do things like set the 'master volume' for 
 
 # fmod_system_get_master_sound_group
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getMasterSoundGroup](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getmastersoundgroup)
 
 <br />
@@ -2451,6 +2559,8 @@ If a [SoundGroup](https://www.fmod.com/docs/2.03/api/core-api-soundgroup.html) i
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_3d_listener_attributes
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::set3DListenerAttributes](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_set3dlistenerattributes)
 
@@ -2512,6 +2622,8 @@ At 60 FPS  the formula would look like `velocity_units_per_second = (position_cu
 
 # fmod_system_get_3d_listener_attributes
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::get3DListenerAttributes](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_get3dlistenerattributes)
 
 <br />
@@ -2553,6 +2665,8 @@ This function retrieves the position, velocity and orientation of the specified 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_reverb_properties
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setReverbProperties](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setreverbproperties)
 
@@ -2597,6 +2711,8 @@ When using each instance for the first time, FMOD will create an SFX reverb DSP 
 
 # fmod_system_get_reverb_properties
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getReverbProperties](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getreverbproperties)
 
 <br />
@@ -2634,6 +2750,8 @@ This function retrieves the current reverb environment for the specified reverb 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_attach_channel_group_to_port
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::attachChannelGroupToPort](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_attachchannelgrouptoport)
 
@@ -2678,6 +2796,8 @@ Ports are additional outputs supported by some [FMOD_OUTPUTTYPE](constants#fmod_
 
 # fmod_system_detach_channel_group_from_port
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::detachChannelGroupFromPort](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_detachchannelgroupfromport)
 
 <br />
@@ -2718,6 +2838,8 @@ Removing a [ChannelGroup](https://www.fmod.com/docs/2.03/api/core-api-channelgro
 
 # fmod_system_get_record_num_drivers
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getRecordNumDrivers](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getrecordnumdrivers)
 
 <br />
@@ -2751,6 +2873,8 @@ This function retrieves the number of recording devices available for this outpu
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_record_driver_info
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getRecordDriverInfo](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getrecorddriverinfo)
 
@@ -2789,6 +2913,8 @@ This function retrieves identification information about an audio device specifi
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_record_position
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getRecordPosition](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getrecordposition)
 
@@ -2835,6 +2961,8 @@ The position will return to 0 when [fmod_system_record_stop](system#fmod_system_
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_record_start
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::recordStart](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_recordstart)
 
@@ -2884,6 +3012,8 @@ For lowest latency set the Sound sample rate to the rate returned by [fmod_syste
 
 # fmod_system_record_stop
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::recordStop](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_recordstop)
 
 <br />
@@ -2923,6 +3053,8 @@ This function stops the recording engine from recording to a pre-created Sound o
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_is_recording
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::isRecording](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_isrecording)
 
@@ -2969,6 +3101,8 @@ Recording can be started with [fmod_system_record_start](system#fmod_system_reco
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_create_geometry
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::createGeometry](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_creategeometry)
 
@@ -3018,6 +3152,8 @@ It is important to set the value of `max_world_size` to an appropriate value usi
 
 # fmod_system_set_geometry_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::setGeometrySettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setgeometrysettings)
 
 <br />
@@ -3063,6 +3199,8 @@ Setting `max_world_size` should be done first before creating any geometry. It c
 
 # fmod_system_get_geometry_settings
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getGeometrySettings](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getgeometrysettings)
 
 <br />
@@ -3101,6 +3239,8 @@ Excessive world size settings can also cause loss of precision and efficiency.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_load_geometry
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::loadGeometry](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_loadgeometry)
 
@@ -3145,6 +3285,8 @@ This function avoids the need to manually create and add geometry for faster sta
 
 # fmod_system_get_geometry_occlusion
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::getGeometryOcclusion](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getgeometryocclusion)
 
 <br />
@@ -3180,6 +3322,8 @@ If single-sided polygons have been created, it is important to get the source an
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_lock_dsp
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::lockDSP](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_lockdsp)
 
@@ -3227,6 +3371,8 @@ Once the DSP engine no longer needs to be locked, it must be unlocked with [fmod
 
 # fmod_system_unlock_dsp
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::unlockDSP](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_unlockdsp)
 
 <br />
@@ -3262,6 +3408,8 @@ The DSP engine must be locked with [fmod_system_lock_dsp](system#fmod_system_loc
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_set_callback
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::setCallback](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setcallback)
 
@@ -3320,6 +3468,8 @@ This function operates asynchronously, which means that it does not immediately 
 
 # fmod_system_set_user_data
 
+> **:link: External:** False
+
 > **FMOD Function:** [System::setUserData](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_setuserdata)
 
 <br />
@@ -3365,6 +3515,8 @@ This function sets a user value associated with the currently selected System ob
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_system_get_user_data
+
+> **:link: External:** False
 
 > **FMOD Function:** [System::getUserData](https://www.fmod.com/docs/2.03/api/core-api-system.html#system_getuserdata)
 

@@ -26,6 +26,8 @@ This module offers a collection of functions designed to address specific tasks 
 
 # fmod_studio_vca_set_volume
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::VCA::setVolume](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_setvolume)
 
 <br />
@@ -67,6 +69,8 @@ The VCA volume level is used to linearly modulate the levels of the buses and VC
 
 # fmod_studio_vca_get_volume
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::VCA::getVolume](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getvolume)
 
 <br />
@@ -105,6 +109,8 @@ This function retrieves the volume level set by [fmod_studio_vca_set_volume](stu
 
 # fmod_studio_vca_get_id
 
+> **:link: External:** False
+
 > **FMOD Function:** [Studio::VCA::getID](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getid)
 
 <br />
@@ -142,6 +148,8 @@ This function retrieves the GUID of the given VCA.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_vca_get_path
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::VCA::getPath](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_getpath)
 
@@ -182,6 +190,8 @@ The strings bank must be loaded prior to calling this function, otherwise `FMOD_
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # fmod_studio_vca_is_valid
+
+> **:link: External:** False
 
 > **FMOD Function:** [Studio::VCA::isValid](https://www.fmod.com/docs/2.03/api/studio-api-vca.html#studio_vca_isvalid)
 
